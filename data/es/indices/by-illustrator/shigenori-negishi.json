@@ -1,6 +1,6 @@
 {
   "name": "Shigenori Negishi",
-  "totalCards": 141,
+  "totalCards": 149,
   "cards": [
     {
       "id": "2022swsh-12",
@@ -1147,6 +1147,32 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "swsh12.5gg-GG36",
+      "name": "Entei V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG36",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh12.5tg-TG19",
+      "name": "Corviknight VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
       "id": "swsh1-94",
       "name": "Hitmonlee",
       "set": "swsh1",
@@ -1310,6 +1336,84 @@
       "number": "SV086",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV086",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV013",
+      "name": "Flapple",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV013",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV018",
+      "name": "Sizzlipede",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV018",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV031",
+      "name": "Arrokuda",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV031",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV035",
+      "name": "Eiscue",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV035",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV067",
+      "name": "Rolycoly",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV067",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV086",
+      "name": "Meowth de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV086",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

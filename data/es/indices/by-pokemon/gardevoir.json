@@ -1,6 +1,6 @@
 {
   "name": "Gardevoir",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1-132",
@@ -55,6 +55,19 @@
       "illustrator": "Ryota Murayama"
     },
     {
+      "id": "swsh10.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh10-TG05",
       "name": "Gardevoir",
       "set": "swsh10",
@@ -66,6 +79,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "swsh12-069",

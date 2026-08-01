@@ -1,6 +1,6 @@
 {
   "name": "Finizen",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2a-027",
@@ -14,6 +14,19 @@
         "Water"
       ],
       "illustrator": "kodama"
+    },
+    {
+      "id": "me05-021",
+      "name": "Finizen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "021",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/021",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Yukiko Baba"
     },
     {
       "id": "sv03-060",

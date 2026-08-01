@@ -1,6 +1,6 @@
 {
   "name": "hncl",
-  "totalCards": 43,
+  "totalCards": 44,
   "cards": [
     {
       "id": "2024sv-11",
@@ -153,6 +153,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/034",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me05-045",
+      "name": "Rampardos ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "045",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me05/045",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "hncl"
     },

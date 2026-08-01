@@ -1,6 +1,6 @@
 {
   "name": "Stonjourner",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A1a-048",
@@ -101,6 +101,19 @@
       "number": "SV075",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV075",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV075",
+      "name": "Stonjourner",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV075",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

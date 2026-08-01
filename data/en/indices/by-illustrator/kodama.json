@@ -1,6 +1,6 @@
 {
   "name": "kodama",
-  "totalCards": 117,
+  "totalCards": 121,
   "cards": [
     {
       "id": "A1-040",
@@ -415,6 +415,19 @@
       "image": "https://assets.tcgdex.net/en/me/me03/006",
       "types": [
         "Grass"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me05-047",
+      "name": "Koraidon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "047",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/047",
+      "types": [
+        "Fighting"
       ],
       "illustrator": "kodama"
     },
@@ -1150,6 +1163,32 @@
       "illustrator": "kodama"
     },
     {
+      "id": "swsh11.5tg-TG21",
+      "name": "Eternatus V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh12.5gg-GG51",
+      "name": "Hisuian Samurott V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG51",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kodama"
+    },
+    {
       "id": "swsh1-6",
       "name": "Whimsicott",
       "set": "swsh1",
@@ -1458,6 +1497,19 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh8/81",
       "types": [
         "Water"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh9.5tg-TG19",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
       ],
       "illustrator": "kodama"
     },

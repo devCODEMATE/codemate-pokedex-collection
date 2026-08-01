@@ -1,6 +1,6 @@
 {
   "name": "Raihan",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh12.5-140",
@@ -23,6 +23,28 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG65",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG65",
+      "name": "Raihan",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG65",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh12.5tg-TG27",
+      "name": "Raihan",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
     },
     {
       "id": "swsh12-TG27",

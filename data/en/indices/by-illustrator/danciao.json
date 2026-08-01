@@ -1,6 +1,6 @@
 {
   "name": "danciao",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A1a-084",
@@ -88,6 +88,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/284",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me05-035",
+      "name": "Spiritomb",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "035",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/035",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "danciao"
     },

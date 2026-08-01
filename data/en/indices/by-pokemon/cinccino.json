@@ -1,6 +1,6 @@
 {
   "name": "Cinccino",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1-213",
@@ -205,6 +205,19 @@
       "number": "SV094",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV094",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV094",
+      "name": "Cinccino",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV094",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "aky CG Works",
-  "totalCards": 166,
+  "totalCards": 170,
   "cards": [
     {
       "id": "B2a-037",
@@ -311,6 +311,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/101",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me05-055",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "055",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me05/055",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "aky CG Works"
     },
@@ -1306,6 +1319,19 @@
       "illustrator": "aky CG Works"
     },
     {
+      "id": "swsh11.5tg-TG29",
+      "name": "Pikachu VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
       "id": "swsh1-139",
       "name": "Zamazenta V",
       "set": "swsh1",
@@ -1736,6 +1762,32 @@
       "number": "SV115",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV115",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV107",
+      "name": "Charizard VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV107",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV115",
+      "name": "Falinks V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV115",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Lucha"
       ],

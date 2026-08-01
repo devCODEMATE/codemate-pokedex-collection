@@ -1,6 +1,6 @@
 {
   "name": "Shin Nagasawa",
-  "totalCards": 264,
+  "totalCards": 271,
   "cards": [
     {
       "id": "A1-007",
@@ -2714,6 +2714,97 @@
       "number": "SV091",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV091",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV029",
+      "name": "Drednaw",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV029",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV045",
+      "name": "Dracozolt",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV045",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV050",
+      "name": "Cursola de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV050",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV066",
+      "name": "Runerigus de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV066",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV071",
+      "name": "Sandaconda",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV071",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV079",
+      "name": "Linoone de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV079",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV091",
+      "name": "Copperajah",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV091",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

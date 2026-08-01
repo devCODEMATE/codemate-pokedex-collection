@@ -1,6 +1,6 @@
 {
   "name": "Fumie Kittaka",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "sm12-242",
@@ -24,6 +24,19 @@
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/sv/sv03.5/195",
       "types": null,
+      "illustrator": "Fumie Kittaka"
+    },
+    {
+      "id": "swsh12.5tg-TG06",
+      "name": "Malamar",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
       "illustrator": "Fumie Kittaka"
     }
   ]

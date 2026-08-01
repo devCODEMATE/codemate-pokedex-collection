@@ -1,6 +1,6 @@
 {
   "name": "Nakamura Ippan",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me01-053",
@@ -25,6 +25,32 @@
       "image": "https://assets.tcgdex.net/en/me/me02/096",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
+      "id": "me05-040",
+      "name": "Marshadow",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "040",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/040",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
+      "id": "me05-091",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "091",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/091",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Nakamura Ippan"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Corvisquire",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "sv02-165",
@@ -49,6 +49,19 @@
       "number": "SV102",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV102",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV102",
+      "name": "Corvisquire",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV102",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

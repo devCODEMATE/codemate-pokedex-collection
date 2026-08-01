@@ -1,6 +1,6 @@
 {
   "name": "Primeape",
-  "totalCards": 26,
+  "totalCards": 27,
   "cards": [
     {
       "id": "A1-142",
@@ -157,6 +157,19 @@
         "Fighting"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-043",
+      "name": "Primeape",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "043",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/043",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "pl3-39",

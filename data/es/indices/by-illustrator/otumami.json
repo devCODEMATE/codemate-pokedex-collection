@@ -1,6 +1,6 @@
 {
   "name": "otumami",
-  "totalCards": 42,
+  "totalCards": 45,
   "cards": [
     {
       "id": "2024sv-7",
@@ -439,6 +439,45 @@
       "number": "SV054",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV054",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV012",
+      "name": "Applin",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV012",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV028",
+      "name": "Chewtle",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV028",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV054",
+      "name": "Hatenna",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV054",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

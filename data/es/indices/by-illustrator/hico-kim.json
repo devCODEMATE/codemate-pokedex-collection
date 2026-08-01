@@ -1,7 +1,20 @@
 {
   "name": "HICO KIM",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "me05-089",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "089",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/089",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "HICO KIM"
+    },
     {
       "id": "sv10.5b-066",
       "name": "Cobalion",

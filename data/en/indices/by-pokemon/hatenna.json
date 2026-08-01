@@ -1,6 +1,6 @@
 {
   "name": "Hatenna",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "2024sv-5",
@@ -49,6 +49,19 @@
       "number": "SV054",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV054",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV054",
+      "name": "Hatenna",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV054",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

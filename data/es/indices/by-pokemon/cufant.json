@@ -1,6 +1,6 @@
 {
   "name": "Cufant",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "sv02-149",
@@ -101,6 +101,19 @@
       "number": "SV090",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV090",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV090",
+      "name": "Cufant",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV090",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

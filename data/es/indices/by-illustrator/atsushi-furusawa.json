@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 44,
+  "totalCards": 48,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -165,6 +165,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/087",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me05-046",
+      "name": "Drilbur",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "046",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/046",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Atsushi Furusawa"
     },
@@ -450,6 +463,45 @@
       "number": "083",
       "rarity": "Ninguno",
       "image": "https://assets.tcgdex.net/es/sv/svp/083",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11.5tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11.5tg-TG11",
+      "name": "Castform",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh12.5gg-GG38",
+      "name": "Suicune V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG38",
+      "rarity": "Ultra Rara",
+      "image": null,
       "types": [
         "Agua"
       ],

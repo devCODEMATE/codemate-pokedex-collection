@@ -1,6 +1,6 @@
 {
   "name": "Galarian Perrserker",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "B2-111",
@@ -88,6 +88,19 @@
       "number": "SV087",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV087",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV087",
+      "name": "Galarian Perrserker",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV087",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

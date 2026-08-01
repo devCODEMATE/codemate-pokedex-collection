@@ -1,6 +1,6 @@
 {
   "name": "Meowth de Galar",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh1-127",
@@ -49,6 +49,19 @@
       "number": "SV086",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV086",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV086",
+      "name": "Meowth de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV086",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

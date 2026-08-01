@@ -1,6 +1,6 @@
 {
   "name": "Rapidash de Galar",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh1-82",
@@ -23,6 +23,19 @@
       "number": "SV048",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV048",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV048",
+      "name": "Rapidash de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV048",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

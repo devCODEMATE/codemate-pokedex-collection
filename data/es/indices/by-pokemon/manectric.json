@@ -1,6 +1,6 @@
 {
   "name": "Manectric",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A2a-028",
@@ -40,6 +40,32 @@
         "Rayo"
       ],
       "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "me05-024",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "024",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/024",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
+      "id": "me05-089",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "089",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/089",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "HICO KIM"
     },
     {
       "id": "sm7-52",

@@ -1,6 +1,6 @@
 {
   "name": "Finizen",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2a-027",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "kodama"
+    },
+    {
+      "id": "me05-021",
+      "name": "Finizen",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "021",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/021",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Yukiko Baba"
     },
     {
       "id": "sv03-060",

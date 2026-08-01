@@ -1,6 +1,6 @@
 {
   "name": "Fomantis",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A3-014",
@@ -14,6 +14,32 @@
         "Grass"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-003",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "003",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/003",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
+      "id": "me05-085",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "085",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/085",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "sm11-15",

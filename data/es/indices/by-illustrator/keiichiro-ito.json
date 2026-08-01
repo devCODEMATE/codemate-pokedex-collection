@@ -1,6 +1,6 @@
 {
   "name": "KEIICHIRO ITO",
-  "totalCards": 60,
+  "totalCards": 62,
   "cards": [
     {
       "id": "A1-243",
@@ -155,6 +155,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/042",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "me05-026",
+      "name": "Vikavolt",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "026",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/026",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "KEIICHIRO ITO"
     },
@@ -595,6 +608,19 @@
       "number": "134",
       "rarity": "Ninguno",
       "image": "https://assets.tcgdex.net/es/sv/svp/134",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "swsh12.5gg-GG07",
+      "name": "Keldeo",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG07",
+      "rarity": "Rara",
+      "image": null,
       "types": [
         "Agua"
       ],

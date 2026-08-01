@@ -1,6 +1,6 @@
 {
   "name": "matazo",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A2-178",
@@ -90,6 +90,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/092",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "matazo"
+    },
+    {
+      "id": "me05-056",
+      "name": "Zarude",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "056",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/056",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "matazo"
     },

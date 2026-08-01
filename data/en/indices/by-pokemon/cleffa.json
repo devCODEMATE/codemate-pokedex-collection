@@ -1,6 +1,6 @@
 {
   "name": "Cleffa",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A4-077",
@@ -34,6 +34,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "20A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "cel25cc-CC009",
+      "name": "Cleffa",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC009",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

@@ -1,6 +1,6 @@
 {
   "name": "GIDORA",
-  "totalCards": 77,
+  "totalCards": 82,
   "cards": [
     {
       "id": "A1-230",
@@ -249,6 +249,30 @@
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me04/106",
       "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me05-079",
+      "name": "Jett",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/079",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me05-114",
+      "name": "Mega Zeraora ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "114",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/114",
+      "types": [
+        "Lightning"
+      ],
       "illustrator": "GIDORA"
     },
     {
@@ -922,6 +946,43 @@
       "number": "109",
       "rarity": "None",
       "image": "https://assets.tcgdex.net/en/sv/svp/109",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh11.5tg-TG03",
+      "name": "Charizard",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh12.5gg-GG65",
+      "name": "Raihan",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG65",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh9.5tg-TG13",
+      "name": "Boltund V",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Ultra Rare",
+      "image": null,
       "types": [
         "Lightning"
       ],

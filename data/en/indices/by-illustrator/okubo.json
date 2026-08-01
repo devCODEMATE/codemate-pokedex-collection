@@ -1,6 +1,6 @@
 {
   "name": "OKUBO",
-  "totalCards": 30,
+  "totalCards": 31,
   "cards": [
     {
       "id": "A2-038",
@@ -127,6 +127,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/062",
       "types": [
         "Metal"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me05-014",
+      "name": "Seaking",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "014",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/014",
+      "types": [
+        "Water"
       ],
       "illustrator": "OKUBO"
     },

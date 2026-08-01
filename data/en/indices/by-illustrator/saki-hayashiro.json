@@ -1,6 +1,6 @@
 {
   "name": "Saki Hayashiro",
-  "totalCards": 30,
+  "totalCards": 31,
   "cards": [
     {
       "id": "cel25-25",
@@ -218,6 +218,19 @@
       "number": "SV118",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV118",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Saki Hayashiro"
+    },
+    {
+      "id": "swsh4.5sv-SV118",
+      "name": "Ditto V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV118",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Colorless"
       ],

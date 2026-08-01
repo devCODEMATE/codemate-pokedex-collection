@@ -1,6 +1,6 @@
 {
   "name": "Wintr Wandr",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "me01-021",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02/005",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Wintr Wandr"
+    },
+    {
+      "id": "me05-071",
+      "name": "Bombirdier",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "071",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/071",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Wintr Wandr"
     },

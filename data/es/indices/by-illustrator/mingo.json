@@ -1,6 +1,6 @@
 {
   "name": "mingo",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "me01-087",
@@ -64,6 +64,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/037",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "mingo"
+    },
+    {
+      "id": "me05-006",
+      "name": "Sinistcha",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "006",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/006",
+      "types": [
+        "Planta"
       ],
       "illustrator": "mingo"
     },

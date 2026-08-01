@@ -1,6 +1,6 @@
 {
   "name": "Ditto VMAX",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh4.5-51",
@@ -23,6 +23,19 @@
       "number": "SV119",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV119",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh4.5sv-SV119",
+      "name": "Ditto VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV119",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Incolora"
       ],

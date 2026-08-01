@@ -1,6 +1,6 @@
 {
   "name": "Wailmer",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "bw6-25",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "me05-015",
+      "name": "Wailmer",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "015",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/015",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Asako Ito"
     },
     {
       "id": "sm12-45",

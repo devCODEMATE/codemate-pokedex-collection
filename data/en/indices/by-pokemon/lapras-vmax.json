@@ -1,6 +1,6 @@
 {
   "name": "Lapras VMAX",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh1-203",
@@ -36,6 +36,19 @@
       "number": "SV111",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV111",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV111",
+      "name": "Lapras VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV111",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Water"
       ],

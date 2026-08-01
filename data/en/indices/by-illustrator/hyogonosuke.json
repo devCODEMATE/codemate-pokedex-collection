@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 92,
+  "totalCards": 97,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -376,6 +376,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/057",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me05-036",
+      "name": "Litwick",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "036",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/036",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "HYOGONOSUKE"
     },
@@ -870,6 +883,58 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10/198",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh10.5tg-TG12",
+      "name": "Hoothoot",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12.5gg-GG01",
+      "name": "Hisuian Voltorb",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG01",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12.5tg-TG04",
+      "name": "Jynx",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12.5tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Grass"
       ],
       "illustrator": "HYOGONOSUKE"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Runerigus de Galar",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-102",
@@ -23,6 +23,19 @@
       "number": "SV066",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV066",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV066",
+      "name": "Runerigus de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV066",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

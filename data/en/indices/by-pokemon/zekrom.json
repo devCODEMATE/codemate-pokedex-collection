@@ -1,6 +1,6 @@
 {
   "name": "Zekrom",
-  "totalCards": 17,
+  "totalCards": 19,
   "cards": [
     {
       "id": "bw11-115",
@@ -133,6 +133,19 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "cel25cc-CC021",
+      "name": "Zekrom",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC021",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "sm3.5-35",
       "name": "Zekrom",
       "set": "sm3.5",
@@ -183,6 +196,19 @@
         "Lightning"
       ],
       "illustrator": "hatachu"
+    },
+    {
+      "id": "swsh9.5tg-TG05",
+      "name": "Zekrom",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "swsh9-TG05",

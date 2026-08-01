@@ -1,6 +1,6 @@
 {
   "name": "Litwick",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "B1-041",
@@ -105,6 +105,19 @@
         "Psychic"
       ],
       "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "me05-036",
+      "name": "Litwick",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "036",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/036",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
     },
     {
       "id": "sm11-27",

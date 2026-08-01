@@ -1,6 +1,6 @@
 {
   "name": "Toxtricity VMAX",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-196",
@@ -36,6 +36,19 @@
       "number": "SV113",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV113",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV113",
+      "name": "Toxtricity VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV113",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Lightning"
       ],

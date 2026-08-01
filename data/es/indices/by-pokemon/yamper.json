@@ -1,6 +1,6 @@
 {
   "name": "Yamper",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "me02-030",
@@ -75,6 +75,19 @@
       "number": "SV039",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV039",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV039",
+      "name": "Yamper",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV039",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],

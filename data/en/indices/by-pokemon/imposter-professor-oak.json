@@ -1,6 +1,6 @@
 {
   "name": "Imposter Professor Oak",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "cel25-73A",
@@ -8,6 +8,17 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "73A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "cel25cc-CC004",
+      "name": "Imposter Professor Oak",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC004",
       "rarity": "Classic Collection",
       "image": null,
       "types": null,

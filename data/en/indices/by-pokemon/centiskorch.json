@@ -1,6 +1,6 @@
 {
   "name": "Centiskorch",
-  "totalCards": 11,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-052",
@@ -27,6 +27,19 @@
         "Fire"
       ],
       "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "me05-010",
+      "name": "Centiskorch",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "010",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/010",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "sv05-037",
@@ -88,6 +101,19 @@
       "number": "SV019",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV019",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV019",
+      "name": "Centiskorch",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV019",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fire"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "danciao",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1a-084",
@@ -62,6 +62,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/284",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me05-035",
+      "name": "Spiritomb",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "035",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/035",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "danciao"
     },

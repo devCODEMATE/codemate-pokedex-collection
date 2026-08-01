@@ -1,6 +1,6 @@
 {
   "name": "Polteageist",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "sv03-098",
@@ -49,6 +49,19 @@
       "number": "SV053",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV053",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh4.5sv-SV053",
+      "name": "Polteageist",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV053",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

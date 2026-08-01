@@ -1,6 +1,6 @@
 {
   "name": "Zacian V",
-  "totalCards": 10,
+  "totalCards": 12,
   "cards": [
     {
       "id": "cel25-16",
@@ -14,6 +14,19 @@
         "Psychic"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "swsh10.5tg-TG21",
+      "name": "Zacian V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "aoki"
     },
     {
       "id": "swsh10-TG21",
@@ -79,6 +92,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG48",
+      "name": "Zacian V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG48",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Hataya"
     },
     {
       "id": "swsh1-211",

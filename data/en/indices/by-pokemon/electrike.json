@@ -1,6 +1,6 @@
 {
   "name": "Electrike",
-  "totalCards": 32,
+  "totalCards": 33,
   "cards": [
     {
       "id": "2015xy-7",
@@ -209,6 +209,19 @@
         "Lightning"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me05-023",
+      "name": "Electrike",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "023",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/023",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Dsuke"
     },
     {
       "id": "pl1-74",

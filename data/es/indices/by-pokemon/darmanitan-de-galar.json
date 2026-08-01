@@ -1,6 +1,6 @@
 {
   "name": "Darmanitan de Galar",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh2-48",
@@ -49,6 +49,19 @@
       "number": "SV024",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV024",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV024",
+      "name": "Darmanitan de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV024",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

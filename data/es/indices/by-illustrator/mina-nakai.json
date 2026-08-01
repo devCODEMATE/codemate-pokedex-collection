@@ -1,6 +1,6 @@
 {
   "name": "Mina Nakai",
-  "totalCards": 83,
+  "totalCards": 85,
   "cards": [
     {
       "id": "A1-017",
@@ -142,6 +142,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/014",
       "types": [
         "Fuego"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "me05-002",
+      "name": "Grubbin",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/002",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Mina Nakai"
     },
@@ -792,6 +805,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/17",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "swsh12.5gg-GG08",
+      "name": "Electivire",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Mina Nakai"
     },

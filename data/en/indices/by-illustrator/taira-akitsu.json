@@ -1,6 +1,6 @@
 {
   "name": "Taira Akitsu",
-  "totalCards": 59,
+  "totalCards": 65,
   "cards": [
     {
       "id": "A1-224",
@@ -134,6 +134,19 @@
       "number": "097",
       "rarity": "Illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me02/097",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "me05-020",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "020",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/020",
       "types": [
         "Water"
       ],
@@ -453,6 +466,67 @@
       "rarity": "None",
       "image": null,
       "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh10.5tg-TG03",
+      "name": "Kingdra",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh10.5tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11.5tg-TG23",
+      "name": "Adventurer's Discovery",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11.5tg-TG28",
+      "name": "Opal",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh12.5gg-GG06",
+      "name": "Manaphy",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG06",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
       "illustrator": "Taira Akitsu"
     },
     {

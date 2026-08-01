@@ -1,6 +1,6 @@
 {
   "name": "Bronzor",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A2-116",
@@ -53,6 +53,19 @@
         "Metálica"
       ],
       "illustrator": "OKUBO"
+    },
+    {
+      "id": "me05-063",
+      "name": "Bronzor",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "063",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/063",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Saboteri"
     },
     {
       "id": "sm5-86",

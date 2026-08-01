@@ -1,6 +1,6 @@
 {
   "name": "Mékayu",
-  "totalCards": 22,
+  "totalCards": 23,
   "cards": [
     {
       "id": "A3b-091",
@@ -129,6 +129,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/049",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "Mékayu"
+    },
+    {
+      "id": "me05-090",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "090",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/090",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Mékayu"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Jerky",
-  "totalCards": 51,
+  "totalCards": 53,
   "cards": [
     {
       "id": "A1-247",
@@ -246,6 +246,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/040",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "me05-092",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "092",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/092",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Jerky"
     },
@@ -662,6 +675,19 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10/188",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "swsh12.5gg-GG39",
+      "name": "Lumineon V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG39",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
       ],
       "illustrator": "Jerky"
     }

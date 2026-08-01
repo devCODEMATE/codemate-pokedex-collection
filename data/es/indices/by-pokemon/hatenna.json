@@ -1,6 +1,6 @@
 {
   "name": "Hatenna",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "2024sv-5",
@@ -49,6 +49,19 @@
       "number": "SV054",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV054",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV054",
+      "name": "Hatenna",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV054",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

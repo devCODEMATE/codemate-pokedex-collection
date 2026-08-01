@@ -1,6 +1,6 @@
 {
   "name": "Bronzong",
-  "totalCards": 27,
+  "totalCards": 29,
   "cards": [
     {
       "id": "A2-117",
@@ -107,6 +107,19 @@
       "illustrator": "Masako Tomii"
     },
     {
+      "id": "me05-064",
+      "name": "Bronzong",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "064",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/064",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Uta"
+    },
+    {
       "id": "pl4-14",
       "name": "Bronzong",
       "set": "pl4",
@@ -209,6 +222,19 @@
         "Metal"
       ],
       "illustrator": "kawayoo"
+    },
+    {
+      "id": "swsh10.5tg-TG11",
+      "name": "Bronzong",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Hataya"
     },
     {
       "id": "swsh10-112",

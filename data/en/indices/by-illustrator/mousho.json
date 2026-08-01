@@ -1,6 +1,6 @@
 {
   "name": "Mousho",
-  "totalCards": 22,
+  "totalCards": 23,
   "cards": [
     {
       "id": "A1a-050",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/050",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "Mousho"
+    },
+    {
+      "id": "me05-005",
+      "name": "Poltchageist",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "005",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/005",
+      "types": [
+        "Grass"
       ],
       "illustrator": "Mousho"
     },

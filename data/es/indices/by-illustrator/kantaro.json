@@ -1,6 +1,6 @@
 {
   "name": "kantaro",
-  "totalCards": 51,
+  "totalCards": 52,
   "cards": [
     {
       "id": "2023sv-7",
@@ -634,6 +634,17 @@
       "number": "222",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/sv/sv10/222",
+      "types": null,
+      "illustrator": "kantaro"
+    },
+    {
+      "id": "swsh12.5gg-GG59",
+      "name": "Experimento de Acromo",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG59",
+      "rarity": "Ultra Rara",
+      "image": null,
       "types": null,
       "illustrator": "kantaro"
     }

@@ -1,6 +1,6 @@
 {
   "name": "Barraskewda",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "sv10-063",
@@ -36,6 +36,19 @@
       "number": "SV032",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV032",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV032",
+      "name": "Barraskewda",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV032",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

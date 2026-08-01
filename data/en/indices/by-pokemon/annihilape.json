@@ -1,6 +1,6 @@
 {
   "name": "Annihilape",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2a-057",
@@ -14,6 +14,19 @@
         "Fighting"
       ],
       "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me05-041",
+      "name": "Annihilape",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/041",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Haru Akasaka"
     },
     {
       "id": "sv01-109",

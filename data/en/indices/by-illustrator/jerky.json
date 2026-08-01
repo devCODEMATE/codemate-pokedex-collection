@@ -1,6 +1,6 @@
 {
   "name": "Jerky",
-  "totalCards": 55,
+  "totalCards": 57,
   "cards": [
     {
       "id": "A1-247",
@@ -285,6 +285,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/040",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "me05-092",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "092",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/092",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Jerky"
     },
@@ -714,6 +727,19 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10/188",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "swsh12.5gg-GG39",
+      "name": "Lumineon V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG39",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
       ],
       "illustrator": "Jerky"
     }

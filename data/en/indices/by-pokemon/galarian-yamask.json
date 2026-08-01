@@ -1,6 +1,6 @@
 {
   "name": "Galarian Yamask",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-101",
@@ -23,6 +23,19 @@
       "number": "SV065",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV065",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV065",
+      "name": "Galarian Yamask",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV065",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Lampent",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "bw3-59",
@@ -53,6 +53,19 @@
         "Fuego"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-037",
+      "name": "Lampent",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "037",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/037",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sowsow"
     },
     {
       "id": "sm11-29",

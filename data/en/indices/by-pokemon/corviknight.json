@@ -1,6 +1,6 @@
 {
   "name": "Corviknight",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "B1-175",
@@ -75,6 +75,19 @@
       "number": "SV089",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV089",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV089",
+      "name": "Corviknight",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV089",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

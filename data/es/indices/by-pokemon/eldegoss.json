@@ -1,6 +1,6 @@
 {
   "name": "Eldegoss",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "sv07-011",
@@ -49,6 +49,19 @@
       "number": "SV011",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV011",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV011",
+      "name": "Eldegoss",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV011",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

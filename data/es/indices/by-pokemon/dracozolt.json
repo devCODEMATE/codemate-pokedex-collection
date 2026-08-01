@@ -1,6 +1,6 @@
 {
   "name": "Dracozolt",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-65",
@@ -23,6 +23,19 @@
       "number": "SV045",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV045",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV045",
+      "name": "Dracozolt",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV045",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],

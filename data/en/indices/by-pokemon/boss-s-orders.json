@@ -1,6 +1,6 @@
 {
   "name": "Boss's Orders",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "me01-114",
@@ -67,6 +67,17 @@
       "image": "https://assets.tcgdex.net/en/sv/sv02/265",
       "types": null,
       "illustrator": "hncl"
+    },
+    {
+      "id": "swsh11.5tg-TG24",
+      "name": "Boss's Orders",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "NC Empire"
     },
     {
       "id": "swsh11-TG24",

@@ -1,6 +1,6 @@
 {
   "name": "Lampent",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "B1-042",
@@ -79,6 +79,19 @@
         "Fire"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-037",
+      "name": "Lampent",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "037",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/037",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sowsow"
     },
     {
       "id": "sm11-29",

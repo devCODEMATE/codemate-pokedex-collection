@@ -1,6 +1,6 @@
 {
   "name": "Greedent",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "P-A-091",
@@ -101,6 +101,19 @@
       "number": "SV100",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV100",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV100",
+      "name": "Greedent",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV100",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

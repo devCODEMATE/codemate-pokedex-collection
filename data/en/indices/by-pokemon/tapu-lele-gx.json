@@ -1,6 +1,6 @@
 {
   "name": "Tapu Lele GX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "cel25-60A",
@@ -8,6 +8,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "60A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "cel25cc-CC025",
+      "name": "Tapu Lele GX",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC025",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

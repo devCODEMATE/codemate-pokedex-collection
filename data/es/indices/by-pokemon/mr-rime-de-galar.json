@@ -1,6 +1,6 @@
 {
   "name": "Mr. Rime de Galar",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh2-38",
@@ -36,6 +36,19 @@
       "number": "SV021",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV021",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV021",
+      "name": "Mr. Rime de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV021",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

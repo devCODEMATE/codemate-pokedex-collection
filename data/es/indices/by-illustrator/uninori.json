@@ -1,6 +1,6 @@
 {
   "name": "Uninori",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
     {
       "id": "me01-015",
@@ -103,6 +103,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/039",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
+      "id": "me05-024",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "024",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/024",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Uninori"
     },

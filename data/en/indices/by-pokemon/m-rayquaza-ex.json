@@ -1,6 +1,6 @@
 {
   "name": "M Rayquaza EX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "cel25-76A",
@@ -8,6 +8,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "76A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "cel25cc-CC024",
+      "name": "M Rayquaza EX",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC024",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

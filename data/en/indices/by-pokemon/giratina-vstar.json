@@ -1,6 +1,6 @@
 {
   "name": "Giratina VSTAR",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh11-131",
@@ -53,6 +53,19 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG69",
+      "name": "Giratina VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG69",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "AKIRA EGAWA"
     }
   ]
 }

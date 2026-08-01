@@ -1,6 +1,6 @@
 {
   "name": "Castform",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "dp6-48",
@@ -53,6 +53,19 @@
         "Colorless"
       ],
       "illustrator": "sui"
+    },
+    {
+      "id": "swsh11.5tg-TG11",
+      "name": "Castform",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Atsushi Furusawa"
     },
     {
       "id": "swsh11-TG11",

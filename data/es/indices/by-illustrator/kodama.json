@@ -1,6 +1,6 @@
 {
   "name": "kodama",
-  "totalCards": 102,
+  "totalCards": 106,
   "cards": [
     {
       "id": "A1-040",
@@ -233,6 +233,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/006",
       "types": [
         "Planta"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me05-047",
+      "name": "Koraidon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "047",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/047",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "kodama"
     },
@@ -955,6 +968,32 @@
       "illustrator": "kodama"
     },
     {
+      "id": "swsh11.5tg-TG21",
+      "name": "Eternatus V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh12.5gg-GG51",
+      "name": "Samurott de Hisui V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG51",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kodama"
+    },
+    {
       "id": "swsh1-6",
       "name": "Whimsicott",
       "set": "swsh1",
@@ -1263,6 +1302,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh8/81",
       "types": [
         "Agua"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh9.5tg-TG19",
+      "name": "Urshifu Golpe Brusco VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
       ],
       "illustrator": "kodama"
     },

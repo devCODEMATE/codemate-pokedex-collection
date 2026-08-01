@@ -1,6 +1,6 @@
 {
   "name": "Scav",
-  "totalCards": 42,
+  "totalCards": 44,
   "cards": [
     {
       "id": "A1-186",
@@ -545,6 +545,32 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10/088",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "swsh12.5gg-GG12",
+      "name": "Deoxys",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG12",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "swsh9.5tg-TG21",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
       ],
       "illustrator": "Scav"
     }

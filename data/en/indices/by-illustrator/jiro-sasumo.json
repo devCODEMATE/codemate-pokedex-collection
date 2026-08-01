@@ -1,6 +1,6 @@
 {
   "name": "Jiro Sasumo",
-  "totalCards": 21,
+  "totalCards": 27,
   "cards": [
     {
       "id": "A3a-085",
@@ -88,6 +88,32 @@
       "image": "https://assets.tcgdex.net/en/me/me02/098",
       "types": [
         "Water"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-012",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "012",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/012",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-085",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "085",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/085",
+      "types": [
+        "Grass"
       ],
       "illustrator": "Jiro Sasumo"
     },
@@ -270,6 +296,56 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/101",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh10.5tg-TG20",
+      "name": "Galarian Moltres V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh10.5tg-TG24",
+      "name": "Allister",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh12.5gg-GG35",
+      "name": "Leafeon VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG35",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh9.5tg-TG02",
+      "name": "Vaporeon",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG02",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
       ],
       "illustrator": "Jiro Sasumo"
     }

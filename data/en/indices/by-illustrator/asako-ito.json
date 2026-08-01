@@ -1,6 +1,6 @@
 {
   "name": "Asako Ito",
-  "totalCards": 36,
+  "totalCards": 38,
   "cards": [
     {
       "id": "A1-100",
@@ -77,6 +77,19 @@
       "image": "https://assets.tcgdex.net/en/tcgp/B1/107",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "me05-015",
+      "name": "Wailmer",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "015",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/015",
+      "types": [
+        "Water"
       ],
       "illustrator": "Asako Ito"
     },
@@ -363,6 +376,19 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10.5b/151",
       "types": [
         "Colorless"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "swsh12.5gg-GG19",
+      "name": "Altaria",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG19",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Dragon"
       ],
       "illustrator": "Asako Ito"
     },

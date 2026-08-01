@@ -1,6 +1,6 @@
 {
   "name": "Annihilape",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2a-057",
@@ -14,6 +14,19 @@
         "Lucha"
       ],
       "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me05-041",
+      "name": "Annihilape",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/041",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Haru Akasaka"
     },
     {
       "id": "sv01-109",

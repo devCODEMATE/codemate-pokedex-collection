@@ -1,6 +1,6 @@
 {
   "name": "Haru Akasaka",
-  "totalCards": 17,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A1-234",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/063",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
+      "id": "me05-041",
+      "name": "Annihilape",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/041",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Haru Akasaka"
     },
@@ -220,6 +233,19 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10.5w/123",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
+      "id": "swsh12.5gg-GG54",
+      "name": "Zamazenta V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG54",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
       ],
       "illustrator": "Haru Akasaka"
     }

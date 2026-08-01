@@ -1,6 +1,6 @@
 {
   "name": "Grubbin",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A3-013",
@@ -27,6 +27,19 @@
         "Planta"
       ],
       "illustrator": "Jerky"
+    },
+    {
+      "id": "me05-002",
+      "name": "Grubbin",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/002",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Mina Nakai"
     },
     {
       "id": "sm10-18",

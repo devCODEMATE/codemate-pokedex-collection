@@ -1,6 +1,6 @@
 {
   "name": "Hitoshi Ariga",
-  "totalCards": 141,
+  "totalCards": 145,
   "cards": [
     {
       "id": "2023sv-9",
@@ -937,6 +937,32 @@
       "illustrator": "Hitoshi Ariga"
     },
     {
+      "id": "swsh10.5tg-TG15",
+      "name": "Calyrex Jinete Glacial VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh11.5tg-TG09",
+      "name": "Spiritomb",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
       "id": "swsh1-108",
       "name": "Silicobra",
       "set": "swsh1",
@@ -1186,6 +1212,32 @@
       "number": "SV075",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV075",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV017",
+      "name": "Cinderace",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV017",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV075",
+      "name": "Stonjourner",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV075",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

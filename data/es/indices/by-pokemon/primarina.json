@@ -1,6 +1,6 @@
 {
   "name": "Primarina",
-  "totalCards": 3,
+  "totalCards": 5,
   "cards": [
     {
       "id": "A3-048",
@@ -14,6 +14,32 @@
         "Agua"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-020",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "020",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/020",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "me05-088",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "088",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/088",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "satoma"
     },
     {
       "id": "sm1-41",

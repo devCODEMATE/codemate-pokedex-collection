@@ -1,6 +1,6 @@
 {
   "name": "saino misaki",
-  "totalCards": 42,
+  "totalCards": 48,
   "cards": [
     {
       "id": "A1-215",
@@ -527,6 +527,80 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/088",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh11.5tg-TG02",
+      "name": "Roserade",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG02",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh11.5tg-TG27",
+      "name": "Nessa",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh12.5gg-GG64",
+      "name": "Melony",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG64",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh12.5tg-TG03",
+      "name": "Flaaffy",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh12.5tg-TG17",
+      "name": "Mawile V",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh9.5tg-TG16",
+      "name": "Mimikyu V",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
       ],
       "illustrator": "saino misaki"
     }

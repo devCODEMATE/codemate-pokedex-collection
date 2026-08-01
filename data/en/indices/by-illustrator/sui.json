@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 222,
+  "totalCards": 224,
   "cards": [
     {
       "id": "2011bw-5",
@@ -2183,6 +2183,19 @@
       "illustrator": "sui"
     },
     {
+      "id": "swsh12.5gg-GG47",
+      "name": "Hatterene VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG47",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sui"
+    },
+    {
       "id": "swsh1-97",
       "name": "Rhyhorn",
       "set": "swsh1",
@@ -2387,6 +2400,19 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh7/38",
       "types": [
         "Water"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "swsh9.5tg-TG15",
+      "name": "Sylveon VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
       ],
       "illustrator": "sui"
     },

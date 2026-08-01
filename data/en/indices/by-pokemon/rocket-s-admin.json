@@ -1,6 +1,6 @@
 {
   "name": "Rocket's Admin.",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "cel25-86A",
@@ -8,6 +8,17 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "86A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "cel25cc-CC012",
+      "name": "Rocket's Admin.",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC012",
       "rarity": "Classic Collection",
       "image": null,
       "types": null,

@@ -1,6 +1,6 @@
 {
   "name": "Bastiodon",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A2-114",
@@ -27,6 +27,32 @@
         "Metal"
       ],
       "illustrator": "Kazuyuki Kano"
+    },
+    {
+      "id": "me05-062",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "062",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/062",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "me05-093",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "093",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/093",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
     },
     {
       "id": "pl1-20",

@@ -1,6 +1,6 @@
 {
   "name": "kirisAki",
-  "totalCards": 194,
+  "totalCards": 200,
   "cards": [
     {
       "id": "2016xy-1",
@@ -1388,6 +1388,32 @@
       "illustrator": "kirisAki"
     },
     {
+      "id": "swsh10.5tg-TG06",
+      "name": "Wyrdeer",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG06",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh10.5tg-TG19",
+      "name": "Galarian Zapdos V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
       "id": "swsh1-117",
       "name": "Galarian Zigzagoon",
       "set": "swsh1",
@@ -1458,6 +1484,17 @@
       "number": "176",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/176",
+      "types": null,
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh12.5tg-TG26",
+      "name": "Professor Burnet",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Full Art Trainer",
+      "image": null,
       "types": null,
       "illustrator": "kirisAki"
     },
@@ -1740,6 +1777,45 @@
       "number": "SV094",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV094",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV038",
+      "name": "Rotom",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV038",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV089",
+      "name": "Corviknight",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV089",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV094",
+      "name": "Cinccino",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV094",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

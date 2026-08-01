@@ -1,6 +1,6 @@
 {
   "name": "Rowlet",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "2022swsh-2",
@@ -231,6 +231,19 @@
       "number": "SV001",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV001",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV001",
+      "name": "Rowlet",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV001",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Yuriko Akase",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A2a-079",
@@ -49,6 +49,19 @@
       "number": "054",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/me/me04/054",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
+    {
+      "id": "me05-051",
+      "name": "Inkay",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "051",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/051",
       "types": [
         "Oscura"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Minccino",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1-212",
@@ -192,6 +192,19 @@
       "number": "SV093",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV093",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV093",
+      "name": "Minccino",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV093",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

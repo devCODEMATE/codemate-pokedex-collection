@@ -1,6 +1,6 @@
 {
   "name": "Galarian Darumaka",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-47",
@@ -36,6 +36,19 @@
       "number": "SV023",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV023",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV023",
+      "name": "Galarian Darumaka",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV023",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

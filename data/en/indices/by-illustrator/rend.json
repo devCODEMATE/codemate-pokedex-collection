@@ -1,6 +1,6 @@
 {
   "name": "REND",
-  "totalCards": 30,
+  "totalCards": 31,
   "cards": [
     {
       "id": "A2-133",
@@ -192,6 +192,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02/080",
       "types": [
         "Colorless"
+      ],
+      "illustrator": "REND"
+    },
+    {
+      "id": "me05-115",
+      "name": "Mega Chandelure ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "115",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/115",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "REND"
     },

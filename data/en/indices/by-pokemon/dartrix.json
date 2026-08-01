@@ -1,6 +1,6 @@
 {
   "name": "Dartrix",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A3-011",
@@ -166,6 +166,19 @@
       "number": "SV002",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV002",
+      "name": "Dartrix",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV002",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],

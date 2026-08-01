@@ -1,6 +1,6 @@
 {
   "name": "5ban Graphics",
-  "totalCards": 1670,
+  "totalCards": 1706,
   "cards": [
     {
       "id": "2014xy-10",
@@ -3688,6 +3688,71 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "cel25cc-CC020",
+      "name": "Reshiram",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC020",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "cel25cc-CC021",
+      "name": "Zekrom",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC021",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "cel25cc-CC023",
+      "name": "Xerneas EX",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC023",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Fairy"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "cel25cc-CC024",
+      "name": "M Rayquaza EX",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC024",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "cel25cc-CC025",
+      "name": "Tapu Lele GX",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC025",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "dc1-33",
       "name": "Double Aqua Energy",
       "set": "dc1",
@@ -4908,6 +4973,201 @@
       "image": "https://assets.tcgdex.net/en/me/me04/105",
       "types": [
         "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-004",
+      "name": "Lurantis ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "004",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-008",
+      "name": "Mega Delphox ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "008",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/008",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-016",
+      "name": "Wailord ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "016",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/016",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-027",
+      "name": "Mega Zeraora ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "027",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/027",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-031",
+      "name": "Mega Slowbro ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "031",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/031",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-038",
+      "name": "Mega Chandelure ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "038",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/038",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-048",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "048",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/048",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-096",
+      "name": "Lurantis ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "096",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/096",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-097",
+      "name": "Wailord ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "097",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/097",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-098",
+      "name": "Mega Zeraora ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "098",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/098",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-099",
+      "name": "Mega Chandelure ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "099",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/099",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-100",
+      "name": "Rampardos ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "100",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/100",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-101",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "101",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/101",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-102",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "102",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/102",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-120",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "120",
+      "rarity": "Mega Hyper Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/120",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "5ban Graphics"
     },
@@ -13693,6 +13953,45 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh10.5tg-TG29",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh10.5tg-TG30",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh11.5tg-TG30",
+      "name": "Mew VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "swsh1-115",
       "name": "Stonjourner V",
       "set": "swsh1",
@@ -14883,6 +15182,175 @@
       "number": "SV122",
       "rarity": "Secret Rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV122",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV105",
+      "name": "Rillaboom V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV105",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV106",
+      "name": "Rillaboom VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV106",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV108",
+      "name": "Centiskorch V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV108",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV109",
+      "name": "Centiskorch VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV109",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV110",
+      "name": "Lapras V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV110",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV111",
+      "name": "Lapras VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV111",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV112",
+      "name": "Toxtricity V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV112",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV113",
+      "name": "Toxtricity VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV113",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV114",
+      "name": "Indeedee V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV114",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV117",
+      "name": "Grimmsnarl VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV117",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV120",
+      "name": "Dubwool V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV120",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV121",
+      "name": "Eternatus V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV121",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV122",
+      "name": "Eternatus VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV122",
+      "rarity": "Secret Rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

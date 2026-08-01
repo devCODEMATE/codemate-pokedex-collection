@@ -1,6 +1,6 @@
 {
   "name": "Uninori",
-  "totalCards": 26,
+  "totalCards": 27,
   "cards": [
     {
       "id": "A4-182",
@@ -129,6 +129,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/039",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
+      "id": "me05-024",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "024",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/024",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "Uninori"
     },

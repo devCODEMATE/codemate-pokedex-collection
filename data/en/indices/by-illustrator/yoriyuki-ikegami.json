@@ -1,6 +1,6 @@
 {
   "name": "Yoriyuki Ikegami",
-  "totalCards": 26,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A1-214",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/067",
       "types": [
         "Dragon"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "id": "me05-093",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "093",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/093",
+      "types": [
+        "Metal"
       ],
       "illustrator": "Yoriyuki Ikegami"
     },
@@ -338,6 +351,17 @@
       "types": [
         "Water"
       ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "id": "swsh12.5gg-GG61",
+      "name": "Gardenia's Vigor",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG61",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
       "illustrator": "Yoriyuki Ikegami"
     }
   ]

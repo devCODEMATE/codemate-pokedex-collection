@@ -1,6 +1,6 @@
 {
   "name": "Regigigas VSTAR",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-114",
@@ -27,6 +27,19 @@
         "Colorless"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG55",
+      "name": "Regigigas VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG55",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Aya Kusube"
     }
   ]
 }

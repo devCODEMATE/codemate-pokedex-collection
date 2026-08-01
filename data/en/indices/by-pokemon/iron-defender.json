@@ -1,6 +1,6 @@
 {
   "name": "Iron Defender",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "me01-118",
@@ -10,6 +10,17 @@
       "number": "118",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/me/me01/118",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-110",
+      "name": "Iron Defender",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "110",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/110",
       "types": null,
       "illustrator": "Studio Bora Inc."
     }

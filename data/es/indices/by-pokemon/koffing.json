@@ -1,6 +1,6 @@
 {
   "name": "Koffing",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1-176",
@@ -166,6 +166,19 @@
       "number": "SV076",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV076",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Yumi"
+    },
+    {
+      "id": "swsh4.5sv-SV076",
+      "name": "Koffing",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV076",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

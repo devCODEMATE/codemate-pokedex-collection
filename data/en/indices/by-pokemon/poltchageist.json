@@ -1,7 +1,20 @@
 {
   "name": "Poltchageist",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "me05-005",
+      "name": "Poltchageist",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "005",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/005",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mousho"
+    },
     {
       "id": "sv06-020",
       "name": "Poltchageist",

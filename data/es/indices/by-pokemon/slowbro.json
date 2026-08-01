@@ -1,6 +1,6 @@
 {
   "name": "Slowbro",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1-119",
@@ -27,6 +27,32 @@
         "Agua"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-030",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "030",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/030",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "CHORISO"
+    },
+    {
+      "id": "me05-090",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "090",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/090",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mékayu"
     },
     {
       "id": "sm10-43",

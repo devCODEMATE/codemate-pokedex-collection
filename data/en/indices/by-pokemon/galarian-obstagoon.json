@@ -1,6 +1,6 @@
 {
   "name": "Galarian Obstagoon",
-  "totalCards": 12,
+  "totalCards": 14,
   "cards": [
     {
       "id": "B2-100",
@@ -55,6 +55,19 @@
       "illustrator": "Krgc"
     },
     {
+      "id": "swsh10.5tg-TG10",
+      "name": "Galarian Obstagoon",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh10-TG10",
       "name": "Galarian Obstagoon",
       "set": "swsh10",
@@ -101,6 +114,19 @@
       "number": "SV080",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV080",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV080",
+      "name": "Galarian Obstagoon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV080",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

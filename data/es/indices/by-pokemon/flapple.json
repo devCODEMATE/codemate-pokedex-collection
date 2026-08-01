@@ -1,6 +1,6 @@
 {
   "name": "Flapple",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
     {
       "id": "sv08-139",
@@ -27,6 +27,19 @@
         "Dragón"
       ],
       "illustrator": "Uninori"
+    },
+    {
+      "id": "swsh10.5tg-TG02",
+      "name": "Flapple",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Misaki Hashimoto"
     },
     {
       "id": "swsh10-TG02",
@@ -62,6 +75,19 @@
       "number": "SV013",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV013",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV013",
+      "name": "Flapple",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV013",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

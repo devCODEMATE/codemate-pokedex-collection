@@ -1,6 +1,6 @@
 {
   "name": "Stunfisk de Galar",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "sv09-106",
@@ -49,6 +49,19 @@
       "number": "SV088",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV088",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV088",
+      "name": "Stunfisk de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV088",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

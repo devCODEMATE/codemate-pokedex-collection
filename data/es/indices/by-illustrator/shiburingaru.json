@@ -1,6 +1,6 @@
 {
   "name": "Shiburingaru",
-  "totalCards": 32,
+  "totalCards": 34,
   "cards": [
     {
       "id": "A1-191",
@@ -64,6 +64,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/031",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "me05-049",
+      "name": "Vullaby",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "049",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/049",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Shiburingaru"
     },
@@ -402,6 +415,19 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/120",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "swsh9.5tg-TG09",
+      "name": "Ariados",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Shiburingaru"
     },

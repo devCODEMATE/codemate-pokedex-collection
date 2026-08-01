@@ -1,6 +1,6 @@
 {
   "name": "Grapploct",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A1-163",
@@ -62,6 +62,19 @@
       "number": "SV073",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV073",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV073",
+      "name": "Grapploct",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV073",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

@@ -1,7 +1,20 @@
 {
   "name": "Malamar",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
+    {
+      "id": "me05-052",
+      "name": "Malamar",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "052",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/052",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Naoki Saito"
+    },
     {
       "id": "sm10-119",
       "name": "Malamar",
@@ -92,6 +105,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG06",
+      "name": "Malamar",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Fumie Kittaka"
     },
     {
       "id": "swsh12-TG06",

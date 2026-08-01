@@ -1,6 +1,6 @@
 {
   "name": "Cufant",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "sv02-149",
@@ -101,6 +101,19 @@
       "number": "SV090",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV090",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV090",
+      "name": "Cufant",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV090",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

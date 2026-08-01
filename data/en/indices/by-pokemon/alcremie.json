@@ -1,6 +1,6 @@
 {
   "name": "Alcremie",
-  "totalCards": 10,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A3b-037",
@@ -81,6 +81,19 @@
       "illustrator": "MAHOU"
     },
     {
+      "id": "swsh4.5sv-SV058",
+      "name": "Alcremie",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV058",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
       "id": "swsh4-81",
       "name": "Alcremie",
       "set": "swsh4",
@@ -92,6 +105,19 @@
         "Psychic"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh9.5tg-TG08",
+      "name": "Alcremie",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG08",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "OKACHEKE"
     },
     {
       "id": "swsh9-071",

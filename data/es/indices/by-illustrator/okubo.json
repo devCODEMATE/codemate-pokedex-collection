@@ -1,6 +1,6 @@
 {
   "name": "OKUBO",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A2-038",
@@ -88,6 +88,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/062",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me05-014",
+      "name": "Seaking",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "014",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/014",
+      "types": [
+        "Agua"
       ],
       "illustrator": "OKUBO"
     },

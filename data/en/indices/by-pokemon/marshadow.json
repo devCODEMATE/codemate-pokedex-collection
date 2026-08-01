@@ -1,6 +1,6 @@
 {
   "name": "Marshadow",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1a-047",
@@ -53,6 +53,19 @@
         "Fighting"
       ],
       "illustrator": "0313"
+    },
+    {
+      "id": "me05-040",
+      "name": "Marshadow",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "040",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/040",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Nakamura Ippan"
     },
     {
       "id": "sm10-81",

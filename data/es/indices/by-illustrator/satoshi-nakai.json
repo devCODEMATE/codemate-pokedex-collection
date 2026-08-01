@@ -1,6 +1,6 @@
 {
   "name": "SATOSHI NAKAI",
-  "totalCards": 55,
+  "totalCards": 60,
   "cards": [
     {
       "id": "A1-099",
@@ -569,6 +569,71 @@
       "number": "SV084",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV084",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV009",
+      "name": "Orbeetle",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV009",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV019",
+      "name": "Centiskorch",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV019",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV023",
+      "name": "Darumaka de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV023",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV036",
+      "name": "Dracovish",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV036",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV084",
+      "name": "Morgrem",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV084",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

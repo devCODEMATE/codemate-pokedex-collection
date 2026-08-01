@@ -1,6 +1,6 @@
 {
   "name": "MINAMINAMI Take",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
     {
       "id": "A1a-028",
@@ -129,6 +129,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/095",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "MINAMINAMI Take"
+    },
+    {
+      "id": "me05-019",
+      "name": "Brionne",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "019",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/019",
+      "types": [
+        "Agua"
       ],
       "illustrator": "MINAMINAMI Take"
     },

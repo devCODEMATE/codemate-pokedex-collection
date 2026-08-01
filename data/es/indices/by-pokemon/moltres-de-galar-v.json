@@ -1,7 +1,20 @@
 {
   "name": "Moltres de Galar V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG20",
+      "name": "Moltres de Galar V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
     {
       "id": "swsh10-TG20",
       "name": "Moltres de Galar V",

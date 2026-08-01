@@ -1,6 +1,6 @@
 {
   "name": "Slowpoke",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-118",
@@ -40,6 +40,19 @@
         "Agua"
       ],
       "illustrator": "MAHOU"
+    },
+    {
+      "id": "me05-029",
+      "name": "Slowpoke",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "029",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/029",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Nelnal"
     },
     {
       "id": "sm10-42",

@@ -1,6 +1,6 @@
 {
   "name": "MAHOU",
-  "totalCards": 170,
+  "totalCards": 174,
   "cards": [
     {
       "id": "2011bw-12",
@@ -1739,6 +1739,58 @@
       "number": "SV093",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV093",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV015",
+      "name": "Scorbunny",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV015",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV052",
+      "name": "Sinistea",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV052",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV058",
+      "name": "Alcremie",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV058",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV093",
+      "name": "Minccino",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV093",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

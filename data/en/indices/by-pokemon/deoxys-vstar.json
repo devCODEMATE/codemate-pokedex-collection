@@ -1,6 +1,6 @@
 {
   "name": "Deoxys VSTAR",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-GG46",
@@ -14,6 +14,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG46",
+      "name": "Deoxys VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG46",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "DOM"
     },
     {
       "id": "swshp-SWSH268",

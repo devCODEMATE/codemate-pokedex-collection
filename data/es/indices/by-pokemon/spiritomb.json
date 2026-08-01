@@ -1,6 +1,6 @@
 {
   "name": "Spiritomb",
-  "totalCards": 19,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A2-104",
@@ -66,6 +66,19 @@
         "Oscura"
       ],
       "illustrator": "IKEDA Saki"
+    },
+    {
+      "id": "me05-035",
+      "name": "Spiritomb",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "035",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/035",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "danciao"
     },
     {
       "id": "sm10-112",
@@ -157,6 +170,19 @@
         "Psíquico"
       ],
       "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh11.5tg-TG09",
+      "name": "Spiritomb",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Hitoshi Ariga"
     },
     {
       "id": "swsh11-117",

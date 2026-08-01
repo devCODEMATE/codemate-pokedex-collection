@@ -1,6 +1,6 @@
 {
   "name": "Venusaur",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1-003",
@@ -99,6 +99,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "15A1",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "cel25cc-CC003",
+      "name": "Venusaur",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC003",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

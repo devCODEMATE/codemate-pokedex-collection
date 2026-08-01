@@ -1,7 +1,18 @@
 {
   "name": "Adventurer's Discovery",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG23",
+      "name": "Adventurer's Discovery",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
     {
       "id": "swsh11-TG23",
       "name": "Adventurer's Discovery",

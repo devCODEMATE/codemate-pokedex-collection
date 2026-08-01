@@ -1,6 +1,6 @@
 {
   "name": "REND",
-  "totalCards": 26,
+  "totalCards": 27,
   "cards": [
     {
       "id": "A2-133",
@@ -140,6 +140,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02/080",
       "types": [
         "Incolora"
+      ],
+      "illustrator": "REND"
+    },
+    {
+      "id": "me05-115",
+      "name": "Mega-Chandelure ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "115",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me05/115",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "REND"
     },

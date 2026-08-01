@@ -1,6 +1,6 @@
 {
   "name": "Yoriyuki Ikegami",
-  "totalCards": 25,
+  "totalCards": 27,
   "cards": [
     {
       "id": "A1-214",
@@ -103,6 +103,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/067",
       "types": [
         "Dragón"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "id": "me05-093",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "093",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/093",
+      "types": [
+        "Metálica"
       ],
       "illustrator": "Yoriyuki Ikegami"
     },
@@ -325,6 +338,17 @@
       "types": [
         "Agua"
       ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "id": "swsh12.5gg-GG61",
+      "name": "Vigor de Gardenia",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG61",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
       "illustrator": "Yoriyuki Ikegami"
     }
   ]

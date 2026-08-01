@@ -1,6 +1,6 @@
 {
   "name": "Nickit",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "me01-089",
@@ -14,6 +14,19 @@
         "Darkness"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me05-053",
+      "name": "Nickit",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "053",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/053",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Krgc"
     },
     {
       "id": "sv04-119",
@@ -101,6 +114,19 @@
       "number": "SV081",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV081",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV081",
+      "name": "Nickit",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV081",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

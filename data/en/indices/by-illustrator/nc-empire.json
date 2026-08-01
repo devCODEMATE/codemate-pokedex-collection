@@ -1,6 +1,6 @@
 {
   "name": "NC Empire",
-  "totalCards": 38,
+  "totalCards": 42,
   "cards": [
     {
       "id": "A1-277",
@@ -101,6 +101,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02/015",
       "types": [
         "Fire"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "me05-117",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "117",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/117",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "NC Empire"
     },
@@ -242,6 +255,30 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/047",
       "types": [
         "Fire"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh11.5tg-TG24",
+      "name": "Boss's Orders",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh12.5gg-GG17",
+      "name": "Thievul",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG17",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
       ],
       "illustrator": "NC Empire"
     },
@@ -470,6 +507,19 @@
       "number": "162",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/swsh/swsh8/162",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh9.5tg-TG10",
+      "name": "Houndoom",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

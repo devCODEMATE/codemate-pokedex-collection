@@ -1,6 +1,6 @@
 {
   "name": "Rotom",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
     {
       "id": "A2-062",
@@ -270,6 +270,19 @@
       "number": "SV038",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV038",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV038",
+      "name": "Rotom",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV038",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lightning"
       ],

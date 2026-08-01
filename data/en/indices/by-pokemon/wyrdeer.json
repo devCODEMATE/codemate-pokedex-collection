@@ -1,7 +1,20 @@
 {
   "name": "Wyrdeer",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG06",
+      "name": "Wyrdeer",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG06",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "kirisAki"
+    },
     {
       "id": "swsh10-069",
       "name": "Wyrdeer",

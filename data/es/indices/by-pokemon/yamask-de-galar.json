@@ -1,6 +1,6 @@
 {
   "name": "Yamask de Galar",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-101",
@@ -23,6 +23,19 @@
       "number": "SV065",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV065",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV065",
+      "name": "Yamask de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV065",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

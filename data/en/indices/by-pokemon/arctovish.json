@@ -1,6 +1,6 @@
 {
   "name": "Arctovish",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-54",
@@ -23,6 +23,19 @@
       "number": "SV037",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV037",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV037",
+      "name": "Arctovish",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV037",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

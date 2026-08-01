@@ -1,6 +1,6 @@
 {
   "name": "Charjabug",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A3-064",
@@ -27,6 +27,19 @@
         "Lightning"
       ],
       "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "me05-025",
+      "name": "Charjabug",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "025",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/025",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Kazuhisa Uragami"
     },
     {
       "id": "sm10-58",

@@ -1,6 +1,6 @@
 {
   "name": "Palafin",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "B2a-028",
@@ -14,6 +14,19 @@
         "Water"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me05-022",
+      "name": "Palafin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "022",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/022",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "satoma"
     },
     {
       "id": "sv03-062",

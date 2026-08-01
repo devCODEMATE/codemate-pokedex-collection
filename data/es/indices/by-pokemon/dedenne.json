@@ -1,6 +1,6 @@
 {
   "name": "Dedenne",
-  "totalCards": 22,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A1a-030",
@@ -198,6 +198,19 @@
       "illustrator": "Mizue"
     },
     {
+      "id": "swsh4.5sv-SV051",
+      "name": "Dedenne",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV051",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
       "id": "swsh4-77",
       "name": "Dedenne",
       "set": "swsh4",
@@ -209,6 +222,19 @@
         "Psíquico"
       ],
       "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "swsh9.5tg-TG07",
+      "name": "Dedenne",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kurumitsu"
     },
     {
       "id": "swsh9-067",

@@ -1,6 +1,6 @@
 {
   "name": "Wooloo",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1-214",
@@ -88,6 +88,19 @@
       "number": "SV103",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV103",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV103",
+      "name": "Wooloo",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV103",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

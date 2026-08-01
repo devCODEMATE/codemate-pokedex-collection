@@ -1,6 +1,6 @@
 {
   "name": "Kinu Nishimura",
-  "totalCards": 3,
+  "totalCards": 5,
   "cards": [
     {
       "id": "me02-128",
@@ -23,6 +23,32 @@
       "number": "096",
       "rarity": "Rara Ilustración",
       "image": "https://assets.tcgdex.net/es/me/me03/096",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "me05-062",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "062",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/062",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "swsh10.5tg-TG07",
+      "name": "Falinks",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
       "types": [
         "Lucha"
       ],

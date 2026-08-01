@@ -1,6 +1,6 @@
 {
   "name": "Grimmsnarl V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh3-114",
@@ -23,6 +23,19 @@
       "number": "SV116",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV116",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh4.5sv-SV116",
+      "name": "Grimmsnarl V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV116",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Oscura"
       ],

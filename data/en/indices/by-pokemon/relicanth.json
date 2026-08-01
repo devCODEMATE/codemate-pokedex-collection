@@ -1,6 +1,6 @@
 {
   "name": "Relicanth",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A4a-045",
@@ -92,6 +92,19 @@
         "Water"
       ],
       "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "me05-017",
+      "name": "Relicanth",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "017",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/017",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Naoyo Kimura"
     },
     {
       "id": "pl3-79",

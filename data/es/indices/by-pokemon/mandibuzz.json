@@ -1,6 +1,6 @@
 {
   "name": "Mandibuzz",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "bw1-73",
@@ -40,6 +40,19 @@
         "Oscura"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me05-050",
+      "name": "Mandibuzz",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "050",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/050",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Nisota Niso"
     },
     {
       "id": "sm9-93",

@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 82,
+  "totalCards": 87,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -246,6 +246,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/057",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me05-036",
+      "name": "Litwick",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "036",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/036",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "HYOGONOSUKE"
     },
@@ -740,6 +753,58 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10/198",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh10.5tg-TG12",
+      "name": "Hoothoot",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12.5gg-GG01",
+      "name": "Voltorb de Hisui",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12.5tg-TG04",
+      "name": "Jynx",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12.5tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
       ],
       "illustrator": "HYOGONOSUKE"
     },

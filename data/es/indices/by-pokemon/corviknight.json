@@ -1,6 +1,6 @@
 {
   "name": "Corviknight",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "sv02-148",
@@ -49,6 +49,19 @@
       "number": "SV089",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV089",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV089",
+      "name": "Corviknight",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV089",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

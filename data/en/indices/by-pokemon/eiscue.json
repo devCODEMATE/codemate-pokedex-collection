@@ -1,6 +1,6 @@
 {
   "name": "Eiscue",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "B1-080",
@@ -88,6 +88,19 @@
       "number": "SV035",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV035",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV035",
+      "name": "Eiscue",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV035",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

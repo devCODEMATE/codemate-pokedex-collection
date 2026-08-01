@@ -1,6 +1,6 @@
 {
   "name": "Anesaki Dynamic",
-  "totalCards": 165,
+  "totalCards": 166,
   "cards": [
     {
       "id": "2023sv-5",
@@ -454,6 +454,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/066",
       "types": [
         "Dragon"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me05-060",
+      "name": "Skarmory",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "060",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/060",
+      "types": [
+        "Metal"
       ],
       "illustrator": "Anesaki Dynamic"
     },

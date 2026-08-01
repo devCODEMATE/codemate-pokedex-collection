@@ -1,6 +1,6 @@
 {
   "name": "Galarian Mr. Mime",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2-030",
@@ -62,6 +62,19 @@
       "number": "SV020",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV020",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV020",
+      "name": "Galarian Mr. Mime",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV020",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

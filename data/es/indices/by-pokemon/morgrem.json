@@ -1,6 +1,6 @@
 {
   "name": "Morgrem",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "sv07-095",
@@ -49,6 +49,19 @@
       "number": "SV084",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV084",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV084",
+      "name": "Morgrem",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV084",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

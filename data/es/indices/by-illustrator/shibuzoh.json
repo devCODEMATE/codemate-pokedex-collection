@@ -1,6 +1,6 @@
 {
   "name": "Shibuzoh.",
-  "totalCards": 92,
+  "totalCards": 94,
   "cards": [
     {
       "id": "A1-057",
@@ -129,6 +129,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02/003",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "me05-013",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "013",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/013",
+      "types": [
+        "Agua"
       ],
       "illustrator": "Shibuzoh."
     },
@@ -870,6 +883,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/105",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "swsh12.5gg-GG52",
+      "name": "Samurott de Hisui V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG52",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Shibuzoh."
     },

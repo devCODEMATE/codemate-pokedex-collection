@@ -1,6 +1,6 @@
 {
   "name": "Cook",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "sv06-147",
@@ -12,6 +12,17 @@
       "image": "https://assets.tcgdex.net/en/sv/sv06/147",
       "types": null,
       "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh11.5tg-TG25",
+      "name": "Cook",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh11-TG25",

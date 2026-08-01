@@ -1,6 +1,6 @@
 {
   "name": "Brionne",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "A3-047",
@@ -40,6 +40,19 @@
         "Water"
       ],
       "illustrator": "Taiga Kasai"
+    },
+    {
+      "id": "me05-019",
+      "name": "Brionne",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "019",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/019",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "MINAMINAMI Take"
     },
     {
       "id": "sm1-40",

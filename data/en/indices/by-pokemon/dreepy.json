@@ -1,6 +1,6 @@
 {
   "name": "Dreepy",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me02.5-158",
@@ -88,6 +88,19 @@
       "number": "SV060",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV060",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV060",
+      "name": "Dreepy",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV060",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

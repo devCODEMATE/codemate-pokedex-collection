@@ -1,6 +1,6 @@
 {
   "name": "AKIRA EGAWA",
-  "totalCards": 97,
+  "totalCards": 106,
   "cards": [
     {
       "id": "A1-095",
@@ -458,6 +458,19 @@
       "illustrator": "AKIRA EGAWA"
     },
     {
+      "id": "me05-116",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "116",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/116",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "sm11-116",
       "name": "Riolu",
       "set": "sm11",
@@ -898,6 +911,19 @@
       "illustrator": "AKIRA EGAWA"
     },
     {
+      "id": "swsh11.5tg-TG18",
+      "name": "Enamorus V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "swsh1-129",
       "name": "Mawile",
       "set": "swsh1",
@@ -907,6 +933,84 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/129",
       "types": [
         "Metal"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG67",
+      "name": "Origin Forme Palkia VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG67",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG68",
+      "name": "Origin Forme Dialga VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG68",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG69",
+      "name": "Giratina VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG69",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG70",
+      "name": "Arceus VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG70",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5tg-TG21",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Dragon"
       ],
       "illustrator": "AKIRA EGAWA"
     },
@@ -1193,6 +1297,19 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh8/40",
       "types": [
         "Fire"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh9.5tg-TG05",
+      "name": "Zekrom",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
       ],
       "illustrator": "AKIRA EGAWA"
     },

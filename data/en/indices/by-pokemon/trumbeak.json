@@ -1,6 +1,6 @@
 {
   "name": "Trumbeak",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "A3-134",
@@ -14,6 +14,19 @@
         "Colorless"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-067",
+      "name": "Trumbeak",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "067",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/067",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "miki kudo"
     },
     {
       "id": "sm1-107",

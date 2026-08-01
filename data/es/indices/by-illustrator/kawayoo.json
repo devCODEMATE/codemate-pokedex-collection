@@ -1,6 +1,6 @@
 {
   "name": "kawayoo",
-  "totalCards": 166,
+  "totalCards": 168,
   "cards": [
     {
       "id": "2023sv-15",
@@ -517,6 +517,19 @@
       "number": "097",
       "rarity": "Rara Ilustración",
       "image": "https://assets.tcgdex.net/es/me/me03/097",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me05-058",
+      "name": "Mabosstiff",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "058",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/058",
       "types": [
         "Oscura"
       ],
@@ -1780,6 +1793,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh8/50",
       "types": [
         "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "swsh9.5tg-TG23",
+      "name": "Umbreon VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "kawayoo"
     },

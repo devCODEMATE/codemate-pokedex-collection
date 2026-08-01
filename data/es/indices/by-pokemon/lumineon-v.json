@@ -1,6 +1,6 @@
 {
   "name": "Lumineon V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh12.5-GG39",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG39",
+      "name": "Lumineon V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG39",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Jerky"
     },
     {
       "id": "swsh9-040",

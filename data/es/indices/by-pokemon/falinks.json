@@ -1,6 +1,6 @@
 {
   "name": "Falinks",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "sv02-119",
@@ -27,6 +27,19 @@
         "Lucha"
       ],
       "illustrator": "Gapao"
+    },
+    {
+      "id": "swsh10.5tg-TG07",
+      "name": "Falinks",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kinu Nishimura"
     },
     {
       "id": "swsh10-TG07",
@@ -75,6 +88,19 @@
       "number": "SV074",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV074",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV074",
+      "name": "Falinks",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV074",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

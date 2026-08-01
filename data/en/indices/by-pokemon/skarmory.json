@@ -1,6 +1,6 @@
 {
   "name": "Skarmory",
-  "totalCards": 28,
+  "totalCards": 29,
   "cards": [
     {
       "id": "A2-111",
@@ -183,6 +183,19 @@
         "Metal"
       ],
       "illustrator": "Midori Harada"
+    },
+    {
+      "id": "me05-060",
+      "name": "Skarmory",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "060",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/060",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Anesaki Dynamic"
     },
     {
       "id": "neo1-13",

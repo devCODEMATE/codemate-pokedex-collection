@@ -1,6 +1,6 @@
 {
   "name": "Shuppet",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A3-074",
@@ -27,6 +27,19 @@
         "Psíquico"
       ],
       "illustrator": "miki kudo"
+    },
+    {
+      "id": "me05-033",
+      "name": "Shuppet",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "033",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/033",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Bun Toujo"
     },
     {
       "id": "sm7-63",

@@ -1,6 +1,6 @@
 {
   "name": "Kazuhisa Uragami",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "me02.5-085",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/093",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Kazuhisa Uragami"
+    },
+    {
+      "id": "me05-025",
+      "name": "Charjabug",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "025",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/025",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Kazuhisa Uragami"
     }

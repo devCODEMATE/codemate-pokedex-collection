@@ -1,6 +1,6 @@
 {
   "name": "akagi",
-  "totalCards": 34,
+  "totalCards": 36,
   "cards": [
     {
       "id": "A2-150",
@@ -196,6 +196,28 @@
       "types": [
         "Fuego"
       ],
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-077",
+      "name": "Combate Final de Gladio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "077",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/077",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-108",
+      "name": "Combate Final de Gladio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "108",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/108",
+      "types": null,
       "illustrator": "akagi"
     },
     {

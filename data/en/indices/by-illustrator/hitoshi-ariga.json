@@ -1,6 +1,6 @@
 {
   "name": "Hitoshi Ariga",
-  "totalCards": 166,
+  "totalCards": 170,
   "cards": [
     {
       "id": "2017sm-10",
@@ -1204,6 +1204,32 @@
       "illustrator": "Hitoshi Ariga"
     },
     {
+      "id": "swsh10.5tg-TG15",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh11.5tg-TG09",
+      "name": "Spiritomb",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
       "id": "swsh1-108",
       "name": "Silicobra",
       "set": "swsh1",
@@ -1453,6 +1479,32 @@
       "number": "SV075",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV075",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV017",
+      "name": "Cinderace",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV017",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV075",
+      "name": "Stonjourner",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV075",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

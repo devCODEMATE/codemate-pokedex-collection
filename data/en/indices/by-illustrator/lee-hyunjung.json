@@ -1,6 +1,6 @@
 {
   "name": "Lee HyunJung",
-  "totalCards": 29,
+  "totalCards": 32,
   "cards": [
     {
       "id": "dp2-98",
@@ -309,6 +309,45 @@
       "number": "SV101",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV101",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV016",
+      "name": "Raboot",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV016",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV055",
+      "name": "Hattrem",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV055",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV101",
+      "name": "Rookidee",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV101",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

@@ -1,7 +1,20 @@
 {
   "name": "Relicanth",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "me05-017",
+      "name": "Relicanth",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "017",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/017",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
     {
       "id": "sm11-111",
       "name": "Relicanth",

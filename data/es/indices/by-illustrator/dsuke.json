@@ -1,6 +1,6 @@
 {
   "name": "Dsuke",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
     {
       "id": "B2a-021",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/045",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Dsuke"
+    },
+    {
+      "id": "me05-023",
+      "name": "Electrike",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "023",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/023",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Dsuke"
     },

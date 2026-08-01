@@ -1,6 +1,6 @@
 {
   "name": "Cinccino",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A1-213",
@@ -166,6 +166,19 @@
       "number": "SV094",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV094",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV094",
+      "name": "Cinccino",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV094",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

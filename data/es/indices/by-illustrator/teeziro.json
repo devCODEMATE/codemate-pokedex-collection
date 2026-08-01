@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 86,
+  "totalCards": 92,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -289,6 +289,28 @@
       "types": [
         "Psíquico"
       ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me05-081",
+      "name": "Recluta del Clan Corrosión",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "081",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/081",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me05-112",
+      "name": "Recluta del Clan Corrosión",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "112",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/112",
+      "types": null,
       "illustrator": "Teeziro"
     },
     {
@@ -920,6 +942,58 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/066",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh11.5tg-TG13",
+      "name": "Orbeetle VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12.5gg-GG20",
+      "name": "Latias",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG20",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12.5tg-TG09",
+      "name": "Druddigon",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12.5tg-TG13",
+      "name": "Serperior V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
       ],
       "illustrator": "Teeziro"
     },

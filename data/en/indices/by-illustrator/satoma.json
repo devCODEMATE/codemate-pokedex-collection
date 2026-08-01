@@ -1,6 +1,6 @@
 {
   "name": "satoma",
-  "totalCards": 24,
+  "totalCards": 26,
   "cards": [
     {
       "id": "me01-020",
@@ -114,6 +114,32 @@
       "image": "https://assets.tcgdex.net/en/me/me02/034",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "me05-022",
+      "name": "Palafin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "022",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/022",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "me05-088",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "088",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/088",
+      "types": [
+        "Water"
       ],
       "illustrator": "satoma"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Cursola de Galar",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-79",
@@ -23,6 +23,19 @@
       "number": "SV050",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV050",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV050",
+      "name": "Cursola de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV050",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

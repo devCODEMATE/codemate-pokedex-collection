@@ -1,6 +1,6 @@
 {
   "name": "IKEDA Saki",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A2a-078",
@@ -114,6 +114,19 @@
       "number": "051",
       "rarity": "Rare",
       "image": "https://assets.tcgdex.net/en/me/me04/051",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "id": "me05-059",
+      "name": "Chi-Yu",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "059",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/059",
       "types": [
         "Darkness"
       ],

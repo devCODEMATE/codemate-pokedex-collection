@@ -1,6 +1,6 @@
 {
   "name": "Kinu Nishimura",
-  "totalCards": 3,
+  "totalCards": 5,
   "cards": [
     {
       "id": "me02-128",
@@ -23,6 +23,32 @@
       "number": "096",
       "rarity": "Illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me03/096",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "me05-062",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "062",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/062",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "swsh10.5tg-TG07",
+      "name": "Falinks",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG07",
+      "rarity": "Rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

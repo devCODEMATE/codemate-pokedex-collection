@@ -1,6 +1,6 @@
 {
   "name": "KEIICHIRO ITO",
-  "totalCards": 66,
+  "totalCards": 68,
   "cards": [
     {
       "id": "A1-243",
@@ -233,6 +233,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/042",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "me05-026",
+      "name": "Vikavolt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "026",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/026",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "KEIICHIRO ITO"
     },
@@ -673,6 +686,19 @@
       "number": "134",
       "rarity": "None",
       "image": "https://assets.tcgdex.net/en/sv/svp/134",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "swsh12.5gg-GG07",
+      "name": "Keldeo",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG07",
+      "rarity": "Rare",
+      "image": null,
       "types": [
         "Water"
       ],

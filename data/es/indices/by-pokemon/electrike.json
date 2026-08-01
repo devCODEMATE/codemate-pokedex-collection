@@ -1,6 +1,6 @@
 {
   "name": "Electrike",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A2a-027",
@@ -53,6 +53,19 @@
         "Rayo"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me05-023",
+      "name": "Electrike",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "023",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/023",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Dsuke"
     },
     {
       "id": "sm7-51",

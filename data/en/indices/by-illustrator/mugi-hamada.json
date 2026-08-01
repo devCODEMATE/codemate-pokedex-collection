@@ -1,6 +1,6 @@
 {
   "name": "Mugi Hamada",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A2-015",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/002",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Mugi Hamada"
+    },
+    {
+      "id": "me05-034",
+      "name": "Banette",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "034",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/034",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Mugi Hamada"
     },

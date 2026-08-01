@@ -1,6 +1,6 @@
 {
   "name": "Deoxys VMAX",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-GG45",
@@ -14,6 +14,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG45",
+      "name": "Deoxys VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG45",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "swshp-SWSH267",

@@ -1,6 +1,6 @@
 {
   "name": "Motofumi Fujiwara",
-  "totalCards": 11,
+  "totalCards": 13,
   "cards": [
     {
       "id": "sm11-147",
@@ -127,6 +127,32 @@
       "number": "SV057",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV057",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Motofumi Fujiwara"
+    },
+    {
+      "id": "swsh4.5sv-SV043",
+      "name": "Pincurchin",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV043",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Motofumi Fujiwara"
+    },
+    {
+      "id": "swsh4.5sv-SV057",
+      "name": "Milcery",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV057",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

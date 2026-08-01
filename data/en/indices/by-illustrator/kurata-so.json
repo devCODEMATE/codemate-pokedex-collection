@@ -1,6 +1,6 @@
 {
   "name": "Kurata So",
-  "totalCards": 28,
+  "totalCards": 30,
   "cards": [
     {
       "id": "A1-002",
@@ -75,6 +75,19 @@
       "number": "094",
       "rarity": "Illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me04/094",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "me05-061",
+      "name": "Shieldon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "061",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/061",
       "types": [
         "Metal"
       ],
@@ -363,6 +376,19 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/089",
       "types": [
         "Water"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "swsh12.5gg-GG23",
+      "name": "Dunsparce",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG23",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Kurata So"
     }

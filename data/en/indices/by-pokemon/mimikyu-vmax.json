@@ -1,7 +1,20 @@
 {
   "name": "Mimikyu VMAX",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "swsh9.5tg-TG17",
+      "name": "Mimikyu VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Naoki Saito"
+    },
     {
       "id": "swsh9-069",
       "name": "Mimikyu VMAX",

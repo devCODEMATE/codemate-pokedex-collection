@@ -1,6 +1,6 @@
 {
   "name": "Farfetch'd de Galar",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-94",
@@ -23,6 +23,19 @@
       "number": "SV063",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV063",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV063",
+      "name": "Farfetch'd de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV063",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Gardevoir",
-  "totalCards": 19,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1-132",
@@ -186,6 +186,19 @@
       "illustrator": "Ryota Murayama"
     },
     {
+      "id": "swsh10.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh10-TG05",
       "name": "Gardevoir",
       "set": "swsh10",
@@ -197,6 +210,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "swsh12-069",

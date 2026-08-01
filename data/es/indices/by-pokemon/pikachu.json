@@ -1,6 +1,6 @@
 {
   "name": "Pikachu",
-  "totalCards": 62,
+  "totalCards": 64,
   "cards": [
     {
       "id": "2022swsh-7",
@@ -575,6 +575,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11.5tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
       "id": "swsh11-052",
       "name": "Pikachu",
       "set": "swsh11",
@@ -625,6 +638,19 @@
         "Rayo"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG30",
+      "name": "Pikachu",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG30",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "swsh12-049",

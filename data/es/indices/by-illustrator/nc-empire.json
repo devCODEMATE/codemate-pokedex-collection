@@ -1,6 +1,6 @@
 {
   "name": "NC Empire",
-  "totalCards": 32,
+  "totalCards": 36,
   "cards": [
     {
       "id": "A1-277",
@@ -36,6 +36,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02/015",
       "types": [
         "Fuego"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "me05-117",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "117",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me05/117",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "NC Empire"
     },
@@ -164,6 +177,30 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/047",
       "types": [
         "Fuego"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh11.5tg-TG24",
+      "name": "Órdenes de Jefes",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh12.5gg-GG17",
+      "name": "Thievul",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG17",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "NC Empire"
     },
@@ -392,6 +429,19 @@
       "number": "162",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/swsh/swsh8/162",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh9.5tg-TG10",
+      "name": "Houndoom",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
       "types": [
         "Oscura"
       ],

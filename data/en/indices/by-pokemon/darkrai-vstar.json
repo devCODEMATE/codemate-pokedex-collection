@@ -1,6 +1,6 @@
 {
   "name": "Darkrai VSTAR",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh10-099",
@@ -27,6 +27,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG50",
+      "name": "Darkrai VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG50",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Pani Kobayashi"
     }
   ]
 }

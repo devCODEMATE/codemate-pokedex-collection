@@ -1,7 +1,20 @@
 {
   "name": "Iwamoto05",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "me05-086",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "086",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/086",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Iwamoto05"
+    },
     {
       "id": "sv06-134",
       "name": "Blissey ex",

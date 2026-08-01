@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 174,
+  "totalCards": 187,
   "cards": [
     {
       "id": "2023sv-11",
@@ -525,6 +525,28 @@
       "types": [
         "Psychic"
       ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-078",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "078",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/078",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-109",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "109",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/109",
+      "types": null,
       "illustrator": "nagimiso"
     },
     {
@@ -1709,6 +1731,17 @@
       "illustrator": "nagimiso"
     },
     {
+      "id": "swsh10.5tg-TG26",
+      "name": "Melony",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh1-110",
       "name": "Sandaconda",
       "set": "swsh1",
@@ -1755,6 +1788,56 @@
       "number": "184",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/184",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5gg-GG41",
+      "name": "Raikou V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG41",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5tg-TG08",
+      "name": "Passimian",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG08",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5tg-TG14",
+      "name": "Blaziken V",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5tg-TG28",
+      "name": "Sordward & Shielbert",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Full Art Trainer",
+      "image": null,
       "types": null,
       "illustrator": "nagimiso"
     },
@@ -2012,6 +2095,84 @@
       "number": "SV098",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV098",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV003",
+      "name": "Decidueye",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV003",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV024",
+      "name": "Galarian Darmanitan",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV024",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV027",
+      "name": "Inteleon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV027",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV046",
+      "name": "Arctozolt",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV046",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV069",
+      "name": "Coalossal",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV069",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV098",
+      "name": "Oranguru",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV098",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

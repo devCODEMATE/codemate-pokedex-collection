@@ -1,6 +1,6 @@
 {
   "name": "tetsuya koizumi",
-  "totalCards": 62,
+  "totalCards": 67,
   "cards": [
     {
       "id": "A2a-056",
@@ -569,6 +569,71 @@
       "number": "SV088",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV088",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV005",
+      "name": "Thwackey",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV005",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV008",
+      "name": "Dottler",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV008",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV061",
+      "name": "Drakloak",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV061",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV068",
+      "name": "Carkol",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV068",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV088",
+      "name": "Stunfisk de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV088",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

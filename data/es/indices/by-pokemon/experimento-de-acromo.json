@@ -1,6 +1,6 @@
 {
   "name": "Experimento de Acromo",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh11-155",
@@ -45,6 +45,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG59",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG59",
+      "name": "Experimento de Acromo",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG59",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "kantaro"
     }
   ]
 }

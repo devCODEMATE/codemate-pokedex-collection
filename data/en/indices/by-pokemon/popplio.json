@@ -1,6 +1,6 @@
 {
   "name": "Popplio",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "2017sm-4",
@@ -79,6 +79,19 @@
         "Water"
       ],
       "illustrator": "Taiga Kasai"
+    },
+    {
+      "id": "me05-018",
+      "name": "Popplio",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "018",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/018",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Oswaldo KATO"
     },
     {
       "id": "mep-045",

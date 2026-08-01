@@ -1,6 +1,6 @@
 {
   "name": "Shining Magikarp",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "cel25-66A",
@@ -8,6 +8,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "66A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "cel25cc-CC010",
+      "name": "Shining Magikarp",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC010",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

@@ -1,6 +1,6 @@
 {
   "name": "Electivire",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A2-057",
@@ -170,6 +170,19 @@
         "Lightning"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG08",
+      "name": "Electivire",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG08",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Mina Nakai"
     },
     {
       "id": "swsh2-59",

@@ -1,6 +1,6 @@
 {
   "name": "Centiskorch",
-  "totalCards": 11,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-052",
@@ -27,6 +27,19 @@
         "Fuego"
       ],
       "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "me05-010",
+      "name": "Centiskorch",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/010",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "sv05-037",
@@ -88,6 +101,19 @@
       "number": "SV019",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV019",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV019",
+      "name": "Centiskorch",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV019",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fuego"
       ],

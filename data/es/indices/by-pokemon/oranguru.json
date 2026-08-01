@@ -1,6 +1,6 @@
 {
   "name": "Oranguru",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A3-140",
@@ -146,6 +146,19 @@
       "illustrator": "nagimiso"
     },
     {
+      "id": "swsh4.5sv-SV098",
+      "name": "Oranguru",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV098",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh4-199",
       "name": "Oranguru",
       "set": "swsh4",
@@ -157,6 +170,19 @@
         "Incolora"
       ],
       "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh9.5tg-TG12",
+      "name": "Oranguru",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "swsh9-TG12",

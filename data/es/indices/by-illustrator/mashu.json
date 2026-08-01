@@ -1,6 +1,6 @@
 {
   "name": "mashu",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A2b-005",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/233",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "me05-028",
+      "name": "Miraidon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "028",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/028",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "mashu"
     },

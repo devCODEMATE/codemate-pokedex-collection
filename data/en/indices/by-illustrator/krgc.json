@@ -1,6 +1,6 @@
 {
   "name": "Krgc",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A2-062",
@@ -127,6 +127,19 @@
       "number": "245",
       "rarity": "Illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me02.5/245",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Krgc"
+    },
+    {
+      "id": "me05-053",
+      "name": "Nickit",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "053",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/053",
       "types": [
         "Darkness"
       ],

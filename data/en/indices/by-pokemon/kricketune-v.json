@@ -1,7 +1,20 @@
 {
   "name": "Kricketune V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "swsh12.5tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
     {
       "id": "swsh12-TG12",
       "name": "Kricketune V",

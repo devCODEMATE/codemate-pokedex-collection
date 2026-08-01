@@ -1,6 +1,6 @@
 {
   "name": "Ryota Murayama",
-  "totalCards": 64,
+  "totalCards": 66,
   "cards": [
     {
       "id": "2023sv-14",
@@ -515,6 +515,32 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10.5b/164",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
+      "id": "swsh11.5tg-TG16",
+      "name": "Pikachu V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
+      "id": "swsh12.5gg-GG10",
+      "name": "Mew",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Ryota Murayama"
     },

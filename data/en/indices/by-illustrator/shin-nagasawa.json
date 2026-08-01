@@ -1,6 +1,6 @@
 {
   "name": "Shin Nagasawa",
-  "totalCards": 334,
+  "totalCards": 341,
   "cards": [
     {
       "id": "2017sm-11",
@@ -3520,6 +3520,97 @@
       "number": "SV091",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV091",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV029",
+      "name": "Drednaw",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV029",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV045",
+      "name": "Dracozolt",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV045",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV050",
+      "name": "Galarian Cursola",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV050",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV066",
+      "name": "Galarian Runerigus",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV066",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV071",
+      "name": "Sandaconda",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV071",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV079",
+      "name": "Galarian Linoone",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV079",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV091",
+      "name": "Copperajah",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV091",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

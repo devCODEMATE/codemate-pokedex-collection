@@ -1,6 +1,6 @@
 {
   "name": "Roy",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh12.5-140",
@@ -23,6 +23,28 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG65",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG65",
+      "name": "Roy",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG65",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh12.5tg-TG27",
+      "name": "Roy",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
     },
     {
       "id": "swsh12-TG27",

@@ -1,6 +1,6 @@
 {
   "name": "Goldeen",
-  "totalCards": 10,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A1-072",
@@ -14,6 +14,32 @@
         "Agua"
       ],
       "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "me05-013",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "013",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/013",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "me05-087",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "087",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/087",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Gemi"
     },
     {
       "id": "sm10-48",

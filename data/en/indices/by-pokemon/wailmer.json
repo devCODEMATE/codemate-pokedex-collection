@@ -1,6 +1,6 @@
 {
   "name": "Wailmer",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "B1-056",
@@ -92,6 +92,19 @@
         "Water"
       ],
       "illustrator": "Hajime Kusajima"
+    },
+    {
+      "id": "me05-015",
+      "name": "Wailmer",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "015",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/015",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Asako Ito"
     },
     {
       "id": "pl3-87",

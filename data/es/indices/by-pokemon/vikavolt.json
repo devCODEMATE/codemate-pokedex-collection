@@ -1,6 +1,6 @@
 {
   "name": "Vikavolt",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A3-065",
@@ -40,6 +40,19 @@
         "Rayo"
       ],
       "illustrator": "Tonji Matsuno"
+    },
+    {
+      "id": "me05-026",
+      "name": "Vikavolt",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "026",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/026",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "KEIICHIRO ITO"
     },
     {
       "id": "sm10-59",

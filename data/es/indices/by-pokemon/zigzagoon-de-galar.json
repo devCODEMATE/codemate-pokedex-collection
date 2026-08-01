@@ -1,6 +1,6 @@
 {
   "name": "Zigzagoon de Galar",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "me02.5-130",
@@ -49,6 +49,19 @@
       "number": "SV078",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV078",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV078",
+      "name": "Zigzagoon de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV078",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

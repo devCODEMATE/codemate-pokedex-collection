@@ -1,6 +1,6 @@
 {
   "name": "Yuka Morii",
-  "totalCards": 85,
+  "totalCards": 87,
   "cards": [
     {
       "id": "A1-006",
@@ -129,6 +129,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02/009",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "me05-042",
+      "name": "Mankey",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "042",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/042",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Yuka Morii"
     },
@@ -766,6 +779,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/130",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "swsh12.5gg-GG49",
+      "name": "Drapion V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG49",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Yuka Morii"
     },

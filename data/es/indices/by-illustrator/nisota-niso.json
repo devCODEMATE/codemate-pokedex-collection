@@ -1,6 +1,6 @@
 {
   "name": "Nisota Niso",
-  "totalCards": 43,
+  "totalCards": 45,
   "cards": [
     {
       "id": "A1-121",
@@ -114,6 +114,19 @@
       "number": "138",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me02.5/138",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me05-050",
+      "name": "Mandibuzz",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "050",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/050",
       "types": [
         "Oscura"
       ],
@@ -558,6 +571,19 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/169",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "swsh11.5tg-TG12",
+      "name": "Orbeetle V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Planta"
       ],
       "illustrator": "Nisota Niso"
     }

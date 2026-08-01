@@ -1,6 +1,6 @@
 {
   "name": "Thievul",
-  "totalCards": 9,
+  "totalCards": 13,
   "cards": [
     {
       "id": "me01-090",
@@ -14,6 +14,32 @@
         "Darkness"
       ],
       "illustrator": "ryoma uratsuka"
+    },
+    {
+      "id": "me05-054",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/054",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOTO minori"
+    },
+    {
+      "id": "me05-092",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "092",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/092",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jerky"
     },
     {
       "id": "sv04-120",
@@ -68,6 +94,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG17",
+      "name": "Thievul",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG17",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
       "id": "swsh3-113",
       "name": "Thievul",
       "set": "swsh3",
@@ -101,6 +140,19 @@
       "number": "SV082",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV082",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV082",
+      "name": "Thievul",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV082",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

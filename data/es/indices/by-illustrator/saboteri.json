@@ -1,6 +1,6 @@
 {
   "name": "Saboteri",
-  "totalCards": 50,
+  "totalCards": 51,
   "cards": [
     {
       "id": "A2-047",
@@ -220,6 +220,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/018",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Saboteri"
+    },
+    {
+      "id": "me05-063",
+      "name": "Bronzor",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "063",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/063",
+      "types": [
+        "Metálica"
       ],
       "illustrator": "Saboteri"
     },

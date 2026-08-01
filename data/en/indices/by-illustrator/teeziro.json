@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 100,
+  "totalCards": 106,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -453,6 +453,28 @@
       "types": [
         "Psychic"
       ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me05-081",
+      "name": "Rust Syndicate Grunt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "081",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/081",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me05-112",
+      "name": "Rust Syndicate Grunt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "112",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/112",
+      "types": null,
       "illustrator": "Teeziro"
     },
     {
@@ -1084,6 +1106,58 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/066",
       "types": [
         "Water"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh11.5tg-TG13",
+      "name": "Orbeetle VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12.5gg-GG20",
+      "name": "Latias",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG20",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12.5tg-TG09",
+      "name": "Druddigon",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12.5tg-TG13",
+      "name": "Serperior V",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Grass"
       ],
       "illustrator": "Teeziro"
     },

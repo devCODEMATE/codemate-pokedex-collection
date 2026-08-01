@@ -1,6 +1,6 @@
 {
   "name": "Shibuzoh",
-  "totalCards": 116,
+  "totalCards": 118,
   "cards": [
     {
       "id": "2018sm-11",
@@ -402,6 +402,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02/003",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "me05-013",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "013",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/013",
+      "types": [
+        "Water"
       ],
       "illustrator": "Shibuzoh."
     },
@@ -1182,6 +1195,19 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/105",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "swsh12.5gg-GG52",
+      "name": "Hisuian Samurott VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG52",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Shibuzoh."
     },

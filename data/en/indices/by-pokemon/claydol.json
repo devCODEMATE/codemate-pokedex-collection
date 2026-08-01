@@ -1,6 +1,6 @@
 {
   "name": "Claydol",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A3a-031",
@@ -34,6 +34,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "15A4",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Midori Harada"
+    },
+    {
+      "id": "cel25cc-CC016",
+      "name": "Claydol",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC016",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

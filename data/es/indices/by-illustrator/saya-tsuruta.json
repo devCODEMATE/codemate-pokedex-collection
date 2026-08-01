@@ -1,6 +1,6 @@
 {
   "name": "Saya Tsuruta",
-  "totalCards": 105,
+  "totalCards": 109,
   "cards": [
     {
       "id": "2023sv-1",
@@ -913,6 +913,19 @@
       "illustrator": "Saya Tsuruta"
     },
     {
+      "id": "swsh12.5gg-GG03",
+      "name": "Magmortar",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
       "id": "swsh1-20",
       "name": "Gossifleur",
       "set": "swsh1",
@@ -1063,6 +1076,45 @@
       "number": "SV081",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV081",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV025",
+      "name": "Sobble",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV025",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV059",
+      "name": "Indeedee",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV059",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV081",
+      "name": "Nickit",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV081",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

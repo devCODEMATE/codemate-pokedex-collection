@@ -1,6 +1,6 @@
 {
   "name": "MAHOU",
-  "totalCards": 116,
+  "totalCards": 120,
   "cards": [
     {
       "id": "A1-133",
@@ -1037,6 +1037,58 @@
       "number": "SV093",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV093",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV015",
+      "name": "Scorbunny",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV015",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV052",
+      "name": "Sinistea",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV052",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV058",
+      "name": "Alcremie",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV058",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV093",
+      "name": "Minccino",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV093",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

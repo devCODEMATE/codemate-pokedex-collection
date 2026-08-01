@@ -1,5 +1,5 @@
 {
-  "totalCards": 3754,
+  "totalCards": 3851,
   "cards": [
     {
       "id": "sm8-173",
@@ -561,6 +561,19 @@
       "illustrator": "Gapao"
     },
     {
+      "id": "swsh10.5tg-TG07",
+      "name": "Falinks",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG07",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
       "id": "swsh10-TG07",
       "name": "Falinks",
       "set": "swsh10",
@@ -607,6 +620,19 @@
       "number": "SV074",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV074",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV074",
+      "name": "Falinks",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV074",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],
@@ -685,6 +711,19 @@
       "number": "SV115",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV115",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV115",
+      "name": "Falinks V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV115",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Fighting"
       ],
@@ -942,6 +981,19 @@
       "illustrator": "Midori Harada"
     },
     {
+      "id": "P-A-062",
+      "name": "Farfetch'd",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "062",
+      "rarity": "One Diamond",
+      "image": "https://assets.tcgdex.net/en/tcgp/P-A/062",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Eri Yamaki"
+    },
+    {
       "id": "base1-27",
       "name": "Farfetch'd",
       "set": "base1",
@@ -1044,19 +1096,6 @@
         "Colorless"
       ],
       "illustrator": "Miki Tanaka"
-    },
-    {
-      "id": "P-A-062",
-      "name": "Farfetch'd",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "062",
-      "rarity": "One Diamond",
-      "image": "https://assets.tcgdex.net/en/tcgp/P-A/062",
-      "types": [
-        "Colorless"
-      ],
-      "illustrator": "Eri Yamaki"
     },
     {
       "id": "sv03.5-083",
@@ -3556,6 +3595,19 @@
       "illustrator": "kodama"
     },
     {
+      "id": "me05-021",
+      "name": "Finizen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "021",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/021",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Yukiko Baba"
+    },
+    {
       "id": "sv03-060",
       "name": "Finizen",
       "set": "sv03",
@@ -4495,6 +4547,19 @@
       "illustrator": "Akira Komayama"
     },
     {
+      "id": "swsh12.5tg-TG03",
+      "name": "Flaaffy",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
       "id": "swsh12-TG03",
       "name": "Flaaffy",
       "set": "swsh12",
@@ -4953,6 +5018,19 @@
       "illustrator": "Uninori"
     },
     {
+      "id": "swsh10.5tg-TG02",
+      "name": "Flapple",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG02",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Misaki Hashimoto"
+    },
+    {
       "id": "swsh10-TG02",
       "name": "Flapple",
       "set": "swsh10",
@@ -4986,6 +5064,19 @@
       "number": "SV013",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV013",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV013",
+      "name": "Flapple",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV013",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],
@@ -5406,6 +5497,19 @@
         "Fire"
       ],
       "illustrator": "Eri Yamaki"
+    },
+    {
+      "id": "swsh9.5tg-TG01",
+      "name": "Flareon",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG01",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "You Iribi"
     },
     {
       "id": "swsh9-TG01",
@@ -6428,6 +6532,19 @@
       "illustrator": "Kouki Saitou"
     },
     {
+      "id": "P-A-053",
+      "name": "Floatzel",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "053",
+      "rarity": "None",
+      "image": "https://assets.tcgdex.net/en/tcgp/P-A/053",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
       "id": "bw6-33",
       "name": "Floatzel",
       "set": "bw6",
@@ -6478,19 +6595,6 @@
         "Water"
       ],
       "illustrator": "Masakazu Fukuda"
-    },
-    {
-      "id": "P-A-053",
-      "name": "Floatzel",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "053",
-      "rarity": "None",
-      "image": "https://assets.tcgdex.net/en/tcgp/P-A/053",
-      "types": [
-        "Water"
-      ],
-      "illustrator": "Shin Nagasawa"
     },
     {
       "id": "pl3-58",
@@ -7635,6 +7739,32 @@
       "illustrator": "Kagemaru Himeno"
     },
     {
+      "id": "me05-003",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "003",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/003",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
+      "id": "me05-085",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "085",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/085",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
       "id": "sm1-14",
       "name": "Fomantis",
       "set": "sm1",
@@ -8263,6 +8393,17 @@
       "illustrator": "Kanako Eo"
     },
     {
+      "id": "me05-076",
+      "name": "Fossil Quarry",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "076",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/076",
+      "types": null,
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "xy3-92",
       "name": "Fossil Researcher",
       "set": "xy3",
@@ -8470,6 +8611,17 @@
       "image": "https://assets.tcgdex.net/en/sm/sm7/131",
       "types": null,
       "illustrator": "Katsura Tabata"
+    },
+    {
+      "id": "swsh12.5tg-TG23",
+      "name": "Friends in Galar",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh12-TG23",
@@ -8833,6 +8985,19 @@
       "illustrator": "Sanosuke Sakuma"
     },
     {
+      "id": "P-A-061",
+      "name": "Froakie",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "061",
+      "rarity": "One Diamond",
+      "image": "https://assets.tcgdex.net/en/tcgp/P-A/061",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "me04-020",
       "name": "Froakie",
       "set": "me04",
@@ -8857,19 +9022,6 @@
         "Water"
       ],
       "illustrator": "Susumu Maeya"
-    },
-    {
-      "id": "P-A-061",
-      "name": "Froakie",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "061",
-      "rarity": "One Diamond",
-      "image": "https://assets.tcgdex.net/en/tcgp/P-A/061",
-      "types": [
-        "Water"
-      ],
-      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "sm10-51",
@@ -9548,6 +9700,19 @@
       "illustrator": "Kagemaru Himeno"
     },
     {
+      "id": "swsh10.5tg-TG04",
+      "name": "Frosmoth",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "aoki"
+    },
+    {
       "id": "swsh10-TG04",
       "name": "Frosmoth",
       "set": "swsh10",
@@ -9594,6 +9759,19 @@
       "number": "SV034",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV034",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV034",
+      "name": "Frosmoth",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV034",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],
@@ -10781,6 +10959,19 @@
       "illustrator": "Shiburingaru"
     },
     {
+      "id": "swsh10.5tg-TG16",
+      "name": "Galarian Articuno V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "swsh10-TG16",
       "name": "Galarian Articuno V",
       "set": "swsh10",
@@ -10896,6 +11087,19 @@
       "illustrator": "Mizue"
     },
     {
+      "id": "swsh4.5sv-SV049",
+      "name": "Galarian Corsola",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV049",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
       "id": "swsh8-117",
       "name": "Galarian Corsola",
       "set": "swsh8",
@@ -10942,6 +11146,19 @@
       "number": "SV050",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV050",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV050",
+      "name": "Galarian Cursola",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV050",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],
@@ -11033,6 +11250,19 @@
       "number": "SV024",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV024",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV024",
+      "name": "Galarian Darmanitan",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV024",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],
@@ -11143,6 +11373,19 @@
       "illustrator": "SATOSHI NAKAI"
     },
     {
+      "id": "swsh4.5sv-SV023",
+      "name": "Galarian Darumaka",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV023",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
       "id": "swsh8-71",
       "name": "Galarian Darumaka",
       "set": "swsh8",
@@ -11176,6 +11419,19 @@
       "number": "SV063",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV063",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV063",
+      "name": "Galarian Farfetch'd",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV063",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],
@@ -11260,6 +11516,19 @@
       "illustrator": "Shin Nagasawa"
     },
     {
+      "id": "swsh4.5sv-SV079",
+      "name": "Galarian Linoone",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV079",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
       "id": "swsh8-160",
       "name": "Galarian Linoone",
       "set": "swsh8",
@@ -11338,6 +11607,19 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "swsh4.5sv-SV086",
+      "name": "Galarian Meowth",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV086",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
       "id": "swsh4-112",
       "name": "Galarian Meowth",
       "set": "swsh4",
@@ -11401,6 +11683,19 @@
         "Darkness"
       ],
       "illustrator": "Shinji Kanda"
+    },
+    {
+      "id": "swsh10.5tg-TG20",
+      "name": "Galarian Moltres V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "swsh10-TG20",
@@ -11533,6 +11828,19 @@
       "illustrator": "Masakazu Fukuda"
     },
     {
+      "id": "swsh4.5sv-SV020",
+      "name": "Galarian Mr. Mime",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV020",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
       "id": "swsh5-34",
       "name": "Galarian Mr. Mime",
       "set": "swsh5",
@@ -11592,6 +11900,19 @@
       "number": "SV021",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV021",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV021",
+      "name": "Galarian Mr. Rime",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV021",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],
@@ -11702,6 +12023,19 @@
       "illustrator": "Kouki Saitou"
     },
     {
+      "id": "swsh10.5tg-TG10",
+      "name": "Galarian Obstagoon",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh10-TG10",
       "name": "Galarian Obstagoon",
       "set": "swsh10",
@@ -11735,6 +12069,19 @@
       "number": "SV080",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV080",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV080",
+      "name": "Galarian Obstagoon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV080",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],
@@ -11884,6 +12231,19 @@
       "illustrator": "Ryuta Fuse"
     },
     {
+      "id": "swsh4.5sv-SV087",
+      "name": "Galarian Perrserker",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV087",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh4-113",
       "name": "Galarian Perrserker",
       "set": "swsh4",
@@ -12014,6 +12374,19 @@
       "illustrator": "Sanosuke Sakuma"
     },
     {
+      "id": "swsh4.5sv-SV047",
+      "name": "Galarian Ponyta",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV047",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swshp-SWSH013",
       "name": "Galarian Ponyta",
       "set": "swshp",
@@ -12060,6 +12433,19 @@
       "number": "SV048",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV048",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV048",
+      "name": "Galarian Rapidash",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV048",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],
@@ -12131,6 +12517,19 @@
       "illustrator": "Shin Nagasawa"
     },
     {
+      "id": "swsh4.5sv-SV066",
+      "name": "Galarian Runerigus",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV066",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
       "id": "swsh6-83",
       "name": "Galarian Runerigus",
       "set": "swsh6",
@@ -12177,6 +12576,19 @@
       "number": "SV064",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV064",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV064",
+      "name": "Galarian Sirfetch'd",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV064",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],
@@ -12430,6 +12842,19 @@
       "illustrator": "tetsuya koizumi"
     },
     {
+      "id": "swsh4.5sv-SV088",
+      "name": "Galarian Stunfisk",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV088",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
       "id": "swsh4-125",
       "name": "Galarian Stunfisk",
       "set": "swsh4",
@@ -12508,6 +12933,19 @@
       "illustrator": "Kouki Saitou"
     },
     {
+      "id": "swsh4.5sv-SV077",
+      "name": "Galarian Weezing",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV077",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "swsh6-96",
       "name": "Galarian Weezing",
       "set": "swsh6",
@@ -12541,6 +12979,19 @@
       "number": "SV065",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV065",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV065",
+      "name": "Galarian Yamask",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV065",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],
@@ -12597,6 +13048,19 @@
         "Fighting"
       ],
       "illustrator": "Rianti Hidayat"
+    },
+    {
+      "id": "swsh10.5tg-TG19",
+      "name": "Galarian Zapdos V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kirisAki"
     },
     {
       "id": "swsh10-TG19",
@@ -12723,6 +13187,19 @@
       "number": "SV078",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV078",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV078",
+      "name": "Galarian Zigzagoon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV078",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],
@@ -12985,6 +13462,19 @@
       "image": "https://assets.tcgdex.net/en/xy/xy6/83",
       "types": null,
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh11.5tg-TG19",
+      "name": "Gallade V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "swsh11-181",
@@ -13931,6 +14421,19 @@
       "illustrator": "Shizurow"
     },
     {
+      "id": "cel25cc-CC018",
+      "name": "Garchomp C LV.X",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC018",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Shizurow"
+    },
+    {
       "id": "A2a-047",
       "name": "Garchomp ex",
       "set": "A2a",
@@ -14059,6 +14562,19 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh10.5tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
       "id": "swsh10-117",
       "name": "Garchomp V",
       "set": "swsh10",
@@ -14175,6 +14691,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG61",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG61",
+      "name": "Gardenia's Vigor",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG61",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Yoriyuki Ikegami"
     },
     {
       "id": "A1-132",
@@ -14346,6 +14873,19 @@
       "illustrator": "Ryota Murayama"
     },
     {
+      "id": "swsh10.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh10-TG05",
       "name": "Gardevoir",
       "set": "swsh10",
@@ -14357,6 +14897,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "swsh12-069",
@@ -14468,6 +15021,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "93A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Masahiko Ishii"
+    },
+    {
+      "id": "cel25cc-CC014",
+      "name": "Gardevoir ex",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC014",
       "rarity": "Classic Collection",
       "image": null,
       "types": [
@@ -16144,6 +16710,19 @@
       "illustrator": "Eri Yamaki"
     },
     {
+      "id": "swsh11.5tg-TG06",
+      "name": "Gengar",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG06",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
       "id": "swsh11-066",
       "name": "Gengar",
       "set": "swsh11",
@@ -17078,6 +17657,19 @@
       "illustrator": "Souichirou Gunjima"
     },
     {
+      "id": "P-A-046",
+      "name": "Gible",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "046",
+      "rarity": "None",
+      "image": "https://assets.tcgdex.net/en/tcgp/P-A/046",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
       "id": "bw11-94",
       "name": "Gible",
       "set": "bw11",
@@ -17128,19 +17720,6 @@
         "Colorless"
       ],
       "illustrator": "Hiroki Fuchino"
-    },
-    {
-      "id": "P-A-046",
-      "name": "Gible",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "046",
-      "rarity": "None",
-      "image": "https://assets.tcgdex.net/en/tcgp/P-A/046",
-      "types": [
-        "Fighting"
-      ],
-      "illustrator": "Uninori"
     },
     {
       "id": "pl3-106",
@@ -18493,6 +19072,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG69",
+      "name": "Giratina VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG69",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "bw6-92",
       "name": "Giratina-EX",
       "set": "bw6",
@@ -19013,6 +19605,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG40",
+      "name": "Glaceon VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG40",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
       "id": "swshp-SWSH197",
       "name": "Glaceon VSTAR",
       "set": "swshp",
@@ -19092,6 +19697,39 @@
       "image": "https://assets.tcgdex.net/en/sm/sm4/109",
       "types": null,
       "illustrator": "TOKIYA"
+    },
+    {
+      "id": "me05-077",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "077",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/077",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-108",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "108",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/108",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-118",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "118",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/118",
+      "types": null,
+      "illustrator": "DOM"
     },
     {
       "id": "bw10-22",
@@ -20564,6 +21202,17 @@
       "illustrator": "Midori Harada"
     },
     {
+      "id": "swsh9.5tg-TG26",
+      "name": "Gloria",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
+    },
+    {
       "id": "swsh9-141",
       "name": "Gloria",
       "set": "swsh9",
@@ -21152,6 +21801,32 @@
         "Water"
       ],
       "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "me05-013",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "013",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/013",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "me05-087",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "087",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/087",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Gemi"
     },
     {
       "id": "neo3-45",
@@ -22851,6 +23526,17 @@
       "illustrator": "Sumiyoshi Kizuki"
     },
     {
+      "id": "swsh12.5tg-TG24",
+      "name": "Gordie",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh12-TG24",
       "name": "Gordie",
       "set": "swsh12",
@@ -23071,6 +23757,19 @@
       "number": "SV010",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV010",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV010",
+      "name": "Gossifleur",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV010",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],
@@ -24285,6 +24984,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG62",
+      "name": "Grant",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG62",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "A1-163",
       "name": "Grapploct",
       "set": "A1",
@@ -24344,6 +25054,19 @@
       "number": "SV073",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV073",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV073",
+      "name": "Grapploct",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV073",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],
@@ -25677,6 +26400,19 @@
       "illustrator": "Hideki Ishikawa"
     },
     {
+      "id": "swsh4.5sv-SV100",
+      "name": "Greedent",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV100",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh6-128",
       "name": "Greedent",
       "set": "swsh6",
@@ -25853,19 +26589,6 @@
       "illustrator": "Souichirou Gunjima"
     },
     {
-      "id": "det1-9",
-      "name": "Greninja",
-      "set": "det1",
-      "setName": "Detective Pikachu",
-      "number": "9",
-      "rarity": "Ultra Rare",
-      "image": "https://assets.tcgdex.net/en/sm/det1/9",
-      "types": [
-        "Water"
-      ],
-      "illustrator": "MPC Film"
-    },
-    {
       "id": "P-A-019",
       "name": "Greninja",
       "set": "P-A",
@@ -25877,6 +26600,19 @@
         "Water"
       ],
       "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "det1-9",
+      "name": "Greninja",
+      "set": "det1",
+      "setName": "Detective Pikachu",
+      "number": "9",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/sm/det1/9",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "MPC Film"
     },
     {
       "id": "sm10-117",
@@ -26607,6 +27343,19 @@
       "illustrator": "Kouki Saitou"
     },
     {
+      "id": "swsh4.5sv-SV085",
+      "name": "Grimmsnarl",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV085",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "swsh8-178",
       "name": "Grimmsnarl",
       "set": "swsh8",
@@ -26659,6 +27408,19 @@
       "illustrator": "PLANETA Mochizuki"
     },
     {
+      "id": "swsh4.5sv-SV116",
+      "name": "Grimmsnarl V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV116",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
       "id": "swshp-SWSH057",
       "name": "Grimmsnarl V",
       "set": "swshp",
@@ -26692,6 +27454,19 @@
       "number": "SV117",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV117",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV117",
+      "name": "Grimmsnarl VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV117",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Darkness"
       ],
@@ -26827,6 +27602,19 @@
       "number": "SV004",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh4.5sv-SV004",
+      "name": "Grookey",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV004",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],
@@ -28127,6 +28915,19 @@
       "illustrator": "Jerky"
     },
     {
+      "id": "me05-002",
+      "name": "Grubbin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
       "id": "sm1-13",
       "name": "Grubbin",
       "set": "sm1",
@@ -29202,6 +30003,39 @@
         "Darkness"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-078",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "078",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/078",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-109",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "109",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/109",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-119",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "119",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/119",
+      "types": null,
+      "illustrator": "Naoki Saito"
     },
     {
       "id": "A1-078",
@@ -30655,6 +31489,19 @@
       "illustrator": "otumami"
     },
     {
+      "id": "swsh4.5sv-SV054",
+      "name": "Hatenna",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV054",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "otumami"
+    },
+    {
       "id": "swsh6-71",
       "name": "Hatenna",
       "set": "swsh6",
@@ -30714,6 +31561,19 @@
       "number": "SV056",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV056",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV056",
+      "name": "Hatterene",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV056",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],
@@ -30785,6 +31645,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG47",
+      "name": "Hatterene VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG47",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sui"
+    },
+    {
       "id": "swsh2-84",
       "name": "Hattrem",
       "set": "swsh2",
@@ -30818,6 +31691,19 @@
       "number": "SV055",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV055",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV055",
+      "name": "Hattrem",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV055",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],
@@ -30984,6 +31870,19 @@
         "Psychic"
       ],
       "illustrator": "kurumitsu"
+    },
+    {
+      "id": "P-A-020",
+      "name": "Haunter",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "020",
+      "rarity": "None",
+      "image": "https://assets.tcgdex.net/en/tcgp/P-A/020",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mékayu"
     },
     {
       "id": "base1-29",
@@ -31205,19 +32104,6 @@
         "Darkness"
       ],
       "illustrator": "Arai Kiriko"
-    },
-    {
-      "id": "P-A-020",
-      "name": "Haunter",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "020",
-      "rarity": "None",
-      "image": "https://assets.tcgdex.net/en/tcgp/P-A/020",
-      "types": [
-        "Psychic"
-      ],
-      "illustrator": "Mékayu"
     },
     {
       "id": "pl4-41",
@@ -32329,6 +33215,19 @@
         "Fire"
       ],
       "illustrator": "Shizurow"
+    },
+    {
+      "id": "me05-007",
+      "name": "Heatran",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "007",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/007",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Takeshi Nakamura"
     },
     {
       "id": "pl4-3",
@@ -33748,6 +34647,17 @@
       "illustrator": "Ken Sugimori"
     },
     {
+      "id": "cel25cc-CC006",
+      "name": "Here Comes Team Rocket!",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC006",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
       "id": "ex7-111",
       "name": "Here Comes Team Rocket!",
       "set": "ex7",
@@ -34403,6 +35313,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11.5tg-TG08",
+      "name": "Hisuian Arcanine",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG08",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
       "id": "swsh11-084",
       "name": "Hisuian Arcanine",
       "set": "swsh11",
@@ -34713,6 +35636,19 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG21",
+      "name": "Hisuian Goodra",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG21",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "You Iribi"
     },
     {
       "id": "swsh11-135",
@@ -35038,6 +35974,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG51",
+      "name": "Hisuian Samurott V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG51",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kodama"
+    },
+    {
       "id": "swshp-SWSH239",
       "name": "Hisuian Samurott V",
       "set": "swshp",
@@ -35101,6 +36050,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG52",
+      "name": "Hisuian Samurott VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG52",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shibuzoh."
     },
     {
       "id": "swsh11-133",
@@ -35285,6 +36247,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG01",
+      "name": "Hisuian Voltorb",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG01",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
       "id": "swsh11-076",
       "name": "Hisuian Zoroark",
       "set": "swsh11",
@@ -35374,6 +36349,19 @@
         "Colorless"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG56",
+      "name": "Hisuian Zoroark VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG56",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "SIE NANAHARA"
     },
     {
       "id": "swshp-SWSH298",
@@ -37859,6 +38847,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG53",
+      "name": "Hoopa V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG53",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "OKACHEKE"
+    },
+    {
       "id": "swsh8-253",
       "name": "Hoopa V",
       "set": "swsh8",
@@ -38091,6 +39092,19 @@
         "Colorless"
       ],
       "illustrator": "Yumi"
+    },
+    {
+      "id": "swsh10.5tg-TG12",
+      "name": "Hoothoot",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "HYOGONOSUKE"
     },
     {
       "id": "swsh10-120",
@@ -38729,6 +39743,19 @@
       "illustrator": "Taiga Kasai"
     },
     {
+      "id": "P-A-094",
+      "name": "Horsea",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "094",
+      "rarity": "One Diamond",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
       "id": "base3-49",
       "name": "Horsea",
       "set": "base3",
@@ -38857,19 +39884,6 @@
         "Water"
       ],
       "illustrator": "Miki Tanaka"
-    },
-    {
-      "id": "P-A-094",
-      "name": "Horsea",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "094",
-      "rarity": "One Diamond",
-      "image": null,
-      "types": [
-        "Water"
-      ],
-      "illustrator": "Taira Akitsu"
     },
     {
       "id": "sm3-29",
@@ -39119,6 +40133,19 @@
       "illustrator": "Midori Harada"
     },
     {
+      "id": "P-A-096",
+      "name": "Houndoom",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "096",
+      "rarity": "One Diamond",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
       "id": "bw10-56",
       "name": "Houndoom",
       "set": "bw10",
@@ -39340,19 +40367,6 @@
       "illustrator": "Mitsuhiro Arita"
     },
     {
-      "id": "P-A-096",
-      "name": "Houndoom",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "096",
-      "rarity": "One Diamond",
-      "image": null,
-      "types": [
-        "Darkness"
-      ],
-      "illustrator": "Kagemaru Himeno"
-    },
-    {
       "id": "sm4-59",
       "name": "Houndoom",
       "set": "sm4",
@@ -39468,6 +40482,19 @@
         "Darkness"
       ],
       "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh9.5tg-TG10",
+      "name": "Houndoom",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "NC Empire"
     },
     {
       "id": "swsh9-TG10",
@@ -41034,6 +42061,19 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh10.5tg-TG14",
+      "name": "Ice Rider Calyrex V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
       "id": "swsh10-TG14",
       "name": "Ice Rider Calyrex V",
       "set": "swsh10",
@@ -41093,6 +42133,32 @@
       "number": "SWSH130",
       "rarity": "None",
       "image": "https://assets.tcgdex.net/en/swsh/swshp/SWSH130",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh10.5tg-TG15",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh10.5tg-TG29",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
       "types": [
         "Water"
       ],
@@ -41564,6 +42630,19 @@
       "illustrator": "Misa Tsutsui"
     },
     {
+      "id": "swsh4.5sv-SV083",
+      "name": "Impidimp",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV083",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
       "id": "swsh8-176",
       "name": "Impidimp",
       "set": "swsh8",
@@ -41606,6 +42685,17 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "73A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "cel25cc-CC004",
+      "name": "Imposter Professor Oak",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC004",
       "rarity": "Classic Collection",
       "image": null,
       "types": null,
@@ -41996,6 +43086,19 @@
       "illustrator": "Saya Tsuruta"
     },
     {
+      "id": "swsh4.5sv-SV059",
+      "name": "Indeedee",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV059",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
       "id": "swsh5-120",
       "name": "Indeedee",
       "set": "swsh5",
@@ -42107,6 +43210,19 @@
       "number": "SV114",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV114",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV114",
+      "name": "Indeedee V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV114",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Psychic"
       ],
@@ -42456,6 +43572,19 @@
       "illustrator": "miki kudo"
     },
     {
+      "id": "me05-051",
+      "name": "Inkay",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "051",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/051",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
+    {
       "id": "sm10-118",
       "name": "Inkay",
       "set": "sm10",
@@ -42736,6 +43865,19 @@
       "number": "SV027",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV027",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV027",
+      "name": "Inteleon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV027",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],
@@ -43330,6 +44472,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG63",
+      "name": "Irida",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG63",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
+    },
+    {
       "id": "bw10-81",
       "name": "Iris",
       "set": "bw10",
@@ -43650,6 +44803,17 @@
       "number": "118",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/me/me01/118",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-110",
+      "name": "Iron Defender",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "110",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/110",
       "types": null,
       "illustrator": "Studio Bora Inc."
     },
@@ -45112,6 +46276,17 @@
       "illustrator": null
     },
     {
+      "id": "me05-079",
+      "name": "Jett",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/079",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
       "id": "2016xy-8",
       "name": "Jigglypuff",
       "set": "2016xy",
@@ -45173,6 +46348,19 @@
         "Colorless"
       ],
       "illustrator": "Tomowaka"
+    },
+    {
+      "id": "P-A-022",
+      "name": "Jigglypuff",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "022",
+      "rarity": "None",
+      "image": "https://assets.tcgdex.net/en/tcgp/P-A/022",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kurata So"
     },
     {
       "id": "base2-54",
@@ -45368,19 +46556,6 @@
         "Colorless"
       ],
       "illustrator": "Yuka Morii"
-    },
-    {
-      "id": "P-A-022",
-      "name": "Jigglypuff",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "022",
-      "rarity": "None",
-      "image": "https://assets.tcgdex.net/en/tcgp/P-A/022",
-      "types": [
-        "Colorless"
-      ],
-      "illustrator": "Kurata So"
     },
     {
       "id": "si1-8",
@@ -45969,6 +47144,19 @@
       "illustrator": "Souichirou Gunjima"
     },
     {
+      "id": "P-A-086",
+      "name": "Jolteon",
+      "set": "P-A",
+      "setName": "Promos-A",
+      "number": "086",
+      "rarity": "Three Diamond",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
       "id": "base2-4",
       "name": "Jolteon",
       "set": "base2",
@@ -46138,19 +47326,6 @@
       "illustrator": "Kagemaru Himeno"
     },
     {
-      "id": "P-A-086",
-      "name": "Jolteon",
-      "set": "P-A",
-      "setName": "Promos-A",
-      "number": "086",
-      "rarity": "Three Diamond",
-      "image": null,
-      "types": [
-        "Lightning"
-      ],
-      "illustrator": "Mizue"
-    },
-    {
       "id": "pl2-26",
       "name": "Jolteon",
       "set": "pl2",
@@ -46253,6 +47428,19 @@
         "Lightning"
       ],
       "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh9.5tg-TG04",
+      "name": "Jolteon",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "DOM"
     },
     {
       "id": "swsh9-TG04",
@@ -46912,6 +48100,17 @@
       "illustrator": "kantaro"
     },
     {
+      "id": "swsh12.5tg-TG25",
+      "name": "Judge",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh12-TG25",
       "name": "Judge",
       "set": "swsh12",
@@ -47447,6 +48646,19 @@
       "illustrator": "Minahamu"
     },
     {
+      "id": "me05-032",
+      "name": "Jynx",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "032",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/032",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
+    },
+    {
       "id": "neo3-31",
       "name": "Jynx",
       "set": "neo3",
@@ -47536,6 +48748,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG04",
+      "name": "Jynx",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
     },
     {
       "id": "swsh12-062",

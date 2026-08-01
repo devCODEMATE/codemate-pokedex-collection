@@ -1,6 +1,6 @@
 {
   "name": "Rillaboom",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "sv06-016",
@@ -75,6 +75,19 @@
       "number": "SV006",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV006",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV006",
+      "name": "Rillaboom",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV006",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

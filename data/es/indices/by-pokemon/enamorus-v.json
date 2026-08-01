@@ -1,7 +1,20 @@
 {
   "name": "Enamorus V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG18",
+      "name": "Enamorus V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
     {
       "id": "swsh11-082",
       "name": "Enamorus V",

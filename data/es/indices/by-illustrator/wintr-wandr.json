@@ -1,6 +1,6 @@
 {
   "name": "Wintr Wandr",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "me01-021",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02/005",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Wintr Wandr"
+    },
+    {
+      "id": "me05-071",
+      "name": "Bombirdier",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "071",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/071",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Wintr Wandr"
     },

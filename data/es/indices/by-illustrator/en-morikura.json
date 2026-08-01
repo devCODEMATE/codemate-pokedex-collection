@@ -1,6 +1,6 @@
 {
   "name": "En Morikura",
-  "totalCards": 21,
+  "totalCards": 23,
   "cards": [
     {
       "id": "A1a-068",
@@ -43,6 +43,28 @@
       "number": "196",
       "rarity": "Dos Estrellas",
       "image": "https://assets.tcgdex.net/es/tcgp/A3/196",
+      "types": null,
+      "illustrator": "En Morikura"
+    },
+    {
+      "id": "me05-080",
+      "name": "Vitalidad de Misty",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "080",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/080",
+      "types": null,
+      "illustrator": "En Morikura"
+    },
+    {
+      "id": "me05-111",
+      "name": "Vitalidad de Misty",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "111",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/111",
       "types": null,
       "illustrator": "En Morikura"
     },

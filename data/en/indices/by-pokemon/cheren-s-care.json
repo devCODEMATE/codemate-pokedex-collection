@@ -1,6 +1,6 @@
 {
   "name": "Cheren's Care",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh12.5-GG58",
@@ -12,6 +12,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG58",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG58",
+      "name": "Cheren's Care",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG58",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "chibi"
     },
     {
       "id": "swsh9-134",

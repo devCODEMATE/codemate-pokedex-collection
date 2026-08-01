@@ -1,7 +1,33 @@
 {
   "name": "Calyrex Jinete Espectral VMAX",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG18",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh10.5tg-TG30",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "swsh10-TG18",
       "name": "Calyrex Jinete Espectral VMAX",

@@ -1,6 +1,6 @@
 {
   "name": "Nobuhiro Imagawa",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "me04-053",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/061",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Nobuhiro Imagawa"
+    },
+    {
+      "id": "swsh12.5gg-GG15",
+      "name": "Solrock",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG15",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fighting"
       ],
       "illustrator": "Nobuhiro Imagawa"
     }

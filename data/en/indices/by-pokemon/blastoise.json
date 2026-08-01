@@ -1,6 +1,6 @@
 {
   "name": "Blastoise",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A1-055",
@@ -112,6 +112,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "2A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "cel25cc-CC001",
+      "name": "Blastoise",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC001",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

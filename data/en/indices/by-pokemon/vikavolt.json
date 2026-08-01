@@ -1,6 +1,6 @@
 {
   "name": "Vikavolt",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A3-065",
@@ -40,6 +40,19 @@
         "Lightning"
       ],
       "illustrator": "Tonji Matsuno"
+    },
+    {
+      "id": "me05-026",
+      "name": "Vikavolt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "026",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/026",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "KEIICHIRO ITO"
     },
     {
       "id": "sm10-59",

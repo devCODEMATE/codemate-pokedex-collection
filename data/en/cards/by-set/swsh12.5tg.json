@@ -1,0 +1,3106 @@
+[
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG01",
+    "illustrator": "Naoki Saito",
+    "localId": "TG01",
+    "name": "Braixen",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682265,
+            "avg": 4.28,
+            "low": 1,
+            "trend": 4.82,
+            "avg1": 3.85,
+            "avg7": 4.71,
+            "avg30": 4.44,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      654
+    ],
+    "hp": 90,
+    "types": [
+      "Fire"
+    ],
+    "evolveFrom": "Fennekin",
+    "description": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+    "stage": "Stage1",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Combustion",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Flare Parade",
+        "effect": "This attack does 60 damage for each Serena card in your discard pile.",
+        "damage": "60×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682265,
+        "avg": 4.28,
+        "low": 1,
+        "trend": 4.82,
+        "avg1": 3.85,
+        "avg7": 4.71,
+        "avg30": 4.44,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG02",
+    "illustrator": "chibi",
+    "localId": "TG02",
+    "name": "Milotic",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682266,
+            "avg": 9.32,
+            "low": 3,
+            "trend": 11.37,
+            "avg1": 9.82,
+            "avg7": 13.09,
+            "avg30": 9.9,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      350
+    ],
+    "hp": 130,
+    "types": [
+      "Water"
+    ],
+    "evolveFrom": "Feebas",
+    "description": "Milotic has provided inspiration to many artists. It has even been referred to as the most beautiful Pokémon of all.",
+    "stage": "Stage1",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Water Arrow",
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Mellow Wave",
+        "effect": "Your opponent's Active Pokémon is now Asleep.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682266,
+        "avg": 9.32,
+        "low": 3,
+        "trend": 11.37,
+        "avg1": 9.82,
+        "avg7": 13.09,
+        "avg30": 9.9,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG03",
+    "illustrator": "saino misaki",
+    "localId": "TG03",
+    "name": "Flaaffy",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682267,
+            "avg": 4.15,
+            "low": 1,
+            "trend": 4.51,
+            "avg1": 4.46,
+            "avg7": 4.51,
+            "avg30": 4.31,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      180
+    ],
+    "hp": 90,
+    "types": [
+      "Lightning"
+    ],
+    "evolveFrom": "Mareep",
+    "description": "It stores electricity in its fluffy fleece. If it stores up too much, it will start to go bald in those patches.",
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Dynamotor",
+        "effect": "Once during your turn (before your attack), you may attach a Lightning Energy card from your discard pile to 1 of your Benched Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "name": "Electro Ball",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682267,
+        "avg": 4.15,
+        "low": 1,
+        "trend": 4.51,
+        "avg1": 4.46,
+        "avg7": 4.51,
+        "avg30": 4.31,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG04",
+    "illustrator": "HYOGONOSUKE",
+    "localId": "TG04",
+    "name": "Jynx",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682268,
+            "avg": 3.63,
+            "low": 0.8,
+            "trend": 4.11,
+            "avg1": 3.9,
+            "avg7": 4.08,
+            "avg30": 3.76,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      124
+    ],
+    "hp": 100,
+    "types": [
+      "Psychic"
+    ],
+    "description": "In certain parts of Galar, Jynx was once feared and worshiped as the Queen of Ice.",
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Selfish Lips",
+        "effect": "If this Pokémon is Knocked Out by damage from an attack from your opponent's Pokémon V, your opponent can't take any Prize cards for it."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Psychic Assault",
+        "effect": "This attack does 10 more damage for each damage counter on your opponent's Active Pokémon.",
+        "damage": "10+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682268,
+        "avg": 3.63,
+        "low": 0.8,
+        "trend": 4.11,
+        "avg1": 3.9,
+        "avg7": 4.08,
+        "avg30": 3.76,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG05",
+    "illustrator": "AKIRA EGAWA",
+    "localId": "TG05",
+    "name": "Gardevoir",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682269,
+            "avg": 11.26,
+            "low": 2.85,
+            "trend": 8.98,
+            "avg1": 9.27,
+            "avg7": 8.95,
+            "avg30": 8.92,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      282
+    ],
+    "hp": 150,
+    "types": [
+      "Psychic"
+    ],
+    "evolveFrom": "Kirlia",
+    "description": "It has the power to predict the future. Its power peaks when it is protecting its Trainer.",
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Refinement",
+        "effect": "You must discard a card from your hand in order to use this Ability. Once during your turn, you may draw 2 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Magical Shot",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682269,
+        "avg": 11.26,
+        "low": 2.85,
+        "trend": 8.98,
+        "avg1": 9.27,
+        "avg7": 8.95,
+        "avg30": 8.92,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG06",
+    "illustrator": "Fumie Kittaka",
+    "localId": "TG06",
+    "name": "Malamar",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682270,
+            "avg": 1.65,
+            "low": 0.8,
+            "trend": 1.71,
+            "avg1": 1.63,
+            "avg7": 1.77,
+            "avg30": 1.72,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      687
+    ],
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "evolveFrom": "Inkay",
+    "description": "It's said that Malamar's hypnotic powers played a role in certain history-changing events.",
+    "stage": "Stage1",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Rapid Strike Tentacles",
+        "effect": "Reveal any number of Rapid Strike cards from your hand. This attack does 40 damage for each card you revealed in this way. Then, shuffle those cards into your deck.",
+        "damage": "40×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682270,
+        "avg": 1.65,
+        "low": 0.8,
+        "trend": 1.71,
+        "avg1": 1.63,
+        "avg7": 1.77,
+        "avg30": 1.72,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG07",
+    "illustrator": "Hideki Ishikawa",
+    "localId": "TG07",
+    "name": "Rockruff",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682271,
+            "avg": 3.68,
+            "low": 1,
+            "trend": 4.12,
+            "avg1": 3.5,
+            "avg7": 4.19,
+            "avg30": 3.84,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      744
+    ],
+    "hp": 70,
+    "types": [
+      "Fighting"
+    ],
+    "description": "When it rubs the rocks on its neck against you, that's proof of its love for you. However, the rocks are sharp, so the gesture is quite painful!",
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Crunch",
+        "effect": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682271,
+        "avg": 3.68,
+        "low": 1,
+        "trend": 4.12,
+        "avg1": 3.5,
+        "avg7": 4.19,
+        "avg30": 3.84,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG08",
+    "illustrator": "nagimiso",
+    "localId": "TG08",
+    "name": "Passimian",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682272,
+            "avg": 1.55,
+            "low": 0.25,
+            "trend": 1.59,
+            "avg1": 1.4,
+            "avg7": 1.52,
+            "avg30": 1.56,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      766
+    ],
+    "hp": 110,
+    "types": [
+      "Fighting"
+    ],
+    "description": "Passimian live in groups of about 20, with each member performing an assigned role. Through cooperation, the group survives.",
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Throwing Coach",
+        "effect": "Your Rapid Strike Pokémon's attacks do 30 more damage to your opponent's Benched Pokémon V and Benched Pokémon-GX (before applying Weakness and Resistance). You can't apply more than 1 Throwing Coach Ability at a time."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Fling",
+        "effect": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682272,
+        "avg": 1.55,
+        "low": 0.25,
+        "trend": 1.59,
+        "avg1": 1.4,
+        "avg7": 1.52,
+        "avg30": 1.56,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG09",
+    "illustrator": "Teeziro",
+    "localId": "TG09",
+    "name": "Druddigon",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682273,
+            "avg": 3.33,
+            "low": 1.5,
+            "trend": 3.45,
+            "avg1": 3.61,
+            "avg7": 3.61,
+            "avg30": 3.41,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      621
+    ],
+    "hp": 120,
+    "types": [
+      "Dragon"
+    ],
+    "description": "Druddigon are vicious and cunning. They take up residence in nests dug out by other Pokémon, treating the stolen nests as their own lairs.",
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Water"
+        ],
+        "name": "Revenge",
+        "effect": "If any of your Pokémon were Knocked Out by damage from an attack from your opponent's Pokémon during their last turn, this attack does 120 more damage.",
+        "damage": "40+"
+      },
+      {
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Dragon Claw",
+        "damage": 120
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682273,
+        "avg": 3.33,
+        "low": 1.5,
+        "trend": 3.45,
+        "avg1": 3.61,
+        "avg7": 3.61,
+        "avg30": 3.41,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG10",
+    "illustrator": "KIYOTAKA OSHIYAMA",
+    "localId": "TG10",
+    "name": "Smeargle",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682274,
+            "avg": 3.26,
+            "low": 0.8,
+            "trend": 3.51,
+            "avg1": 3.4,
+            "avg7": 3.47,
+            "avg30": 3.4,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      235
+    ],
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "description": "It draws symbols with the fluid that oozes from the tip of its tail. Depending on the symbol, Smeargle fanatics will pay big money for them.",
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Colorful Palette",
+        "effect": "Look at the top 5 cards of your deck. You may attach any number of basic Energy cards you find there to 1 of your Pokémon. Shuffle the other cards back into your deck."
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Ram",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682274,
+        "avg": 3.26,
+        "low": 0.8,
+        "trend": 3.51,
+        "avg1": 3.4,
+        "avg7": 3.47,
+        "avg30": 3.4,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG11",
+    "illustrator": "Yuu Nishida",
+    "localId": "TG11",
+    "name": "Altaria",
+    "rarity": "Holo Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682275,
+            "avg": 5.92,
+            "low": 3,
+            "trend": 6.12,
+            "avg1": 5.76,
+            "avg7": 6.01,
+            "avg30": 6.01,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      334
+    ],
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ],
+    "evolveFrom": "Swablu",
+    "description": "As it flies in a calm and relaxed manner, Altaria performs a humming song that would enrapture any audience.",
+    "stage": "Stage1",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Magical Echo",
+        "effect": "Move all damage counters from 1 of your Benched Pokémon to your opponent's Active Pokémon."
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Blasting Wind",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682275,
+        "avg": 5.92,
+        "low": 3,
+        "trend": 6.12,
+        "avg1": 5.76,
+        "avg7": 6.01,
+        "avg30": 6.01,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG12",
+    "illustrator": "HYOGONOSUKE",
+    "localId": "TG12",
+    "name": "Kricketune V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682276,
+            "avg": 6.14,
+            "low": 3,
+            "trend": 6.03,
+            "avg1": 5.5,
+            "avg7": 5.91,
+            "avg30": 5.98,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      402
+    ],
+    "hp": 180,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Exciting Stage",
+        "effect": "Once during your turn, you may draw cards until you have 3 cards in your hand. If this Pokémon is in the Active Spot, you may draw cards until you have 4 cards in your hand instead. You can't use more than 1 Exciting Stage Ability each turn."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "X-Scissor",
+        "effect": "Flip a coin. If heads, this attack does 80 more damage.",
+        "damage": "80+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682276,
+        "avg": 6.14,
+        "low": 3,
+        "trend": 6.03,
+        "avg1": 5.5,
+        "avg7": 5.91,
+        "avg30": 5.98,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG13",
+    "illustrator": "Teeziro",
+    "localId": "TG13",
+    "name": "Serperior V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682277,
+            "avg": 21.58,
+            "low": 10,
+            "trend": 22.42,
+            "avg1": 25.66,
+            "avg7": 24.78,
+            "avg30": 22.66,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      497
+    ],
+    "hp": 210,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Noble Light",
+        "effect": "Heal 30 damage from each Pokémon (both yours and your opponent's)."
+      },
+      {
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Solar Beam",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682277,
+        "avg": 21.58,
+        "low": 10,
+        "trend": 22.42,
+        "avg1": 25.66,
+        "avg7": 24.78,
+        "avg30": 22.66,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG14",
+    "illustrator": "nagimiso",
+    "localId": "TG14",
+    "name": "Blaziken V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682278,
+            "avg": 27.57,
+            "low": 9.98,
+            "trend": 24.22,
+            "avg1": 33.15,
+            "avg7": 25.89,
+            "avg30": 27.03,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      257
+    ],
+    "hp": 210,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "High Jump Kick",
+        "damage": 50
+      },
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Fire Spin",
+        "effect": "Discard 2 Energy from this Pokémon.",
+        "damage": 210
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682278,
+        "avg": 27.57,
+        "low": 9.98,
+        "trend": 24.22,
+        "avg1": 33.15,
+        "avg7": 25.89,
+        "avg30": 27.03,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG15",
+    "illustrator": "KIYOTAKA OSHIYAMA",
+    "localId": "TG15",
+    "name": "Blaziken VMAX",
+    "rarity": "Holo Rare VMAX",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682279,
+            "avg": 25.84,
+            "low": 9.9,
+            "trend": 28.85,
+            "avg1": 17,
+            "avg7": 23.94,
+            "avg30": 24.92,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      257
+    ],
+    "hp": 320,
+    "types": [
+      "Fire"
+    ],
+    "evolveFrom": "Blaziken V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Clutch",
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat.",
+        "damage": 60
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Max Blaze",
+        "effect": "Choose up to 2 of your Benched Rapid Strike Pokémon and attach an Energy card from your discard pile to each of them.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682279,
+        "avg": 25.84,
+        "low": 9.9,
+        "trend": 28.85,
+        "avg1": 17,
+        "avg7": 23.94,
+        "avg30": 24.92,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG16",
+    "illustrator": "yuu",
+    "localId": "TG16",
+    "name": "Zeraora V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682280,
+            "avg": 13.02,
+            "low": 4.89,
+            "trend": 12.61,
+            "avg1": 14.48,
+            "avg7": 12.57,
+            "avg30": 12.54,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      807
+    ],
+    "hp": 210,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Cross Fist",
+        "effect": "If 1 of your other Rapid Strike Pokémon used an attack during your last turn, this attack also does 160 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682280,
+        "avg": 13.02,
+        "low": 4.89,
+        "trend": 12.61,
+        "avg1": 14.48,
+        "avg7": 12.57,
+        "avg30": 12.54,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG17",
+    "illustrator": "saino misaki",
+    "localId": "TG17",
+    "name": "Mawile V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682281,
+            "avg": 14.47,
+            "low": 5.94,
+            "trend": 13.29,
+            "avg1": 10,
+            "avg7": 13.7,
+            "avg30": 14.2,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      303
+    ],
+    "hp": 200,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Pouty Slap",
+        "effect": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Chomp Down",
+        "effect": "Discard a random card from your opponent's hand.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "F",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682281,
+        "avg": 14.47,
+        "low": 5.94,
+        "trend": 13.29,
+        "avg1": 10,
+        "avg7": 13.7,
+        "avg30": 14.2,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG18",
+    "illustrator": "KIYOTAKA OSHIYAMA",
+    "localId": "TG18",
+    "name": "Corviknight V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682282,
+            "avg": 12.02,
+            "low": 4.5,
+            "trend": 11.14,
+            "avg1": 16.9,
+            "avg7": 11.3,
+            "avg30": 11.34,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      823
+    ],
+    "hp": 210,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Metal"
+        ],
+        "name": "Clutch",
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Sky Hurricane",
+        "effect": "During your next turn, this Pokémon can't use Sky Hurricane.",
+        "damage": 190
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682282,
+        "avg": 12.02,
+        "low": 4.5,
+        "trend": 11.14,
+        "avg1": 16.9,
+        "avg7": 11.3,
+        "avg30": 11.34,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG19",
+    "illustrator": "Shigenori Negishi",
+    "localId": "TG19",
+    "name": "Corviknight VMAX",
+    "rarity": "Holo Rare VMAX",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682283,
+            "avg": 8.72,
+            "low": 2,
+            "trend": 7.53,
+            "avg1": 7.4,
+            "avg7": 7.96,
+            "avg30": 8.6,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      823
+    ],
+    "hp": 320,
+    "types": [
+      "Metal"
+    ],
+    "evolveFrom": "Corviknight V",
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Lustrous Body",
+        "effect": "Prevent all effects of your opponent's Pokémon's Abilities done to this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "name": "G-Max Hurricane",
+        "effect": "During your next turn, this Pokémon can't use G-Max Hurricane.",
+        "damage": 240
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682283,
+        "avg": 8.72,
+        "low": 2,
+        "trend": 7.53,
+        "avg1": 7.4,
+        "avg7": 7.96,
+        "avg30": 8.6,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG20",
+    "illustrator": "Hideki Ishikawa",
+    "localId": "TG20",
+    "name": "Rayquaza VMAX",
+    "rarity": "Holo Rare VMAX",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682284,
+            "avg": 203.61,
+            "low": 50,
+            "trend": 134.05,
+            "avg1": 130,
+            "avg7": 120.52,
+            "avg30": 183.13,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      384
+    ],
+    "hp": 320,
+    "types": [
+      "Dragon"
+    ],
+    "evolveFrom": "Rayquaza V",
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Azure Pulse",
+        "effect": "Once during your turn, you may discard your hand and draw 3 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Lightning"
+        ],
+        "name": "Max Burst",
+        "effect": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way.",
+        "damage": "20+"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682284,
+        "avg": 203.61,
+        "low": 50,
+        "trend": 134.05,
+        "avg1": 130,
+        "avg7": 120.52,
+        "avg30": 183.13,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG21",
+    "illustrator": "AKIRA EGAWA",
+    "localId": "TG21",
+    "name": "Duraludon VMAX",
+    "rarity": "Holo Rare VMAX",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682285,
+            "avg": 11.26,
+            "low": 4.5,
+            "trend": 11.77,
+            "avg1": 11.83,
+            "avg7": 11.02,
+            "avg30": 11.35,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      884
+    ],
+    "hp": 330,
+    "types": [
+      "Dragon"
+    ],
+    "evolveFrom": "Duraludon V",
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Skyscraper",
+        "effect": "Prevent all damage done to this Pokémon by attacks from your opponent's Pokémon that have Special Energy attached."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Metal"
+        ],
+        "name": "G-Max Pulverization",
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon.",
+        "damage": 220
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682285,
+        "avg": 11.26,
+        "low": 4.5,
+        "trend": 11.77,
+        "avg1": 11.83,
+        "avg7": 11.02,
+        "avg30": 11.35,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG22",
+    "illustrator": "You Iribi",
+    "localId": "TG22",
+    "name": "Blissey V",
+    "rarity": "Holo Rare V",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682286,
+            "avg": 19.18,
+            "low": 4,
+            "trend": 26.6,
+            "avg1": 8.5,
+            "avg7": 23.71,
+            "avg30": 20.39,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      242
+    ],
+    "hp": 250,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "suffix": "V",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Natural Cure",
+        "effect": "Whenever you attach an Energy card from your hand to this Pokémon, remove all Special Conditions from it."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Blissful Blast",
+        "effect": "This attack does 30 more damage for each Energy attached to this Pokémon. If you did any damage with this attack, you may attach up to 3 Energy cards from your discard pile to this Pokémon.",
+        "damage": "10+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 4,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682286,
+        "avg": 19.18,
+        "low": 4,
+        "trend": 26.6,
+        "avg1": 8.5,
+        "avg7": 23.71,
+        "avg30": 20.39,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Trainer",
+    "id": "swsh12.5tg-TG23",
+    "illustrator": "Sanosuke Sakuma",
+    "localId": "TG23",
+    "name": "Friends in Galar",
+    "rarity": "Full Art Trainer",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682287,
+            "avg": 7.21,
+            "low": 2.4,
+            "trend": 7.11,
+            "avg1": 6.75,
+            "avg7": 7.39,
+            "avg30": 7.24,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "Draw 3 cards.",
+    "trainerType": "Supporter",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682287,
+        "avg": 7.21,
+        "low": 2.4,
+        "trend": 7.11,
+        "avg1": 6.75,
+        "avg7": 7.39,
+        "avg30": 7.24,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Trainer",
+    "id": "swsh12.5tg-TG24",
+    "illustrator": "Ryuta Fuse",
+    "localId": "TG24",
+    "name": "Gordie",
+    "rarity": "Full Art Trainer",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682288,
+            "avg": 2.09,
+            "low": 1,
+            "trend": 2.28,
+            "avg1": 2.63,
+            "avg7": 2.11,
+            "avg30": 2.09,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "Look at the top 7 cards of your deck. You may reveal any number of Energy cards you find there and put them into your hand. Shuffle the other cards back into your deck.",
+    "trainerType": "Supporter",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682288,
+        "avg": 2.09,
+        "low": 1,
+        "trend": 2.28,
+        "avg1": 2.63,
+        "avg7": 2.11,
+        "avg30": 2.09,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Trainer",
+    "id": "swsh12.5tg-TG25",
+    "illustrator": "Ryuta Fuse",
+    "localId": "TG25",
+    "name": "Judge",
+    "rarity": "Full Art Trainer",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682289,
+            "avg": 6.03,
+            "low": 2.99,
+            "trend": 4.97,
+            "avg1": 5,
+            "avg7": 5.45,
+            "avg30": 5.82,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "Each player shuffles their hand into their deck and draws 4 cards.",
+    "trainerType": "Supporter",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682289,
+        "avg": 6.03,
+        "low": 2.99,
+        "trend": 4.97,
+        "avg1": 5,
+        "avg7": 5.45,
+        "avg30": 5.82,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Trainer",
+    "id": "swsh12.5tg-TG26",
+    "illustrator": "kirisAki",
+    "localId": "TG26",
+    "name": "Professor Burnet",
+    "rarity": "Full Art Trainer",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682290,
+            "avg": 3.79,
+            "low": 1,
+            "trend": 2.88,
+            "avg1": 1,
+            "avg7": 3.16,
+            "avg30": 3.55,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "Search your deck for up to 2 cards and discard them. Then, shuffle your deck.",
+    "trainerType": "Supporter",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682290,
+        "avg": 3.79,
+        "low": 1,
+        "trend": 2.88,
+        "avg1": 1,
+        "avg7": 3.16,
+        "avg30": 3.55,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Trainer",
+    "id": "swsh12.5tg-TG27",
+    "illustrator": "take",
+    "localId": "TG27",
+    "name": "Raihan",
+    "rarity": "Full Art Trainer",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682291,
+            "avg": 2.76,
+            "low": 1,
+            "trend": 3.55,
+            "avg1": 5.5,
+            "avg7": 3.31,
+            "avg30": 2.82,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "You can play this card only if any of your Pokémon were Knocked Out during your opponent's last turn.\nAttach a basic Energy card from your discard pile to 1 of your Pokémon. If you do, search your deck for a card and put it into your hand. Then, shuffle your deck.",
+    "trainerType": "Supporter",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682291,
+        "avg": 2.76,
+        "low": 1,
+        "trend": 3.55,
+        "avg1": 5.5,
+        "avg7": 3.31,
+        "avg30": 2.82,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Trainer",
+    "id": "swsh12.5tg-TG28",
+    "illustrator": "nagimiso",
+    "localId": "TG28",
+    "name": "Sordward & Shielbert",
+    "rarity": "Full Art Trainer",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682292,
+            "avg": 2.33,
+            "low": 0.46,
+            "trend": 2.63,
+            "avg1": 1.82,
+            "avg7": 2.17,
+            "avg30": 2.33,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "Choose a Trainer card from your discard pile. Then, ask your opponent if you may put it into your hand. If yes, put that card into your hand. If no, draw 3 cards.",
+    "trainerType": "Supporter",
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682292,
+        "avg": 2.33,
+        "low": 0.46,
+        "trend": 2.63,
+        "avg1": 1.82,
+        "avg7": 2.17,
+        "avg30": 2.33,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG29",
+    "illustrator": "PLANETA Mochizuki",
+    "localId": "TG29",
+    "name": "Rayquaza VMAX",
+    "rarity": "Secret Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "foil": "gold",
+        "variantId": "8ebbnojbbdlcw08zyl",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682293,
+            "avg": 27.33,
+            "low": 9.98,
+            "trend": 26.03,
+            "avg1": 27.76,
+            "avg7": 29.93,
+            "avg30": 26.69,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      384
+    ],
+    "hp": 320,
+    "types": [
+      "Dragon"
+    ],
+    "evolveFrom": "Rayquaza V",
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Azure Pulse",
+        "effect": "Once during your turn, you may discard your hand and draw 3 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Lightning"
+        ],
+        "name": "Max Burst",
+        "effect": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way.",
+        "damage": "20+"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682293,
+        "avg": 27.33,
+        "low": 9.98,
+        "trend": 26.03,
+        "avg1": 27.76,
+        "avg7": 29.93,
+        "avg30": 26.69,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokemon",
+    "id": "swsh12.5tg-TG30",
+    "illustrator": "PLANETA Mochizuki",
+    "localId": "TG30",
+    "name": "Duraludon VMAX",
+    "rarity": "Secret Rare",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh12.5tg",
+      "name": "Silver Tempest Trainer Gallery"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "foil": "gold",
+        "variantId": "8ebbnojbbdlcw08zyl",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-08-01T08:02:26.693Z",
+            "unit": "EUR",
+            "idProduct": 682294,
+            "avg": 2.2,
+            "low": 0.99,
+            "trend": 2.26,
+            "avg1": 2.08,
+            "avg7": 2.09,
+            "avg30": 2.22,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      884
+    ],
+    "hp": 330,
+    "types": [
+      "Dragon"
+    ],
+    "evolveFrom": "Duraludon V",
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Skyscraper",
+        "effect": "Prevent all damage done to this Pokémon by attacks from your opponent's Pokémon that have Special Energy attached."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Metal"
+        ],
+        "name": "G-Max Pulverization",
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon.",
+        "damage": 220
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-01T21:21:13+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-08-01T08:02:26.693Z",
+        "unit": "EUR",
+        "idProduct": 682294,
+        "avg": 2.2,
+        "low": 0.99,
+        "trend": 2.26,
+        "avg1": 2.08,
+        "avg7": 2.09,
+        "avg30": 2.22,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  }
+]

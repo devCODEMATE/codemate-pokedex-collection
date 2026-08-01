@@ -1,6 +1,6 @@
 {
   "name": "Yuriko Akase",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A2a-079",
@@ -88,6 +88,19 @@
       "number": "054",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/me/me04/054",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
+    {
+      "id": "me05-051",
+      "name": "Inkay",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "051",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/051",
       "types": [
         "Darkness"
       ],

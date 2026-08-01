@@ -1,6 +1,6 @@
 {
   "name": "zig",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "sv01-094",
@@ -25,6 +25,19 @@
       "image": "https://assets.tcgdex.net/es/sv/sv01/208",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "zig"
+    },
+    {
+      "id": "swsh12.5gg-GG05",
+      "name": "Lapras",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
       ],
       "illustrator": "zig"
     }

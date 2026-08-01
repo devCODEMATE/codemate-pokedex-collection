@@ -1,6 +1,6 @@
 {
   "name": "Shinya Komatsu",
-  "totalCards": 22,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A1-062",
@@ -283,6 +283,32 @@
       "number": "046",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/sv/sv10/046",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
+    {
+      "id": "swsh12.5gg-GG18",
+      "name": "Magnezone",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG18",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
+    {
+      "id": "swsh9.5tg-TG03",
+      "name": "Octillery",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
       "types": [
         "Agua"
       ],

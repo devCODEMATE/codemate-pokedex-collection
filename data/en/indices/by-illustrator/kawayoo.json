@@ -1,6 +1,6 @@
 {
   "name": "kawayoo",
-  "totalCards": 234,
+  "totalCards": 236,
   "cards": [
     {
       "id": "2023sv-15",
@@ -1102,6 +1102,19 @@
       "number": "097",
       "rarity": "Illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me03/097",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me05-058",
+      "name": "Mabosstiff",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "058",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/058",
       "types": [
         "Darkness"
       ],
@@ -2573,6 +2586,19 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh8/50",
       "types": [
         "Water"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "swsh9.5tg-TG23",
+      "name": "Umbreon VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
       ],
       "illustrator": "kawayoo"
     },

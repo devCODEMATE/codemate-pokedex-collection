@@ -1,6 +1,6 @@
 {
   "name": "Dartrix",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A3-011",
@@ -127,6 +127,19 @@
       "number": "SV002",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV002",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV002",
+      "name": "Dartrix",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV002",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

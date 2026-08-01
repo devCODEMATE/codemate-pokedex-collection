@@ -1,6 +1,6 @@
 {
   "name": "Pincurchin",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A1-112",
@@ -88,6 +88,19 @@
       "number": "SV043",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV043",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Motofumi Fujiwara"
+    },
+    {
+      "id": "swsh4.5sv-SV043",
+      "name": "Pincurchin",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV043",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],

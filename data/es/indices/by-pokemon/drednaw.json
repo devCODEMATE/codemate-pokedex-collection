@@ -1,6 +1,6 @@
 {
   "name": "Drednaw",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A1a-023",
@@ -62,6 +62,19 @@
       "number": "SV029",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV029",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV029",
+      "name": "Drednaw",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV029",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

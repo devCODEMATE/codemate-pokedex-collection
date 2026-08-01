@@ -1,6 +1,6 @@
 {
   "name": "Hatterene VMAX",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-066",
@@ -27,6 +27,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG47",
+      "name": "Hatterene VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG47",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sui"
     }
   ]
 }

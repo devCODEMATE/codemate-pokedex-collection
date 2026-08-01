@@ -1,5 +1,5 @@
 {
-  "totalCards": 4407,
+  "totalCards": 4552,
   "cards": [
     {
       "id": "xy12-113",
@@ -159,6 +159,19 @@
         "Agua"
       ],
       "illustrator": "kamonabe"
+    },
+    {
+      "id": "swsh10.5tg-TG01",
+      "name": "Abomasnow",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "swsh10-TG01",
@@ -445,6 +458,19 @@
         "Oscura"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG16",
+      "name": "Absol",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG16",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Uta"
     },
     {
       "id": "swsh3.5-38",
@@ -803,6 +829,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG57",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG57",
+      "name": "Adamas",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG57",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
     },
     {
       "id": "me03-058",
@@ -2006,19 +2043,6 @@
       "illustrator": "Toyste Beach"
     },
     {
-      "id": "me02-044",
-      "name": "Alcremie",
-      "set": "me02",
-      "setName": "Fuegos Fantasmales",
-      "number": "044",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/es/me/me02/044",
-      "types": [
-        "Psíquico"
-      ],
-      "illustrator": "Narumi Sato"
-    },
-    {
       "id": "P-A-087",
       "name": "Alcremie",
       "set": "P-A",
@@ -2030,6 +2054,19 @@
         "Psíquico"
       ],
       "illustrator": "Tika Matsuno"
+    },
+    {
+      "id": "me02-044",
+      "name": "Alcremie",
+      "set": "me02",
+      "setName": "Fuegos Fantasmales",
+      "number": "044",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me02/044",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Narumi Sato"
     },
     {
       "id": "sv07-065",
@@ -2071,6 +2108,19 @@
       "illustrator": "MAHOU"
     },
     {
+      "id": "swsh4.5sv-SV058",
+      "name": "Alcremie",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV058",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
       "id": "swsh4-81",
       "name": "Alcremie",
       "set": "swsh4",
@@ -2082,6 +2132,19 @@
         "Psíquico"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh9.5tg-TG08",
+      "name": "Alcremie",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "OKACHEKE"
     },
     {
       "id": "swsh9-071",
@@ -2197,6 +2260,17 @@
       "image": null,
       "types": null,
       "illustrator": "Yuu Nishida"
+    },
+    {
+      "id": "swsh10.5tg-TG24",
+      "name": "Alistair",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "swsh10-TG24",
@@ -2469,6 +2543,32 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG19",
+      "name": "Altaria",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG19",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "swsh12.5tg-TG11",
+      "name": "Altaria",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Yuu Nishida"
     },
     {
       "id": "swsh12-143",
@@ -2758,6 +2858,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG60",
+      "name": "Ambición de Cintia",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG60",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Atsuya Uki"
+    },
+    {
       "id": "swsh9-138",
       "name": "Ambición de Cintia",
       "set": "swsh9",
@@ -2930,6 +3041,17 @@
       "image": "https://assets.tcgdex.net/es/sm/sm7/131",
       "types": null,
       "illustrator": "Katsura Tabata"
+    },
+    {
+      "id": "swsh12.5tg-TG23",
+      "name": "Amigos de Galar",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh12-TG23",
@@ -3707,6 +3829,19 @@
       "illustrator": "Anesaki Dynamic"
     },
     {
+      "id": "me05-041",
+      "name": "Annihilape",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/041",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
       "id": "sv01-109",
       "name": "Annihilape",
       "set": "sv01",
@@ -3933,6 +4068,19 @@
       "illustrator": "Kouki Saitou"
     },
     {
+      "id": "swsh4.5sv-SV014",
+      "name": "Appletun",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV014",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "swsh7-121",
       "name": "Appletun",
       "set": "swsh7",
@@ -4083,6 +4231,19 @@
       "number": "SV012",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV012",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV012",
+      "name": "Applin",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV012",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],
@@ -4707,6 +4868,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11.5tg-TG08",
+      "name": "Arcanine de Hisui",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
       "id": "swsh11-084",
       "name": "Arcanine de Hisui",
       "set": "swsh11",
@@ -4978,6 +5152,19 @@
         "Incolora"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG70",
+      "name": "Arceus V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG70",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "swsh9-123",
@@ -5422,6 +5609,19 @@
       "illustrator": "Masakazu Fukuda"
     },
     {
+      "id": "swsh4.5sv-SV037",
+      "name": "Arctovish",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV037",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
       "id": "swsh7-48",
       "name": "Arctovish V",
       "set": "swsh7",
@@ -5468,6 +5668,19 @@
       "number": "SV046",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV046",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV046",
+      "name": "Arctozolt",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV046",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],
@@ -5600,6 +5813,19 @@
         "Oscura"
       ],
       "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh9.5tg-TG09",
+      "name": "Ariados",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shiburingaru"
     },
     {
       "id": "swsh9-TG09",
@@ -5781,6 +6007,32 @@
         "Fuego"
       ],
       "illustrator": "Raita Kazama"
+    },
+    {
+      "id": "me05-012",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "012",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/012",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-086",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "086",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/086",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Iwamoto05"
     },
     {
       "id": "sv01-041",
@@ -6200,6 +6452,19 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "swsh4.5sv-SV031",
+      "name": "Arrokuda",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV031",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
       "id": "swsh4-41",
       "name": "Arrokuda",
       "set": "swsh4",
@@ -6463,6 +6728,19 @@
         "Psíquico"
       ],
       "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "swsh10.5tg-TG16",
+      "name": "Articuno de Galar V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "swsh10-TG16",
@@ -6834,6 +7112,19 @@
       "illustrator": "Nobusawa/Mochipuyo"
     },
     {
+      "id": "P-A-089",
+      "name": "Audino",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "089",
+      "rarity": "Un Diamante",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
       "id": "bw1-87",
       "name": "Audino",
       "set": "bw1",
@@ -6897,19 +7188,6 @@
         "Incolora"
       ],
       "illustrator": "Mitsuhiro Arita"
-    },
-    {
-      "id": "P-A-089",
-      "name": "Audino",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "089",
-      "rarity": "Un Diamante",
-      "image": null,
-      "types": [
-        "Incolora"
-      ],
-      "illustrator": "MAHOU"
     },
     {
       "id": "sm11-177",
@@ -8063,6 +8341,19 @@
       "illustrator": "YASHIRO Nanaco"
     },
     {
+      "id": "me05-034",
+      "name": "Banette",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "034",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/034",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mugi Hamada"
+    },
+    {
       "id": "sm7-65",
       "name": "Banette",
       "set": "sm7",
@@ -8087,6 +8378,19 @@
         "Psíquico"
       ],
       "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "swsh11.5tg-TG07",
+      "name": "Banette",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Tomomi Kaneko"
     },
     {
       "id": "swsh11-073",
@@ -8414,6 +8718,17 @@
       "illustrator": "Kyoko Umemoto"
     },
     {
+      "id": "swsh9.5tg-TG25",
+      "name": "Barista",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh9-133",
       "name": "Barista",
       "set": "swsh9",
@@ -8469,6 +8784,19 @@
       "number": "SV032",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV032",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV032",
+      "name": "Barraskewda",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV032",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],
@@ -8716,6 +9044,32 @@
         "Metálica"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-062",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "062",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/062",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "me05-093",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "093",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/093",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
     },
     {
       "id": "sm5-85",
@@ -10701,6 +11055,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG25",
+      "name": "Bibarel",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG25",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Amelicart"
+    },
+    {
       "id": "swsh9-121",
       "name": "Bibarel",
       "set": "swsh9",
@@ -10930,19 +11297,6 @@
       "illustrator": "Sekio"
     },
     {
-      "id": "bw6-106",
-      "name": "Bidoof",
-      "set": "bw6",
-      "setName": "Dragones Majestuosos",
-      "number": "106",
-      "rarity": "Común",
-      "image": "https://assets.tcgdex.net/es/bw/bw6/106",
-      "types": [
-        "Incolora"
-      ],
-      "illustrator": "match"
-    },
-    {
       "id": "P-A-057",
       "name": "Bidoof",
       "set": "P-A",
@@ -10954,6 +11308,19 @@
         "Incolora"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw6-106",
+      "name": "Bidoof",
+      "set": "bw6",
+      "setName": "Dragones Majestuosos",
+      "number": "106",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw6/106",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "match"
     },
     {
       "id": "sm11-171",
@@ -11006,6 +11373,19 @@
         "Incolora"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG29",
+      "name": "Bidoof",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG29",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "swsh9-120",
@@ -11660,6 +12040,19 @@
       "illustrator": "Nisota Niso"
     },
     {
+      "id": "P-A-029",
+      "name": "Blastoise",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "029",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/029",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "danciao"
+    },
+    {
       "id": "bw7-31",
       "name": "Blastoise",
       "set": "bw7",
@@ -11684,19 +12077,6 @@
         "Agua"
       ],
       "illustrator": "Ayaka Yoshida"
-    },
-    {
-      "id": "P-A-029",
-      "name": "Blastoise",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "029",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/029",
-      "types": [
-        "Agua"
-      ],
-      "illustrator": "danciao"
     },
     {
       "id": "sm9-25",
@@ -12128,6 +12508,19 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh12.5tg-TG14",
+      "name": "Blaziken V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh12-TG14",
       "name": "Blaziken V",
       "set": "swsh12",
@@ -12165,6 +12558,19 @@
         "Fuego"
       ],
       "illustrator": "Ayaka Yoshida"
+    },
+    {
+      "id": "swsh12.5tg-TG15",
+      "name": "Blaziken VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
       "id": "swsh12-TG15",
@@ -12278,6 +12684,19 @@
       "number": "SV007",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV007",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV007",
+      "name": "Blipbug",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV007",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],
@@ -12438,6 +12857,19 @@
         "Incolora"
       ],
       "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh12.5tg-TG22",
+      "name": "Blissey V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "You Iribi"
     },
     {
       "id": "swsh12-TG22",
@@ -13051,6 +13483,19 @@
       "illustrator": "Kagemaru Himeno"
     },
     {
+      "id": "swsh4.5sv-SV040",
+      "name": "Boltund",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV040",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
       "id": "swsh5-53",
       "name": "Boltund",
       "set": "swsh5",
@@ -13114,6 +13559,19 @@
         "Rayo"
       ],
       "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "swsh9.5tg-TG13",
+      "name": "Boltund V",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "GIDORA"
     },
     {
       "id": "swsh9-TG13",
@@ -13203,6 +13661,28 @@
       "illustrator": null
     },
     {
+      "id": "me05-082",
+      "name": "Bomba Formidable",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "082",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/082",
+      "types": null,
+      "illustrator": "inose yukie"
+    },
+    {
+      "id": "me05-113",
+      "name": "Bomba Formidable",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "113",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/113",
+      "types": null,
+      "illustrator": "inose yukie"
+    },
+    {
       "id": "sm11-196",
       "name": "Bomba Gigante",
       "set": "sm11",
@@ -13247,6 +13727,19 @@
         "Oscura"
       ],
       "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-071",
+      "name": "Bombirdier",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "071",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/071",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Wintr Wandr"
     },
     {
       "id": "sv01-138",
@@ -13828,6 +14321,19 @@
         "Fuego"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh12.5tg-TG01",
+      "name": "Braixen",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Naoki Saito"
     },
     {
       "id": "swsh12-026",
@@ -14588,6 +15094,19 @@
       "illustrator": "Saya Tsuruta"
     },
     {
+      "id": "me05-019",
+      "name": "Brionne",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "019",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/019",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "MINAMINAMI Take"
+    },
+    {
       "id": "sm1-40",
       "name": "Brionne",
       "set": "sm1",
@@ -14688,6 +15207,19 @@
       "illustrator": "Masako Tomii"
     },
     {
+      "id": "me05-064",
+      "name": "Bronzong",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "064",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/064",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Uta"
+    },
+    {
       "id": "sm5-87",
       "name": "Bronzong",
       "set": "sm5",
@@ -14764,6 +15296,19 @@
         "Metálica"
       ],
       "illustrator": "kawayoo"
+    },
+    {
+      "id": "swsh10.5tg-TG11",
+      "name": "Bronzong",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Hataya"
     },
     {
       "id": "swsh10-112",
@@ -14959,6 +15504,19 @@
         "Metálica"
       ],
       "illustrator": "OKUBO"
+    },
+    {
+      "id": "me05-063",
+      "name": "Bronzor",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "063",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/063",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Saboteri"
     },
     {
       "id": "sm5-86",
@@ -15595,6 +16153,19 @@
       "illustrator": "Ryuta Fuse"
     },
     {
+      "id": "P-A-023",
+      "name": "Bulbasaur",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "023",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/023",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "bw5-1",
       "name": "Bulbasaur",
       "set": "bw5",
@@ -15658,19 +16229,6 @@
         "Planta"
       ],
       "illustrator": "Saboteri"
-    },
-    {
-      "id": "P-A-023",
-      "name": "Bulbasaur",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "023",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/023",
-      "types": [
-        "Planta"
-      ],
-      "illustrator": "Kouki Saitou"
     },
     {
       "id": "sm3.5-1",
@@ -15992,6 +16550,19 @@
       "number": "SV097",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV097",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV097",
+      "name": "Bunnelby",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV097",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -16816,6 +17387,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh10.5tg-TG17",
+      "name": "Calyrex Jinete Espectral V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "swsh10-TG17",
       "name": "Calyrex Jinete Espectral V",
       "set": "swsh10",
@@ -16875,6 +17459,32 @@
       "number": "SWSH131",
       "rarity": "Ninguno",
       "image": "https://assets.tcgdex.net/es/swsh/swshp/SWSH131",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh10.5tg-TG18",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh10.5tg-TG30",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
       "types": [
         "Psíquico"
       ],
@@ -16946,6 +17556,19 @@
       "illustrator": "Mitsuhiro Arita"
     },
     {
+      "id": "swsh10.5tg-TG14",
+      "name": "Calyrex Jinete Glacial V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
       "id": "swsh10-TG14",
       "name": "Calyrex Jinete Glacial V",
       "set": "swsh10",
@@ -17005,6 +17628,32 @@
       "number": "SWSH130",
       "rarity": "Ninguno",
       "image": "https://assets.tcgdex.net/es/swsh/swshp/SWSH130",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh10.5tg-TG15",
+      "name": "Calyrex Jinete Glacial VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh10.5tg-TG29",
+      "name": "Calyrex Jinete Glacial VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
       "types": [
         "Agua"
       ],
@@ -17580,6 +18229,28 @@
       "illustrator": "sadaji"
     },
     {
+      "id": "me05-075",
+      "name": "Campanilla Oscuridad",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "075",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/075",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me05-106",
+      "name": "Campanilla Oscuridad",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "106",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/106",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
       "id": "xy6-89",
       "name": "Campo Celestial",
       "set": "xy6",
@@ -17699,6 +18370,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh6/215",
       "types": null,
       "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me05-076",
+      "name": "Cantera de Fósiles",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "076",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/076",
+      "types": null,
+      "illustrator": "Oswaldo KATO"
     },
     {
       "id": "sm12-187",
@@ -18625,6 +19307,19 @@
       "illustrator": "tetsuya koizumi"
     },
     {
+      "id": "swsh4.5sv-SV068",
+      "name": "Carkol",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV068",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
       "id": "swsh5-79",
       "name": "Carkol",
       "set": "swsh5",
@@ -19500,6 +20195,19 @@
       "illustrator": "sui"
     },
     {
+      "id": "swsh11.5tg-TG11",
+      "name": "Castform",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
       "id": "swsh11-TG11",
       "name": "Castform",
       "set": "swsh11",
@@ -19758,6 +20466,17 @@
         "Planta"
       ],
       "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "swsh11.5tg-TG27",
+      "name": "Cathy",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
     },
     {
       "id": "swsh11-TG27",
@@ -20409,6 +21128,19 @@
       "illustrator": "Shiburingaru"
     },
     {
+      "id": "me05-010",
+      "name": "Centiskorch",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/010",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "sv05-037",
       "name": "Centiskorch",
       "set": "sv05",
@@ -20474,6 +21206,19 @@
       "illustrator": "SATOSHI NAKAI"
     },
     {
+      "id": "swsh4.5sv-SV019",
+      "name": "Centiskorch",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV019",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
       "id": "swsh5-30",
       "name": "Centiskorch",
       "set": "swsh5",
@@ -20524,6 +21269,19 @@
         "Fuego"
       ],
       "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh11.5tg-TG14",
+      "name": "Centiskorch V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Yuya Oka"
     },
     {
       "id": "swsh11-TG14",
@@ -20578,6 +21336,32 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh4.5sv-SV108",
+      "name": "Centiskorch V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV108",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh11.5tg-TG15",
+      "name": "Centiskorch VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "swsh11-TG15",
       "name": "Centiskorch VMAX",
       "set": "swsh11",
@@ -20624,6 +21408,19 @@
       "number": "SV109",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV109",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV109",
+      "name": "Centiskorch VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV109",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Fuego"
       ],
@@ -21212,6 +22009,19 @@
       "illustrator": "Kuroimori"
     },
     {
+      "id": "swsh11.5tg-TG04",
+      "name": "Chandelure",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "chibi"
+    },
+    {
       "id": "swsh11-026",
       "name": "Chandelure",
       "set": "swsh11",
@@ -21342,6 +22152,19 @@
       "illustrator": "MAHOU"
     },
     {
+      "id": "P-A-011",
+      "name": "Chansey",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "011",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/011",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
       "id": "bw5-80",
       "name": "Chansey",
       "set": "bw5",
@@ -21366,19 +22189,6 @@
         "Incolora"
       ],
       "illustrator": "Mizue"
-    },
-    {
-      "id": "P-A-011",
-      "name": "Chansey",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "011",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/011",
-      "types": [
-        "Incolora"
-      ],
-      "illustrator": "sowsow"
     },
     {
       "id": "sm2-101",
@@ -21535,6 +22345,19 @@
         "Fuego"
       ],
       "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "me05-011",
+      "name": "Charcadet",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "011",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/011",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Ryuta Fuse"
     },
     {
       "id": "mep-022",
@@ -21834,6 +22657,19 @@
         "Fuego"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11.5tg-TG03",
+      "name": "Charizard",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "GIDORA"
     },
     {
       "id": "swsh11-TG03",
@@ -22499,6 +23335,19 @@
       "illustrator": "aky CG Works"
     },
     {
+      "id": "swsh4.5sv-SV107",
+      "name": "Charizard VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV107",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
       "id": "swshp-SWSH261",
       "name": "Charizard VMAX",
       "set": "swshp",
@@ -22588,6 +23437,19 @@
         "Rayo"
       ],
       "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "me05-025",
+      "name": "Charjabug",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "025",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/025",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kazuhisa Uragami"
     },
     {
       "id": "sm1-51",
@@ -22746,6 +23608,19 @@
       "illustrator": "Souichirou Gunjima"
     },
     {
+      "id": "P-A-032",
+      "name": "Charmander",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "032",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/032",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
       "id": "bw7-18",
       "name": "Charmander",
       "set": "bw7",
@@ -22809,19 +23684,6 @@
         "Fuego"
       ],
       "illustrator": "Saboteri"
-    },
-    {
-      "id": "P-A-032",
-      "name": "Charmander",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "032",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/032",
-      "types": [
-        "Fuego"
-      ],
-      "illustrator": "Naoyo Kimura"
     },
     {
       "id": "sm3-18",
@@ -23407,6 +24269,17 @@
       "illustrator": "Hideki Ishikawa"
     },
     {
+      "id": "swsh11.5tg-TG25",
+      "name": "Chef",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh11-TG25",
       "name": "Chef",
       "set": "swsh11",
@@ -23510,19 +24383,6 @@
       "illustrator": "Kagemaru Himeno"
     },
     {
-      "id": "bw8-7",
-      "name": "Cherrim",
-      "set": "bw8",
-      "setName": "Tormenta Plasma",
-      "number": "7",
-      "rarity": "Rara",
-      "image": "https://assets.tcgdex.net/es/bw/bw8/7",
-      "types": [
-        "Planta"
-      ],
-      "illustrator": "Kagemaru Himeno"
-    },
-    {
       "id": "P-A-043",
       "name": "Cherrim",
       "set": "P-A",
@@ -23534,6 +24394,19 @@
         "Planta"
       ],
       "illustrator": "MAHOU"
+    },
+    {
+      "id": "bw8-7",
+      "name": "Cherrim",
+      "set": "bw8",
+      "setName": "Tormenta Plasma",
+      "number": "7",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw8/7",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kagemaru Himeno"
     },
     {
       "id": "sm5-11",
@@ -23874,6 +24747,19 @@
       "illustrator": "otumami"
     },
     {
+      "id": "swsh4.5sv-SV028",
+      "name": "Chewtle",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV028",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "otumami"
+    },
+    {
       "id": "swsh4-38",
       "name": "Chewtle",
       "set": "swsh4",
@@ -23924,6 +24810,19 @@
         "Fuego"
       ],
       "illustrator": "Gemi"
+    },
+    {
+      "id": "me05-059",
+      "name": "Chi-Yu",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "059",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/059",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "IKEDA Saki"
     },
     {
       "id": "sv04-029",
@@ -24376,6 +25275,19 @@
       "illustrator": "Kagemaru Himeno"
     },
     {
+      "id": "P-A-040",
+      "name": "Chimchar",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "040",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/040",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "sui"
+    },
+    {
       "id": "bw8-15",
       "name": "Chimchar",
       "set": "bw8",
@@ -24400,19 +25312,6 @@
         "Fuego"
       ],
       "illustrator": "Saboteri"
-    },
-    {
-      "id": "P-A-040",
-      "name": "Chimchar",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "040",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/040",
-      "types": [
-        "Fuego"
-      ],
-      "illustrator": "sui"
     },
     {
       "id": "sm5-20",
@@ -25023,6 +25922,19 @@
       "illustrator": "0313"
     },
     {
+      "id": "P-A-031",
+      "name": "Cinccino",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "031",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/031",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
       "id": "bw1-89",
       "name": "Cinccino",
       "set": "bw1",
@@ -25060,19 +25972,6 @@
         "Incolora"
       ],
       "illustrator": "Kanako Eo"
-    },
-    {
-      "id": "P-A-031",
-      "name": "Cinccino",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "031",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/031",
-      "types": [
-        "Incolora"
-      ],
-      "illustrator": "MAHOU"
     },
     {
       "id": "sm4-86",
@@ -25173,6 +26072,19 @@
       "number": "SV094",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV094",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV094",
+      "name": "Cinccino",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV094",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -25329,6 +26241,19 @@
       "number": "SV017",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV017",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV017",
+      "name": "Cinderace",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV017",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fuego"
       ],
@@ -26659,6 +27584,19 @@
       "illustrator": "rika"
     },
     {
+      "id": "P-A-016",
+      "name": "Clefairy",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "016",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/016",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
       "id": "bw8-97",
       "name": "Clefairy",
       "set": "bw8",
@@ -26709,19 +27647,6 @@
         "Psíquico"
       ],
       "illustrator": "Cona Nitanda"
-    },
-    {
-      "id": "P-A-016",
-      "name": "Clefairy",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "016",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/016",
-      "types": [
-        "Psíquico"
-      ],
-      "illustrator": "Shibuzoh."
     },
     {
       "id": "sm10-132",
@@ -27201,6 +28126,19 @@
       "illustrator": "Kyoko Umemoto"
     },
     {
+      "id": "swsh4.5sv-SV072",
+      "name": "Clobbopus",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV072",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
       "id": "swsh4-100",
       "name": "Clobbopus",
       "set": "swsh4",
@@ -27629,6 +28567,19 @@
       "illustrator": "nagimiso"
     },
     {
+      "id": "swsh4.5sv-SV069",
+      "name": "Coalossal",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV069",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh5-80",
       "name": "Coalossal",
       "set": "swsh5",
@@ -27926,6 +28877,19 @@
         "Metálica"
       ],
       "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "me05-069",
+      "name": "Código Cero",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "069",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/069",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Ligton"
     },
     {
       "id": "sm11-183",
@@ -28349,6 +29313,39 @@
       "illustrator": null
     },
     {
+      "id": "me05-077",
+      "name": "Combate Final de Gladio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "077",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/077",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-108",
+      "name": "Combate Final de Gladio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "108",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/108",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-118",
+      "name": "Combate Final de Gladio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "118",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me05/118",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
       "id": "A2-017",
       "name": "Combee",
       "set": "A2",
@@ -28668,6 +29665,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG14",
+      "name": "Comfey",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG14",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Yano Keiji"
     },
     {
       "id": "swshp-SWSH242",
@@ -29225,6 +30235,19 @@
       "illustrator": "Shin Nagasawa"
     },
     {
+      "id": "swsh4.5sv-SV091",
+      "name": "Copperajah",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV091",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
       "id": "swsh8-192",
       "name": "Copperajah",
       "set": "swsh8",
@@ -29619,6 +30642,19 @@
       "illustrator": "Mizue"
     },
     {
+      "id": "swsh4.5sv-SV049",
+      "name": "Corsola de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV049",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
       "id": "swsh8-117",
       "name": "Corsola de Galar",
       "set": "swsh8",
@@ -29684,6 +30720,19 @@
       "illustrator": "kirisAki"
     },
     {
+      "id": "swsh4.5sv-SV089",
+      "name": "Corviknight",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV089",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
       "id": "swsh8-190",
       "name": "Corviknight",
       "set": "swsh8",
@@ -29708,6 +30757,19 @@
         "Metálica"
       ],
       "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh12.5tg-TG18",
+      "name": "Corviknight V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
       "id": "swsh12-TG18",
@@ -29760,6 +30822,19 @@
         "Metálica"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG19",
+      "name": "Corviknight VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
     },
     {
       "id": "swsh12-TG19",
@@ -29847,6 +30922,19 @@
       "number": "SV102",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV102",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV102",
+      "name": "Corvisquire",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV102",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -29983,19 +31071,6 @@
       "illustrator": "Yoko Hishida"
     },
     {
-      "id": "cel25-13",
-      "name": "Cosmog",
-      "set": "cel25",
-      "setName": "Celebraciones",
-      "number": "13",
-      "rarity": "Rara",
-      "image": "https://assets.tcgdex.net/es/swsh/cel25/13",
-      "types": [
-        "Psíquico"
-      ],
-      "illustrator": "kirisAki"
-    },
-    {
       "id": "P-A-067",
       "name": "Cosmog",
       "set": "P-A",
@@ -30007,6 +31082,19 @@
         "Psíquico"
       ],
       "illustrator": "Mizue"
+    },
+    {
+      "id": "cel25-13",
+      "name": "Cosmog",
+      "set": "cel25",
+      "setName": "Celebraciones",
+      "number": "13",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/swsh/cel25/13",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kirisAki"
     },
     {
       "id": "sm1-64",
@@ -30800,6 +31888,19 @@
       "illustrator": "Akira Komayama"
     },
     {
+      "id": "swsh4.5sv-SV030",
+      "name": "Cramorant",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV030",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
       "id": "swsh4-40",
       "name": "Cramorant",
       "set": "swsh4",
@@ -30915,6 +32016,19 @@
         "Lucha"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-044",
+      "name": "Cranidos",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "044",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/044",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Hideki Ishikawa"
     },
     {
       "id": "sm5-64",
@@ -31775,6 +32889,19 @@
         "Oscura"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh11.5tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "swsh11-TG20",
@@ -32939,6 +34066,19 @@
       "illustrator": "sowsow"
     },
     {
+      "id": "swsh4.5sv-SV090",
+      "name": "Cufant",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV090",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
       "id": "swsh8-191",
       "name": "Cufant",
       "set": "swsh8",
@@ -32983,6 +34123,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG58",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG58",
+      "name": "Cuidados de Cheren",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG58",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "chibi"
     },
     {
       "id": "swsh9-134",
@@ -33137,6 +34288,19 @@
       "number": "SV050",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV050",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV050",
+      "name": "Cursola de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV050",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],
@@ -34123,6 +35287,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG50",
+      "name": "Darkrai V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG50",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Pani Kobayashi"
+    },
+    {
       "id": "bw5-63",
       "name": "Darkrai-EX",
       "set": "bw5",
@@ -34338,6 +35515,19 @@
       "number": "SV024",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV024",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV024",
+      "name": "Darmanitan de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV024",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],
@@ -34578,6 +35768,19 @@
       "illustrator": "Masakazu Fukuda"
     },
     {
+      "id": "swsh4.5sv-SV002",
+      "name": "Dartrix",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV002",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
       "id": "bw1-23",
       "name": "Darumaka",
       "set": "bw1",
@@ -34773,6 +35976,19 @@
       "illustrator": "SATOSHI NAKAI"
     },
     {
+      "id": "swsh4.5sv-SV023",
+      "name": "Darumaka de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV023",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
       "id": "swsh8-71",
       "name": "Darumaka de Galar",
       "set": "swsh8",
@@ -34897,6 +36113,19 @@
       "number": "SV003",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV003",
+      "name": "Decidueye",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV003",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],
@@ -35383,6 +36612,19 @@
       "illustrator": "Mizue"
     },
     {
+      "id": "swsh4.5sv-SV051",
+      "name": "Dedenne",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV051",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
       "id": "swsh4-77",
       "name": "Dedenne",
       "set": "swsh4",
@@ -35394,6 +36636,19 @@
         "Psíquico"
       ],
       "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "swsh9.5tg-TG07",
+      "name": "Dedenne",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kurumitsu"
     },
     {
       "id": "swsh9-067",
@@ -35663,6 +36918,17 @@
       "number": "118",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/me/me01/118",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-110",
+      "name": "Defensor Férreo",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "110",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/110",
       "types": null,
       "illustrator": "Studio Bora Inc."
     },
@@ -36431,6 +37697,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG12",
+      "name": "Deoxys",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Scav"
+    },
+    {
       "id": "swsh8-120",
       "name": "Deoxys",
       "set": "swsh8",
@@ -36496,6 +37775,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG46",
+      "name": "Deoxys V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG46",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "DOM"
+    },
+    {
       "id": "swshp-SWSH268",
       "name": "Deoxys V-ASTRO",
       "set": "swshp",
@@ -36520,6 +37812,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG45",
+      "name": "Deoxys VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG45",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "swshp-SWSH267",
@@ -36581,6 +37886,17 @@
       "image": "https://assets.tcgdex.net/es/sm/sm10/213",
       "types": null,
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh11.5tg-TG23",
+      "name": "Descubrimiento de Aventurera",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
     },
     {
       "id": "swsh11-TG23",
@@ -37131,6 +38447,32 @@
       "illustrator": "Haru Akasaka"
     },
     {
+      "id": "me05-039",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/039",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me05-091",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "091",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/091",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
       "id": "sm11-20",
       "name": "Dhelmise",
       "set": "sm11",
@@ -37677,6 +39019,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG68",
+      "name": "Dialga Origen V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG68",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "swshp-SWSH256",
       "name": "Dialga Origen V-ASTRO",
       "set": "swshp",
@@ -37753,6 +39108,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG13",
+      "name": "Diancie",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG13",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Haruko Ichikawa"
     },
     {
       "id": "swsh4-79",
@@ -38487,6 +39855,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG22",
+      "name": "Ditto",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG22",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Miki Tanaka"
+    },
+    {
       "id": "sm8-154",
       "name": "Ditto ◇",
       "set": "sm8",
@@ -38526,6 +39907,19 @@
       "illustrator": "Saki Hayashiro"
     },
     {
+      "id": "swsh4.5sv-SV118",
+      "name": "Ditto V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV118",
+      "rarity": "Shiny rare V",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Saki Hayashiro"
+    },
+    {
       "id": "swsh4.5-51",
       "name": "Ditto VMAX",
       "set": "swsh4.5",
@@ -38546,6 +39940,19 @@
       "number": "SV119",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV119",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh4.5sv-SV119",
+      "name": "Ditto VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV119",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -39376,6 +40783,19 @@
       "illustrator": "tetsuya koizumi"
     },
     {
+      "id": "swsh4.5sv-SV008",
+      "name": "Dottler",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV008",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
       "id": "swsh5-64",
       "name": "Dottler",
       "set": "swsh5",
@@ -39656,6 +41076,19 @@
       "illustrator": "SATOSHI NAKAI"
     },
     {
+      "id": "swsh4.5sv-SV036",
+      "name": "Dracovish",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV036",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
       "id": "swsh9-114",
       "name": "Dracovish V",
       "set": "swsh9",
@@ -39689,6 +41122,19 @@
       "number": "SV045",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV045",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV045",
+      "name": "Dracozolt",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV045",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],
@@ -39858,6 +41304,19 @@
       "number": "SV062",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV062",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh4.5sv-SV062",
+      "name": "Dragapult",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV062",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],
@@ -40046,6 +41505,19 @@
       "illustrator": "kirisAki"
     },
     {
+      "id": "P-A-088",
+      "name": "Dragonair",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "088",
+      "rarity": "Un Diamante",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
+    {
       "id": "bw9-82",
       "name": "Dragonair",
       "set": "bw9",
@@ -40070,19 +41542,6 @@
         "Dragón"
       ],
       "illustrator": "Gemi"
-    },
-    {
-      "id": "P-A-088",
-      "name": "Dragonair",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "088",
-      "rarity": "Un Diamante",
-      "image": null,
-      "types": [
-        "Dragón"
-      ],
-      "illustrator": "Shinya Komatsu"
     },
     {
       "id": "sm1-95",
@@ -40709,6 +42168,19 @@
       "illustrator": "tetsuya koizumi"
     },
     {
+      "id": "swsh4.5sv-SV061",
+      "name": "Drakloak",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV061",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
       "id": "swsh8-129",
       "name": "Drakloak",
       "set": "swsh8",
@@ -41138,6 +42610,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG49",
+      "name": "Drapion V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG49",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Yuka Morii"
+    },
+    {
       "id": "swsh4-106",
       "name": "Drapion V",
       "set": "swsh4",
@@ -41437,6 +42922,19 @@
       "illustrator": "Shin Nagasawa"
     },
     {
+      "id": "swsh4.5sv-SV029",
+      "name": "Drednaw",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV029",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
       "id": "swsh4-39",
       "name": "Drednaw",
       "set": "swsh4",
@@ -41613,6 +43111,19 @@
       "number": "SV060",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV060",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV060",
+      "name": "Dreepy",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV060",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],
@@ -42042,6 +43553,19 @@
       "illustrator": "Tomokazu Komiya"
     },
     {
+      "id": "me05-046",
+      "name": "Drilbur",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "046",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/046",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
       "id": "sm11-118",
       "name": "Drilbur",
       "set": "sm11",
@@ -42244,6 +43768,19 @@
       "number": "SV026",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV026",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV026",
+      "name": "Drizzile",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV026",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],
@@ -42560,6 +44097,19 @@
       "illustrator": "Kamome Shirahama"
     },
     {
+      "id": "swsh12.5tg-TG09",
+      "name": "Druddigon",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
       "id": "swsh12-TG09",
       "name": "Druddigon",
       "set": "swsh12",
@@ -42677,6 +44227,19 @@
       "illustrator": "Kouki Saitou"
     },
     {
+      "id": "swsh4.5sv-SV104",
+      "name": "Dubwool",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV104",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
       "id": "swsh8-223",
       "name": "Dubwool",
       "set": "swsh8",
@@ -42736,6 +44299,19 @@
       "number": "SV120",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV120",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV120",
+      "name": "Dubwool V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV120",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -42905,6 +44481,19 @@
       "number": "SV095",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV095",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV095",
+      "name": "Ducklett",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV095",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -43366,6 +44955,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG23",
+      "name": "Dunsparce",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG23",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
       "id": "swsh3-137",
       "name": "Dunsparce",
       "set": "swsh3",
@@ -43613,6 +45215,19 @@
       "illustrator": "Souichirou Gunjima"
     },
     {
+      "id": "swsh4.5sv-SV092",
+      "name": "Duraludon",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV092",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
       "id": "swsh4-129",
       "name": "Duraludon",
       "set": "swsh4",
@@ -43728,6 +45343,32 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG21",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5tg-TG30",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh12-TG21",
@@ -44289,6 +45930,19 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "swsh9.5tg-TG06",
+      "name": "Dusknoir",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Megumi Higuchi"
+    },
+    {
       "id": "swsh9-062",
       "name": "Dusknoir",
       "set": "swsh9",
@@ -44430,6 +46084,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG28",
+      "name": "Duskull",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG28",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "swsh4-69",
@@ -45244,6 +46911,32 @@
       "illustrator": "Naoyo Kimura"
     },
     {
+      "id": "P-A-030",
+      "name": "Eevee",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "030",
+      "rarity": "Ninguno",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/030",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "En Morikura"
+    },
+    {
+      "id": "P-A-092",
+      "name": "Eevee",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "092",
+      "rarity": "Tres Diamantes",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
       "id": "bw5-83",
       "name": "Eevee",
       "set": "bw5",
@@ -45294,32 +46987,6 @@
         "Incolora"
       ],
       "illustrator": "Toyste Beach"
-    },
-    {
-      "id": "P-A-030",
-      "name": "Eevee",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "030",
-      "rarity": "Ninguno",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/030",
-      "types": [
-        "Incolora"
-      ],
-      "illustrator": "En Morikura"
-    },
-    {
-      "id": "P-A-092",
-      "name": "Eevee",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "092",
-      "rarity": "Tres Diamantes",
-      "image": null,
-      "types": [
-        "Incolora"
-      ],
-      "illustrator": "nisimono"
     },
     {
       "id": "sm1-101",
@@ -45645,6 +47312,19 @@
         "Incolora"
       ],
       "illustrator": "0313"
+    },
+    {
+      "id": "swsh9.5tg-TG11",
+      "name": "Eevee",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "swsh9-TG11",
@@ -46089,6 +47769,19 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "swsh4.5sv-SV035",
+      "name": "Eiscue",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV035",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
       "id": "swsh7-47",
       "name": "Eiscue",
       "set": "swsh7",
@@ -46369,6 +48062,19 @@
       "number": "SV011",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV011",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV011",
+      "name": "Eldegoss",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV011",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],
@@ -46726,19 +48432,6 @@
       "illustrator": "kawayoo"
     },
     {
-      "id": "bw7-54",
-      "name": "Electivire",
-      "set": "bw7",
-      "setName": "Fronteras Cruzadas",
-      "number": "54",
-      "rarity": "Rara",
-      "image": "https://assets.tcgdex.net/es/bw/bw7/54",
-      "types": [
-        "Rayo"
-      ],
-      "illustrator": "BERUBURI"
-    },
-    {
       "id": "P-A-036",
       "name": "Electivire",
       "set": "P-A",
@@ -46750,6 +48443,19 @@
         "Rayo"
       ],
       "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw7-54",
+      "name": "Electivire",
+      "set": "bw7",
+      "setName": "Fronteras Cruzadas",
+      "number": "54",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw7/54",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "BERUBURI"
     },
     {
       "id": "sm3-43",
@@ -46828,6 +48534,19 @@
         "Rayo"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG08",
+      "name": "Electivire",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Mina Nakai"
     },
     {
       "id": "swsh2-59",
@@ -46997,6 +48716,19 @@
         "Rayo"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me05-023",
+      "name": "Electrike",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "023",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/023",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Dsuke"
     },
     {
       "id": "sm7-51",
@@ -48348,6 +50080,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11.5tg-TG18",
+      "name": "Enamorus V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "swsh11-082",
       "name": "Enamorus V",
       "set": "swsh11",
@@ -48825,6 +50570,17 @@
       "number": "175",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/swsh/swsh3/175",
+      "types": null,
+      "illustrator": null
+    },
+    {
+      "id": "me05-083",
+      "name": "Energía Darkness Sombría",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "083",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/083",
       "types": null,
       "illustrator": null
     },
@@ -49721,6 +51477,17 @@
       "number": "173",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/swsh/swsh2/173",
+      "types": null,
+      "illustrator": null
+    },
+    {
+      "id": "me05-084",
+      "name": "Energía Lightning Voltaica",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "084",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/084",
       "types": null,
       "illustrator": null
     },
@@ -52051,6 +53818,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG36",
+      "name": "Entei V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG36",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
       "id": "swsh9-022",
       "name": "Entei V",
       "set": "swsh9",
@@ -53645,6 +55425,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11.5tg-TG21",
+      "name": "Eternatus V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kodama"
+    },
+    {
       "id": "swsh11-TG21",
       "name": "Eternatus V",
       "set": "swsh11",
@@ -53684,6 +55477,19 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh4.5sv-SV121",
+      "name": "Eternatus V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV121",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "swshp-SWSH044",
       "name": "Eternatus V",
       "set": "swshp",
@@ -53708,6 +55514,19 @@
         "Oscura"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh11.5tg-TG22",
+      "name": "Eternatus VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "swsh11-TG22",
@@ -53756,6 +55575,19 @@
       "number": "SV122",
       "rarity": "Rara Secreta",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV122",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV122",
+      "name": "Eternatus VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV122",
+      "rarity": "Rara Secreta",
+      "image": null,
       "types": [
         "Oscura"
       ],
@@ -54122,6 +55954,19 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "P-A-060",
+      "name": "Exeggcute",
+      "set": "P-A",
+      "setName": "Promo-A",
+      "number": "060",
+      "rarity": "Un Diamante",
+      "image": "https://assets.tcgdex.net/es/tcgp/P-A/060",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "0313"
+    },
+    {
       "id": "bw9-4",
       "name": "Exeggcute",
       "set": "bw9",
@@ -54146,19 +55991,6 @@
         "Planta"
       ],
       "illustrator": "aspara"
-    },
-    {
-      "id": "P-A-060",
-      "name": "Exeggcute",
-      "set": "P-A",
-      "setName": "Promo-A",
-      "number": "060",
-      "rarity": "Un Diamante",
-      "image": "https://assets.tcgdex.net/es/tcgp/P-A/060",
-      "types": [
-        "Planta"
-      ],
-      "illustrator": "0313"
     },
     {
       "id": "sm11-73",
@@ -54973,6 +56805,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG59",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG59",
+      "name": "Experimento de Acromo",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG59",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "kantaro"
     },
     {
       "id": "sv09-146",

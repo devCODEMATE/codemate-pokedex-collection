@@ -1,6 +1,6 @@
 {
   "name": "Arrokuda",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "sv10-062",
@@ -36,6 +36,19 @@
       "number": "SV031",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV031",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV031",
+      "name": "Arrokuda",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV031",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

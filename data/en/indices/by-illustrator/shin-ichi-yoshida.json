@@ -1,6 +1,6 @@
 {
   "name": "Shin-ichi Yoshida",
-  "totalCards": 55,
+  "totalCards": 56,
   "cards": [
     {
       "id": "base5-14",
@@ -106,6 +106,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "15A3",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Shin-ichi Yoshida"
+    },
+    {
+      "id": "cel25cc-CC007",
+      "name": "Rocket's Zapdos",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC007",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

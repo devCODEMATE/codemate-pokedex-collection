@@ -1,7 +1,20 @@
 {
   "name": "Tropius",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "me05-001",
+      "name": "Tropius",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "001",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/001",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Akino Fukuji"
+    },
     {
       "id": "sm12-12",
       "name": "Tropius",

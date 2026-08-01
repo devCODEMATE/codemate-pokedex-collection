@@ -1,6 +1,6 @@
 {
   "name": "Dottler",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "sv04-011",
@@ -62,6 +62,19 @@
       "number": "SV008",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV008",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV008",
+      "name": "Dottler",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV008",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

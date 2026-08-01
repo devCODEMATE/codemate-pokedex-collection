@@ -1,6 +1,6 @@
 {
   "name": "Mousho",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1a-050",
@@ -90,6 +90,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/050",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Mousho"
+    },
+    {
+      "id": "me05-005",
+      "name": "Poltchageist",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "005",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/005",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Mousho"
     },

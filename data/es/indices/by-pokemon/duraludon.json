@@ -1,6 +1,6 @@
 {
   "name": "Duraludon",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "me02-074",
@@ -75,6 +75,19 @@
       "number": "SV092",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV092",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh4.5sv-SV092",
+      "name": "Duraludon",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV092",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

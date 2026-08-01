@@ -1,6 +1,6 @@
 {
   "name": "Toucannon",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A3-135",
@@ -14,6 +14,32 @@
         "Colorless"
       ],
       "illustrator": "Megumi Mizutani"
+    },
+    {
+      "id": "me05-068",
+      "name": "Toucannon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "068",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/068",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Masako Tomii"
+    },
+    {
+      "id": "me05-094",
+      "name": "Toucannon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "094",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/094",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "miki kudo"
     },
     {
       "id": "P-A-073",

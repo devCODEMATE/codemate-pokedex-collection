@@ -1,7 +1,20 @@
 {
   "name": "Centiskorch V",
-  "totalCards": 4,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG14",
+      "name": "Centiskorch V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Yuya Oka"
+    },
     {
       "id": "swsh11-TG14",
       "name": "Centiskorch V",
@@ -49,6 +62,19 @@
       "number": "SV108",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV108",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV108",
+      "name": "Centiskorch V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV108",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Fuego"
       ],

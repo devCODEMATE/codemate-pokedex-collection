@@ -1,6 +1,6 @@
 {
   "name": "Yuya Oka",
-  "totalCards": 31,
+  "totalCards": 33,
   "cards": [
     {
       "id": "2023sv-10",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/146",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "id": "me05-009",
+      "name": "Sizzlipede",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "009",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/009",
+      "types": [
+        "Fire"
       ],
       "illustrator": "Yuya Oka"
     },
@@ -324,6 +337,19 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/158",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "id": "swsh11.5tg-TG14",
+      "name": "Centiskorch V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fire"
       ],
       "illustrator": "Yuya Oka"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Oswaldo KATO",
-  "totalCards": 82,
+  "totalCards": 88,
   "cards": [
     {
       "id": "A1-127",
@@ -195,6 +195,30 @@
       "types": [
         "Lucha"
       ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "me05-018",
+      "name": "Popplio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "018",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/018",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "me05-076",
+      "name": "Cantera de Fósiles",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "076",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/076",
+      "types": null,
       "illustrator": "Oswaldo KATO"
     },
     {
@@ -838,6 +862,56 @@
       "types": [
         "Agua"
       ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "swsh10.5tg-TG17",
+      "name": "Calyrex Jinete Espectral V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "swsh11.5tg-TG01",
+      "name": "Parasect",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "swsh11.5tg-TG15",
+      "name": "Centiskorch VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "swsh12.5gg-GG62",
+      "name": "Lino",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG62",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
       "illustrator": "Oswaldo KATO"
     },
     {

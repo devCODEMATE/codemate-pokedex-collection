@@ -1,6 +1,6 @@
 {
   "name": "Chewtle",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A1a-022",
@@ -88,6 +88,19 @@
       "number": "SV028",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV028",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV028",
+      "name": "Chewtle",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV028",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

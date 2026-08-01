@@ -1,6 +1,6 @@
 {
   "name": "Bombirdier",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2a-071",
@@ -14,6 +14,19 @@
         "Oscura"
       ],
       "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-071",
+      "name": "Bombirdier",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "071",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/071",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Wintr Wandr"
     },
     {
       "id": "sv01-138",

@@ -1,6 +1,6 @@
 {
   "name": "Deoxys",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
     {
       "id": "col1-2",
@@ -274,6 +274,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG12",
+      "name": "Deoxys",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG12",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Scav"
     },
     {
       "id": "swsh8-120",

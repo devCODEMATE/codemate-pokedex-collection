@@ -1,6 +1,6 @@
 {
   "name": "Dracovish",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-53",
@@ -23,6 +23,19 @@
       "number": "SV036",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV036",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV036",
+      "name": "Dracovish",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV036",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

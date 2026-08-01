@@ -1,6 +1,6 @@
 {
   "name": "Brionne",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "A3-047",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "me05-019",
+      "name": "Brionne",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "019",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/019",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "MINAMINAMI Take"
     },
     {
       "id": "sm1-40",

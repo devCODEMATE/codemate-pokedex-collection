@@ -1,6 +1,6 @@
 {
   "name": "mashu",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "A2b-005",
@@ -155,6 +155,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/233",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "me05-028",
+      "name": "Miraidon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "028",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/028",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "mashu"
     },

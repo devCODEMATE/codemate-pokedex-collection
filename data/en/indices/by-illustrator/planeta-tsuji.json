@@ -1,6 +1,6 @@
 {
   "name": "PLANETA Tsuji",
-  "totalCards": 111,
+  "totalCards": 114,
   "cards": [
     {
       "id": "A1-047",
@@ -978,6 +978,19 @@
       "illustrator": "PLANETA Tsuji"
     },
     {
+      "id": "swsh4.5sv-SV119",
+      "name": "Ditto VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV119",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
       "id": "swsh4-174",
       "name": "Galarian Sirfetch'd V",
       "set": "swsh4",
@@ -1338,6 +1351,32 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh8/267",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh9.5tg-TG29",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh9.5tg-TG30",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Fighting"
       ],
       "illustrator": "PLANETA Tsuji"
     },

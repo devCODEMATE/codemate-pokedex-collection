@@ -1,6 +1,6 @@
 {
   "name": "Shigenori Negishi",
-  "totalCards": 176,
+  "totalCards": 184,
   "cards": [
     {
       "id": "2015xy-10",
@@ -1589,6 +1589,32 @@
       "illustrator": "Shigenori Negishi"
     },
     {
+      "id": "swsh12.5gg-GG36",
+      "name": "Entei V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG36",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh12.5tg-TG19",
+      "name": "Corviknight VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
       "id": "swsh1-94",
       "name": "Hitmonlee",
       "set": "swsh1",
@@ -1752,6 +1778,84 @@
       "number": "SV086",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV086",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV013",
+      "name": "Flapple",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV013",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV018",
+      "name": "Sizzlipede",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV018",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV031",
+      "name": "Arrokuda",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV031",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV035",
+      "name": "Eiscue",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV035",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV067",
+      "name": "Rolycoly",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV067",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV086",
+      "name": "Galarian Meowth",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV086",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

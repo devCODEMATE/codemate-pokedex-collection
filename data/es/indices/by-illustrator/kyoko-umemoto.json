@@ -1,6 +1,6 @@
 {
   "name": "Kyoko Umemoto",
-  "totalCards": 95,
+  "totalCards": 100,
   "cards": [
     {
       "id": "A1-013",
@@ -829,6 +829,71 @@
       "number": "SV103",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV103",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV007",
+      "name": "Blipbug",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV007",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV010",
+      "name": "Gossifleur",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV010",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV072",
+      "name": "Clobbopus",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV072",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV095",
+      "name": "Ducklett",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV095",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV103",
+      "name": "Wooloo",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV103",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

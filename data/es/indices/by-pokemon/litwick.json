@@ -1,6 +1,6 @@
 {
   "name": "Litwick",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "bw3-57",
@@ -66,6 +66,19 @@
         "Fuego"
       ],
       "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "me05-036",
+      "name": "Litwick",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "036",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/036",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "HYOGONOSUKE"
     },
     {
       "id": "sm11-27",

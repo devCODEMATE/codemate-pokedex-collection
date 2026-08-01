@@ -1,6 +1,6 @@
 {
   "name": "Morpeko",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "sv04-121",
@@ -114,6 +114,19 @@
       "number": "SV044",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV044",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV044",
+      "name": "Morpeko",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV044",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],

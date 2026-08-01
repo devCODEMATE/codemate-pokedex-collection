@@ -1,7 +1,33 @@
 {
   "name": "Ice Rider Calyrex VMAX",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG15",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh10.5tg-TG29",
+      "name": "Ice Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "swsh10-TG15",
       "name": "Ice Rider Calyrex VMAX",

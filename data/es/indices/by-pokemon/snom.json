@@ -1,6 +1,6 @@
 {
   "name": "Snom",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A1-092",
@@ -101,6 +101,19 @@
       "number": "SV033",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV033",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Yumi"
+    },
+    {
+      "id": "swsh4.5sv-SV033",
+      "name": "Snom",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV033",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

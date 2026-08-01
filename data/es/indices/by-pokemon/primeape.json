@@ -1,6 +1,6 @@
 {
   "name": "Primeape",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1-142",
@@ -53,6 +53,19 @@
         "Lucha"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me05-043",
+      "name": "Primeape",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "043",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/043",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "sm4-51",

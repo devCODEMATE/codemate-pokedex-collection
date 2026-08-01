@@ -1,6 +1,6 @@
 {
   "name": "Palafin",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "B2a-028",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me05-022",
+      "name": "Palafin",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "022",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/022",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "satoma"
     },
     {
       "id": "sv03-062",

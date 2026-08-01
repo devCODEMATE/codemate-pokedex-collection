@@ -1,7 +1,33 @@
 {
   "name": "Calyrex Jinete Glacial VMAX",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG15",
+      "name": "Calyrex Jinete Glacial VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh10.5tg-TG29",
+      "name": "Calyrex Jinete Glacial VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "swsh10-TG15",
       "name": "Calyrex Jinete Glacial VMAX",

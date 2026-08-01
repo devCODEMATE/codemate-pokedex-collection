@@ -1,6 +1,6 @@
 {
   "name": "Saboteri",
-  "totalCards": 55,
+  "totalCards": 56,
   "cards": [
     {
       "id": "A2-047",
@@ -285,6 +285,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/018",
       "types": [
         "Water"
+      ],
+      "illustrator": "Saboteri"
+    },
+    {
+      "id": "me05-063",
+      "name": "Bronzor",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "063",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/063",
+      "types": [
+        "Metal"
       ],
       "illustrator": "Saboteri"
     },

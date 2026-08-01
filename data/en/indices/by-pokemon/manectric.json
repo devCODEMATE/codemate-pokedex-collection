@@ -1,6 +1,6 @@
 {
   "name": "Manectric",
-  "totalCards": 25,
+  "totalCards": 27,
   "cards": [
     {
       "id": "A2a-028",
@@ -157,6 +157,32 @@
         "Lightning"
       ],
       "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "me05-024",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "024",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/024",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
+      "id": "me05-089",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "089",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/089",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "HICO KIM"
     },
     {
       "id": "pl1-11",

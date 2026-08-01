@@ -1,6 +1,6 @@
 {
   "name": "Roxanne",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10-150",
@@ -45,6 +45,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG66",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG66",
+      "name": "Roxanne",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG66",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Toshinao Aoki"
     }
   ]
 }

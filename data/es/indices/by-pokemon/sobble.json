@@ -1,6 +1,6 @@
 {
   "name": "Sobble",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "me01-039",
@@ -49,6 +49,19 @@
       "number": "SV025",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV025",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV025",
+      "name": "Sobble",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV025",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

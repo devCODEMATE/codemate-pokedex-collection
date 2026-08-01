@@ -1,6 +1,6 @@
 {
   "name": "Mega Evolution",
-  "totalCards": 919,
+  "totalCards": 1039,
   "cards": [
     {
       "id": "me01-001",
@@ -10836,6 +10836,1516 @@
         "Water"
       ],
       "illustrator": "takuyoa"
+    },
+    {
+      "id": "me05-001",
+      "name": "Tropius",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "001",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/001",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Akino Fukuji"
+    },
+    {
+      "id": "me05-002",
+      "name": "Grubbin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "me05-003",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "003",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/003",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
+      "id": "me05-004",
+      "name": "Lurantis ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "004",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-005",
+      "name": "Poltchageist",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "005",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/005",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mousho"
+    },
+    {
+      "id": "me05-006",
+      "name": "Sinistcha",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "006",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/006",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "mingo"
+    },
+    {
+      "id": "me05-007",
+      "name": "Heatran",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "007",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/007",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "id": "me05-008",
+      "name": "Mega Delphox ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "008",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/008",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-009",
+      "name": "Sizzlipede",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "009",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/009",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "id": "me05-010",
+      "name": "Centiskorch",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "010",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/010",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-011",
+      "name": "Charcadet",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "011",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/011",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me05-012",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "012",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/012",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-013",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "013",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/013",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "me05-014",
+      "name": "Seaking",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "014",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/014",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me05-015",
+      "name": "Wailmer",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "015",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/015",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "me05-016",
+      "name": "Wailord ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "016",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/016",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-017",
+      "name": "Relicanth",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "017",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/017",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "me05-018",
+      "name": "Popplio",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "018",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/018",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "me05-019",
+      "name": "Brionne",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "019",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/019",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "MINAMINAMI Take"
+    },
+    {
+      "id": "me05-020",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "020",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/020",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "me05-021",
+      "name": "Finizen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "021",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/021",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Yukiko Baba"
+    },
+    {
+      "id": "me05-022",
+      "name": "Palafin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "022",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/022",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "me05-023",
+      "name": "Electrike",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "023",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/023",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Dsuke"
+    },
+    {
+      "id": "me05-024",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "024",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/024",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
+      "id": "me05-025",
+      "name": "Charjabug",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "025",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/025",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Kazuhisa Uragami"
+    },
+    {
+      "id": "me05-026",
+      "name": "Vikavolt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "026",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/026",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "me05-027",
+      "name": "Mega Zeraora ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "027",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/027",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-028",
+      "name": "Miraidon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "028",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/028",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "me05-029",
+      "name": "Slowpoke",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "029",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/029",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Nelnal"
+    },
+    {
+      "id": "me05-030",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "030",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/030",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "CHORISO"
+    },
+    {
+      "id": "me05-031",
+      "name": "Mega Slowbro ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "031",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/031",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-032",
+      "name": "Jynx",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "032",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/032",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
+    },
+    {
+      "id": "me05-033",
+      "name": "Shuppet",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "033",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/033",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "id": "me05-034",
+      "name": "Banette",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "034",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/034",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mugi Hamada"
+    },
+    {
+      "id": "me05-035",
+      "name": "Spiritomb",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "035",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/035",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me05-036",
+      "name": "Litwick",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "036",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/036",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me05-037",
+      "name": "Lampent",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "037",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/037",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "me05-038",
+      "name": "Mega Chandelure ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "038",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/038",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-039",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/039",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me05-040",
+      "name": "Marshadow",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "040",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/040",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
+      "id": "me05-041",
+      "name": "Annihilape",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/041",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
+      "id": "me05-042",
+      "name": "Mankey",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "042",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/042",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "me05-043",
+      "name": "Primeape",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "043",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/043",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me05-044",
+      "name": "Cranidos",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "044",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/044",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "me05-045",
+      "name": "Rampardos ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "045",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/045",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me05-046",
+      "name": "Drilbur",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "046",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/046",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me05-047",
+      "name": "Koraidon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "047",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/047",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me05-048",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "048",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/048",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-049",
+      "name": "Vullaby",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "049",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/049",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "me05-050",
+      "name": "Mandibuzz",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "050",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/050",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me05-051",
+      "name": "Inkay",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "051",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/051",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
+    {
+      "id": "me05-052",
+      "name": "Malamar",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "052",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/052",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me05-053",
+      "name": "Nickit",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "053",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/053",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Krgc"
+    },
+    {
+      "id": "me05-054",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/054",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOTO minori"
+    },
+    {
+      "id": "me05-055",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "055",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/055",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me05-056",
+      "name": "Zarude",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "056",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/056",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "matazo"
+    },
+    {
+      "id": "me05-057",
+      "name": "Maschiff",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "057",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/057",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "ryoma uratsuka"
+    },
+    {
+      "id": "me05-058",
+      "name": "Mabosstiff",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "058",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/058",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me05-059",
+      "name": "Chi-Yu",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "059",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/059",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "id": "me05-060",
+      "name": "Skarmory",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "060",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/060",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me05-061",
+      "name": "Shieldon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "061",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/061",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "me05-062",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "062",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/062",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "me05-063",
+      "name": "Bronzor",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "063",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/063",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Saboteri"
+    },
+    {
+      "id": "me05-064",
+      "name": "Bronzong",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "064",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/064",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me05-065",
+      "name": "Mega Excadrill ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "065",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/065",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
+      "id": "me05-066",
+      "name": "Pikipek",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "066",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/066",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Koji Nakata"
+    },
+    {
+      "id": "me05-067",
+      "name": "Trumbeak",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "067",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/067",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "me05-068",
+      "name": "Toucannon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "068",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/068",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Masako Tomii"
+    },
+    {
+      "id": "me05-069",
+      "name": "Type: Null",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "069",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/069",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "me05-070",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "070",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/070",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Takumi Wada"
+    },
+    {
+      "id": "me05-071",
+      "name": "Bombirdier",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "071",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/071",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Wintr Wandr"
+    },
+    {
+      "id": "me05-072",
+      "name": "Antique Armor Fossil",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "072",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/072",
+      "types": null,
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "id": "me05-073",
+      "name": "Antique Skull Fossil",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "073",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/073",
+      "types": null,
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "id": "me05-074",
+      "name": "Backtrack Badge",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "074",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/074",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me05-075",
+      "name": "Dark Bell",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "075",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/075",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me05-076",
+      "name": "Fossil Quarry",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "076",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/076",
+      "types": null,
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "me05-077",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "077",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/077",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-078",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "078",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/078",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-079",
+      "name": "Jett",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/079",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me05-080",
+      "name": "Misty's Vitality",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "080",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/080",
+      "types": null,
+      "illustrator": "En Morikura"
+    },
+    {
+      "id": "me05-081",
+      "name": "Rust Syndicate Grunt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "081",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/081",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me05-082",
+      "name": "Tremendous Bomb",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "082",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/082",
+      "types": null,
+      "illustrator": "inose yukie"
+    },
+    {
+      "id": "me05-083",
+      "name": "Shadowy Darkness Energy",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "083",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/083",
+      "types": null,
+      "illustrator": null
+    },
+    {
+      "id": "me05-084",
+      "name": "Voltaic Lightning Energy",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "084",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/084",
+      "types": null,
+      "illustrator": null
+    },
+    {
+      "id": "me05-085",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "085",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/085",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-086",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "086",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/086",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Iwamoto05"
+    },
+    {
+      "id": "me05-087",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "087",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/087",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
+      "id": "me05-088",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "088",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/088",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "me05-089",
+      "name": "Manectric",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "089",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/089",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "HICO KIM"
+    },
+    {
+      "id": "me05-090",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "090",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/090",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mékayu"
+    },
+    {
+      "id": "me05-091",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "091",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/091",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
+      "id": "me05-092",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "092",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/092",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "me05-093",
+      "name": "Bastiodon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "093",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/093",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "id": "me05-094",
+      "name": "Toucannon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "094",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/094",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "me05-095",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "095",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/095",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me05-096",
+      "name": "Lurantis ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "096",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/096",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-097",
+      "name": "Wailord ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "097",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/097",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-098",
+      "name": "Mega Zeraora ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "098",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/098",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-099",
+      "name": "Mega Chandelure ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "099",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/099",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-100",
+      "name": "Rampardos ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "100",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/100",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-101",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "101",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/101",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-102",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "102",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/102",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-103",
+      "name": "Mega Excadrill ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "103",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/103",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
+      "id": "me05-104",
+      "name": "Brave Bangle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "104",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/104",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me05-105",
+      "name": "Crushing Hammer",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "105",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/105",
+      "types": null,
+      "illustrator": "Ayaka Yoshida"
+    },
+    {
+      "id": "me05-106",
+      "name": "Dark Bell",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "106",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/106",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me05-107",
+      "name": "Energy Switch",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "107",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/107",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-108",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "108",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/108",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-109",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "109",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/109",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-110",
+      "name": "Iron Defender",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "110",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/110",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-111",
+      "name": "Misty's Vitality",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "111",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/111",
+      "types": null,
+      "illustrator": "En Morikura"
+    },
+    {
+      "id": "me05-112",
+      "name": "Rust Syndicate Grunt",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "112",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/112",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me05-113",
+      "name": "Tremendous Bomb",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "113",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/113",
+      "types": null,
+      "illustrator": "inose yukie"
+    },
+    {
+      "id": "me05-114",
+      "name": "Mega Zeraora ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "114",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/114",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me05-115",
+      "name": "Mega Chandelure ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "115",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/115",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "REND"
+    },
+    {
+      "id": "me05-116",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "116",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/116",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me05-117",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "117",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/117",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "me05-118",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "118",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/118",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me05-119",
+      "name": "Gwynn",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "119",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/119",
+      "types": null,
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me05-120",
+      "name": "Mega Darkrai ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "120",
+      "rarity": "Mega Hyper Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/120",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "mee-001",

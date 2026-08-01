@@ -1,6 +1,6 @@
 {
   "name": "Scorbunny",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "me01-026",
@@ -88,6 +88,19 @@
       "number": "SV015",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV015",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV015",
+      "name": "Scorbunny",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV015",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fuego"
       ],

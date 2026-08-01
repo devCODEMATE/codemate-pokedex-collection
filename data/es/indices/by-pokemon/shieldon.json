@@ -1,6 +1,6 @@
 {
   "name": "Shieldon",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "A2-113",
@@ -14,6 +14,19 @@
         "Metálica"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-061",
+      "name": "Shieldon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "061",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/061",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Kurata So"
     },
     {
       "id": "sm5-84",

@@ -1,6 +1,6 @@
 {
   "name": "GIDORA",
-  "totalCards": 74,
+  "totalCards": 79,
   "cards": [
     {
       "id": "A1-230",
@@ -214,6 +214,30 @@
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me04/106",
       "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me05-079",
+      "name": "Viona",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/079",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me05-114",
+      "name": "Mega-Zeraora ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "114",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me05/114",
+      "types": [
+        "Rayo"
+      ],
       "illustrator": "GIDORA"
     },
     {
@@ -887,6 +911,43 @@
       "number": "109",
       "rarity": "Ninguno",
       "image": "https://assets.tcgdex.net/es/sv/svp/109",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh11.5tg-TG03",
+      "name": "Charizard",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh12.5gg-GG65",
+      "name": "Roy",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG65",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "swsh9.5tg-TG13",
+      "name": "Boltund V",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
       "types": [
         "Rayo"
       ],

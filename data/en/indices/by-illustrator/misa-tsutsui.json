@@ -1,6 +1,6 @@
 {
   "name": "Misa Tsutsui",
-  "totalCards": 98,
+  "totalCards": 102,
   "cards": [
     {
       "id": "A1-043",
@@ -1063,6 +1063,58 @@
       "number": "SV097",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV097",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV032",
+      "name": "Barraskewda",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV032",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV078",
+      "name": "Galarian Zigzagoon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV078",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV083",
+      "name": "Impidimp",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV083",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV097",
+      "name": "Bunnelby",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV097",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

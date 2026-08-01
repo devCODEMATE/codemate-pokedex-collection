@@ -1,7 +1,20 @@
 {
   "name": "Kricketune V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "swsh12.5tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
     {
       "id": "swsh12-TG12",
       "name": "Kricketune V",

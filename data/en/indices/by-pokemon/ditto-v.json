@@ -1,6 +1,6 @@
 {
   "name": "Ditto V",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh4.5-50",
@@ -23,6 +23,19 @@
       "number": "SV118",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV118",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Saki Hayashiro"
+    },
+    {
+      "id": "swsh4.5sv-SV118",
+      "name": "Ditto V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV118",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Colorless"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Raboot",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me01-027",
@@ -88,6 +88,19 @@
       "number": "SV016",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV016",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV016",
+      "name": "Raboot",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV016",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fuego"
       ],

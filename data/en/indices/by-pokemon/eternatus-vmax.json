@@ -1,7 +1,20 @@
 {
   "name": "Eternatus VMAX",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG22",
+      "name": "Eternatus VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG22",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
     {
       "id": "swsh11-TG22",
       "name": "Eternatus VMAX",
@@ -49,6 +62,19 @@
       "number": "SV122",
       "rarity": "Secret Rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV122",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV122",
+      "name": "Eternatus VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV122",
+      "rarity": "Secret Rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

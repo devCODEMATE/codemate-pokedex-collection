@@ -1,6 +1,6 @@
 {
   "name": "Arctovish",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-54",
@@ -23,6 +23,19 @@
       "number": "SV037",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV037",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "swsh4.5sv-SV037",
+      "name": "Arctovish",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV037",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

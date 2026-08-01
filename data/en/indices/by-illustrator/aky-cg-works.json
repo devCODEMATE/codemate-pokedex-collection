@@ -1,6 +1,6 @@
 {
   "name": "aky CG Works",
-  "totalCards": 168,
+  "totalCards": 172,
   "cards": [
     {
       "id": "B2a-037",
@@ -311,6 +311,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/101",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me05-055",
+      "name": "Morpeko ex",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "055",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/055",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "aky CG Works"
     },
@@ -1332,6 +1345,19 @@
       "illustrator": "aky CG Works"
     },
     {
+      "id": "swsh11.5tg-TG29",
+      "name": "Pikachu VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
       "id": "swsh1-139",
       "name": "Zamazenta V",
       "set": "swsh1",
@@ -1762,6 +1788,32 @@
       "number": "SV115",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV115",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV107",
+      "name": "Charizard VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV107",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV115",
+      "name": "Falinks V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV115",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Fighting"
       ],

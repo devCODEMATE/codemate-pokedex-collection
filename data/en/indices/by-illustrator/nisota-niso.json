@@ -1,6 +1,6 @@
 {
   "name": "Nisota Niso",
-  "totalCards": 48,
+  "totalCards": 50,
   "cards": [
     {
       "id": "A1-121",
@@ -179,6 +179,19 @@
       "number": "138",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me02.5/138",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me05-050",
+      "name": "Mandibuzz",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "050",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/050",
       "types": [
         "Darkness"
       ],
@@ -623,6 +636,19 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/169",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "swsh11.5tg-TG12",
+      "name": "Orbeetle V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Grass"
       ],
       "illustrator": "Nisota Niso"
     }

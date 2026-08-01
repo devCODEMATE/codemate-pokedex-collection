@@ -1,6 +1,6 @@
 {
   "name": "Silicobra",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "sv01-119",
@@ -49,6 +49,19 @@
       "number": "SV070",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV070",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV070",
+      "name": "Silicobra",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV070",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

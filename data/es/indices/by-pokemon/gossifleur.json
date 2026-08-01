@@ -1,6 +1,6 @@
 {
   "name": "Gossifleur",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "2022swsh-3",
@@ -62,6 +62,19 @@
       "number": "SV010",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV010",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV010",
+      "name": "Gossifleur",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV010",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

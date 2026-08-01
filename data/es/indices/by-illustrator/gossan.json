@@ -1,6 +1,6 @@
 {
   "name": "GOSSAN",
-  "totalCards": 69,
+  "totalCards": 75,
   "cards": [
     {
       "id": "A1-052",
@@ -204,6 +204,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/033",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me05-043",
+      "name": "Primeape",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "043",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/043",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "GOSSAN"
     },
@@ -841,6 +854,69 @@
       "rarity": "Ninguno",
       "image": null,
       "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10.5tg-TG09",
+      "name": "Mightyena",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10.5tg-TG10",
+      "name": "Obstagoon de Galar",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10.5tg-TG28",
+      "name": "Nerio",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh11.5tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh12.5gg-GG44",
+      "name": "Mewtwo V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG44",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
       "illustrator": "GOSSAN"
     }
   ]

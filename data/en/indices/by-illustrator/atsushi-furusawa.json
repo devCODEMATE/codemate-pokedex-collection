@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 46,
+  "totalCards": 50,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -178,6 +178,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/087",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me05-046",
+      "name": "Drilbur",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "046",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/046",
+      "types": [
+        "Fighting"
       ],
       "illustrator": "Atsushi Furusawa"
     },
@@ -478,6 +491,45 @@
       "image": null,
       "types": [
         "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11.5tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11.5tg-TG11",
+      "name": "Castform",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh12.5gg-GG38",
+      "name": "Suicune V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG38",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
       ],
       "illustrator": "Atsushi Furusawa"
     },

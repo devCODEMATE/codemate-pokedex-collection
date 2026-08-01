@@ -1,6 +1,6 @@
 {
   "name": "Ligton",
-  "totalCards": 9,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A3-158",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/287",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "me05-069",
+      "name": "Código Cero",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "069",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/069",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Ligton"
     },
@@ -114,6 +127,32 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10/086",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "swsh12.5gg-GG43",
+      "name": "Zeraora V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG43",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "swsh9.5tg-TG22",
+      "name": "Umbreon V",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Ligton"
     }

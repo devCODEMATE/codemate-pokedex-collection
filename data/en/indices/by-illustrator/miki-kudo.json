@@ -1,6 +1,6 @@
 {
   "name": "miki kudo",
-  "totalCards": 76,
+  "totalCards": 78,
   "cards": [
     {
       "id": "A1-009",
@@ -311,6 +311,32 @@
       "image": "https://assets.tcgdex.net/en/me/me04/028",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "me05-067",
+      "name": "Trumbeak",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "067",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/067",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "me05-094",
+      "name": "Toucannon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "094",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/094",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "miki kudo"
     },

@@ -1,7 +1,20 @@
 {
   "name": "Oku",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
+    {
+      "id": "me05-039",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/039",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Oku"
+    },
     {
       "id": "sv03-205",
       "name": "Scizor",

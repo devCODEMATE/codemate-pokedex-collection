@@ -1,6 +1,6 @@
 {
   "name": "Seaking",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A1-073",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "me05-014",
+      "name": "Seaking",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "014",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/014",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "OKUBO"
     },
     {
       "id": "sm10-49",

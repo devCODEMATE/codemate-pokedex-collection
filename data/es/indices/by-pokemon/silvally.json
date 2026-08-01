@@ -1,7 +1,33 @@
 {
   "name": "Silvally",
-  "totalCards": 2,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "me05-070",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "070",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/070",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Takumi Wada"
+    },
+    {
+      "id": "me05-095",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "095",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/095",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "DOM"
+    },
     {
       "id": "sm11-184",
       "name": "Silvally",

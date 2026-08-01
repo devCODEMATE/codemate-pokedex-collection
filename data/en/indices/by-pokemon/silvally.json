@@ -1,6 +1,6 @@
 {
   "name": "Silvally",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A3a-061",
@@ -40,6 +40,32 @@
         "Colorless"
       ],
       "illustrator": "Taiga Kasai"
+    },
+    {
+      "id": "me05-070",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "070",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/070",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Takumi Wada"
+    },
+    {
+      "id": "me05-095",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "095",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/095",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "DOM"
     },
     {
       "id": "sm11-184",

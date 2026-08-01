@@ -1,6 +1,6 @@
 {
   "name": "Ligton",
-  "totalCards": 11,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A3-158",
@@ -64,6 +64,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/287",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "me05-069",
+      "name": "Type: Null",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "069",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/069",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Ligton"
     },
@@ -140,6 +153,32 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10/086",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "swsh12.5gg-GG43",
+      "name": "Zeraora VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG43",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "swsh9.5tg-TG22",
+      "name": "Umbreon V",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG22",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Ligton"
     }

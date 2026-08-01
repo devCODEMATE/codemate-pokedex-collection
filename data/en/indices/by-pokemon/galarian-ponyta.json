@@ -1,6 +1,6 @@
 {
   "name": "Galarian Ponyta",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "B2-058",
@@ -49,6 +49,19 @@
       "number": "SV047",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV047",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh4.5sv-SV047",
+      "name": "Galarian Ponyta",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV047",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Bun Toujo",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "me01-056",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/061",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "id": "me05-033",
+      "name": "Shuppet",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "033",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/033",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Bun Toujo"
     },

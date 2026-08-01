@@ -1,6 +1,6 @@
 {
   "name": "tetsuya koizumi",
-  "totalCards": 73,
+  "totalCards": 78,
   "cards": [
     {
       "id": "2021swsh-17",
@@ -712,6 +712,71 @@
       "number": "SV088",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV088",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV005",
+      "name": "Thwackey",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV005",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV008",
+      "name": "Dottler",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV008",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV061",
+      "name": "Drakloak",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV061",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV068",
+      "name": "Carkol",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV068",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV088",
+      "name": "Galarian Stunfisk",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV088",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

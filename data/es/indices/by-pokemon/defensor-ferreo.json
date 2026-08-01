@@ -1,6 +1,6 @@
 {
   "name": "Defensor Férreo",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "me01-118",
@@ -10,6 +10,17 @@
       "number": "118",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/me/me01/118",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-110",
+      "name": "Defensor Férreo",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "110",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/110",
       "types": null,
       "illustrator": "Studio Bora Inc."
     }

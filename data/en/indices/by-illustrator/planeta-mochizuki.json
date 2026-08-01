@@ -1,6 +1,6 @@
 {
   "name": "PLANETA Mochizuki",
-  "totalCards": 126,
+  "totalCards": 129,
   "cards": [
     {
       "id": "A1-036",
@@ -939,6 +939,32 @@
       "illustrator": "PLANETA Mochizuki"
     },
     {
+      "id": "swsh12.5tg-TG29",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh12.5tg-TG30",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
       "id": "swsh3.5-1",
       "name": "Venusaur V",
       "set": "swsh3.5",
@@ -1076,6 +1102,19 @@
       "number": "SV116",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV116",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh4.5sv-SV116",
+      "name": "Grimmsnarl V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV116",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Darkness"
       ],

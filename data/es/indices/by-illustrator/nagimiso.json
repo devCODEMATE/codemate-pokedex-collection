@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 159,
+  "totalCards": 172,
   "cards": [
     {
       "id": "2023sv-11",
@@ -369,6 +369,28 @@
       "types": [
         "Psíquico"
       ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-078",
+      "name": "Inma",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "078",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/078",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me05-109",
+      "name": "Inma",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "109",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/109",
+      "types": null,
       "illustrator": "nagimiso"
     },
     {
@@ -1514,6 +1536,17 @@
       "illustrator": "nagimiso"
     },
     {
+      "id": "swsh10.5tg-TG26",
+      "name": "Mel",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh1-110",
       "name": "Sandaconda",
       "set": "swsh1",
@@ -1560,6 +1593,56 @@
       "number": "184",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/184",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5gg-GG41",
+      "name": "Raikou V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG41",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5tg-TG08",
+      "name": "Passimian",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5tg-TG14",
+      "name": "Blaziken V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12.5tg-TG28",
+      "name": "Tizonio y Dargo",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
       "types": null,
       "illustrator": "nagimiso"
     },
@@ -1817,6 +1900,84 @@
       "number": "SV098",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV098",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV003",
+      "name": "Decidueye",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV003",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV024",
+      "name": "Darmanitan de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV024",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV027",
+      "name": "Inteleon",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV027",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV046",
+      "name": "Arctozolt",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV046",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV069",
+      "name": "Coalossal",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV069",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV098",
+      "name": "Oranguru",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV098",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Galarian Weezing",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-113",
@@ -36,6 +36,19 @@
       "number": "SV077",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV077",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV077",
+      "name": "Galarian Weezing",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV077",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

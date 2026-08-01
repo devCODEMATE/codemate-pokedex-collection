@@ -1,6 +1,6 @@
 {
   "name": "Armarouge",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "B2a-020",
@@ -40,6 +40,32 @@
         "Fuego"
       ],
       "illustrator": "Raita Kazama"
+    },
+    {
+      "id": "me05-012",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "012",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/012",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-086",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "086",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/086",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Iwamoto05"
     },
     {
       "id": "sv01-041",

@@ -1,6 +1,6 @@
 {
   "name": "Dracozolt",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-65",
@@ -23,6 +23,19 @@
       "number": "SV045",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV045",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV045",
+      "name": "Dracozolt",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV045",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lightning"
       ],

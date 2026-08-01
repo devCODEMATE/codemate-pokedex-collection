@@ -1,6 +1,6 @@
 {
   "name": "Dragapult",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "2024sv-6",
@@ -49,6 +49,19 @@
       "number": "SV062",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV062",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh4.5sv-SV062",
+      "name": "Dragapult",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV062",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

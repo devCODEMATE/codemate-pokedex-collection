@@ -1,6 +1,6 @@
 {
   "name": "Vigor de Gardenia",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10-143",
@@ -45,6 +45,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG61",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG61",
+      "name": "Vigor de Gardenia",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG61",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Yoriyuki Ikegami"
     }
   ]
 }

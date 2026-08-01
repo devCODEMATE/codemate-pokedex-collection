@@ -1,6 +1,6 @@
 {
   "name": "Falinks V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh2-110",
@@ -36,6 +36,19 @@
       "number": "SV115",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV115",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV115",
+      "name": "Falinks V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV115",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Fighting"
       ],

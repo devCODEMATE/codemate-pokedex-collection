@@ -1,6 +1,6 @@
 {
   "name": "CHORISO",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "me02.5-144",
@@ -25,6 +25,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/029",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "CHORISO"
+    },
+    {
+      "id": "me05-030",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "030",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/030",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "CHORISO"
     }

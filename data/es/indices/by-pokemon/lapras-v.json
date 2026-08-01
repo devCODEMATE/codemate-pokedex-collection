@@ -1,6 +1,6 @@
 {
   "name": "Lapras V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh1-189",
@@ -36,6 +36,19 @@
       "number": "SV110",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV110",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV110",
+      "name": "Lapras V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV110",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Agua"
       ],

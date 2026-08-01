@@ -1,6 +1,6 @@
 {
   "name": "Dracovish",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-53",
@@ -23,6 +23,19 @@
       "number": "SV036",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV036",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "SATOSHI NAKAI"
+    },
+    {
+      "id": "swsh4.5sv-SV036",
+      "name": "Dracovish",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV036",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

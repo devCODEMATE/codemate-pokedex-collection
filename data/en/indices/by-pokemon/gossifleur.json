@@ -1,6 +1,6 @@
 {
   "name": "Gossifleur",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "2022swsh-3",
@@ -75,6 +75,19 @@
       "number": "SV010",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV010",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV010",
+      "name": "Gossifleur",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV010",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Bronzong",
-  "totalCards": 20,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A2-117",
@@ -53,6 +53,19 @@
         "Metálica"
       ],
       "illustrator": "Masako Tomii"
+    },
+    {
+      "id": "me05-064",
+      "name": "Bronzong",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "064",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/064",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Uta"
     },
     {
       "id": "sm5-87",
@@ -131,6 +144,19 @@
         "Metálica"
       ],
       "illustrator": "kawayoo"
+    },
+    {
+      "id": "swsh10.5tg-TG11",
+      "name": "Bronzong",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Hataya"
     },
     {
       "id": "swsh10-112",

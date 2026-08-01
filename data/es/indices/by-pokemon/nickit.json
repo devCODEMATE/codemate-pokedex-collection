@@ -1,6 +1,6 @@
 {
   "name": "Nickit",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "me01-089",
@@ -14,6 +14,19 @@
         "Oscura"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me05-053",
+      "name": "Nickit",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "053",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/053",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Krgc"
     },
     {
       "id": "sv04-119",
@@ -101,6 +114,19 @@
       "number": "SV081",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV081",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV081",
+      "name": "Nickit",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV081",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

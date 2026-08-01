@@ -1,6 +1,6 @@
 {
   "name": "Ryuta Fuse",
-  "totalCards": 94,
+  "totalCards": 102,
   "cards": [
     {
       "id": "2024sv-1",
@@ -234,6 +234,19 @@
       "number": "009",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/me/me04/009",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me05-011",
+      "name": "Charcadet",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "011",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/011",
       "types": [
         "Fuego"
       ],
@@ -638,6 +651,19 @@
       "illustrator": "Ryuta Fuse"
     },
     {
+      "id": "swsh10.5tg-TG22",
+      "name": "Zamazenta V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh1-124",
       "name": "Toxicroak",
       "set": "swsh1",
@@ -648,6 +674,28 @@
       "types": [
         "Oscura"
       ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh12.5tg-TG24",
+      "name": "Morris",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh12.5tg-TG25",
+      "name": "Juez",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
       "illustrator": "Ryuta Fuse"
     },
     {
@@ -836,6 +884,58 @@
       "number": "SV087",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV087",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV006",
+      "name": "Rillaboom",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV006",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV026",
+      "name": "Drizzile",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV026",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV080",
+      "name": "Obstagoon de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV080",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV087",
+      "name": "Perrserker de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV087",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

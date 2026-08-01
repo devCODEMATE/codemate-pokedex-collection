@@ -1,6 +1,6 @@
 {
   "name": "Swanna",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1-086",
@@ -166,6 +166,19 @@
       "number": "SV096",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV096",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV096",
+      "name": "Swanna",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV096",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

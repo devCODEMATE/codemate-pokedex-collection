@@ -1,6 +1,6 @@
 {
   "name": "Weezing de Galar",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-113",
@@ -36,6 +36,19 @@
       "number": "SV077",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV077",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV077",
+      "name": "Weezing de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV077",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

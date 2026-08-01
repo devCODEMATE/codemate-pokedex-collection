@@ -1,6 +1,6 @@
 {
   "name": "Glaceon VSTAR",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-GG40",
@@ -14,6 +14,19 @@
         "Water"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG40",
+      "name": "Glaceon VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG40",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Gemi"
     },
     {
       "id": "swshp-SWSH197",

@@ -1,6 +1,6 @@
 {
   "name": "Zeraora VMAX",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5-054",
@@ -27,6 +27,19 @@
         "Lightning"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG42",
+      "name": "Zeraora VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG42",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aoki"
     },
     {
       "id": "swshp-SWSH264",

@@ -1,6 +1,6 @@
 {
   "name": "Rillaboom",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "B1-027",
@@ -101,6 +101,19 @@
       "number": "SV006",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV006",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV006",
+      "name": "Rillaboom",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV006",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],

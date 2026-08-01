@@ -1,6 +1,6 @@
 {
   "name": "Mugi Hamada",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A2-015",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/002",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Mugi Hamada"
+    },
+    {
+      "id": "me05-034",
+      "name": "Banette",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "034",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/034",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Mugi Hamada"
     },

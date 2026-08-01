@@ -1,6 +1,6 @@
 {
   "name": "Goldeen",
-  "totalCards": 20,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A1-072",
@@ -105,6 +105,32 @@
         "Water"
       ],
       "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "me05-013",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "013",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/013",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "me05-087",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "087",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/087",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Gemi"
     },
     {
       "id": "neo3-45",

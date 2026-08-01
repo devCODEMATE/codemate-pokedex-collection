@@ -1,6 +1,6 @@
 {
   "name": "aoki",
-  "totalCards": 13,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-093",
@@ -168,6 +168,45 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10.5w/113",
       "types": [
         "Agua"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh10.5tg-TG04",
+      "name": "Frosmoth",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh10.5tg-TG21",
+      "name": "Zacian V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh12.5gg-GG42",
+      "name": "Zeraora VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG42",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
       ],
       "illustrator": "aoki"
     }

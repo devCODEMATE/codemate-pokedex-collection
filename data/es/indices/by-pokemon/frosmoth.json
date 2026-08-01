@@ -1,6 +1,6 @@
 {
   "name": "Frosmoth",
-  "totalCards": 11,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-093",
@@ -53,6 +53,19 @@
         "Agua"
       ],
       "illustrator": "rika"
+    },
+    {
+      "id": "swsh10.5tg-TG04",
+      "name": "Frosmoth",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "aoki"
     },
     {
       "id": "swsh10-TG04",
@@ -114,6 +127,19 @@
       "number": "SV034",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV034",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV034",
+      "name": "Frosmoth",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV034",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

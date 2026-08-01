@@ -1,6 +1,6 @@
 {
   "name": "Kurata So",
-  "totalCards": 26,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A1-002",
@@ -62,6 +62,19 @@
       "number": "094",
       "rarity": "Rara Ilustración",
       "image": "https://assets.tcgdex.net/es/me/me04/094",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "me05-061",
+      "name": "Shieldon",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "061",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/061",
       "types": [
         "Metálica"
       ],
@@ -337,6 +350,19 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/089",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "swsh12.5gg-GG23",
+      "name": "Dunsparce",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG23",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Kurata So"
     }

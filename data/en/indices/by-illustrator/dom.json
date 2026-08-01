@@ -1,6 +1,6 @@
 {
   "name": "DOM",
-  "totalCards": 48,
+  "totalCards": 52,
   "cards": [
     {
       "id": "A1-235",
@@ -253,6 +253,30 @@
       "number": "112",
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me03/112",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me05-095",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "095",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/095",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me05-118",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "118",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/118",
       "types": null,
       "illustrator": "DOM"
     },
@@ -604,6 +628,32 @@
       "setName": "SVP Black Star Promos",
       "number": "225",
       "rarity": "None",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "swsh12.5gg-GG46",
+      "name": "Deoxys VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG46",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "swsh9.5tg-TG04",
+      "name": "Jolteon",
+      "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Rare",
       "image": null,
       "types": [
         "Lightning"

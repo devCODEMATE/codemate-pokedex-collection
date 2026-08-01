@@ -1,6 +1,6 @@
 {
   "name": "Akino Fukuji",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "me04-044",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/044",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "Akino Fukuji"
+    },
+    {
+      "id": "me05-001",
+      "name": "Tropius",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "001",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/001",
+      "types": [
+        "Grass"
       ],
       "illustrator": "Akino Fukuji"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Mizue",
-  "totalCards": 165,
+  "totalCards": 168,
   "cards": [
     {
       "id": "2022swsh-3",
@@ -1609,6 +1609,45 @@
       "number": "SV051",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV051",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV011",
+      "name": "Eldegoss",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV011",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV049",
+      "name": "Corsola de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV049",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV051",
+      "name": "Dedenne",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV051",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

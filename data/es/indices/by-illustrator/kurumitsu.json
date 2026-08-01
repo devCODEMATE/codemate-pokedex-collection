@@ -1,6 +1,6 @@
 {
   "name": "kurumitsu",
-  "totalCards": 30,
+  "totalCards": 31,
   "cards": [
     {
       "id": "A1-163",
@@ -389,6 +389,19 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/076",
       "types": [
         "Planta"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "swsh9.5tg-TG07",
+      "name": "Dedenne",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "kurumitsu"
     }

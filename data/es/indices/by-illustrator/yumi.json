@@ -1,6 +1,6 @@
 {
   "name": "Yumi",
-  "totalCards": 26,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A1-085",
@@ -322,6 +322,32 @@
       "number": "SV076",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV076",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Yumi"
+    },
+    {
+      "id": "swsh4.5sv-SV033",
+      "name": "Snom",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV033",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Yumi"
+    },
+    {
+      "id": "swsh4.5sv-SV076",
+      "name": "Koffing",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV076",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

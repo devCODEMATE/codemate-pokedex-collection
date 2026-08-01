@@ -1,6 +1,6 @@
 {
   "name": "Marshadow",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1a-047",
@@ -53,6 +53,19 @@
         "Lucha"
       ],
       "illustrator": "0313"
+    },
+    {
+      "id": "me05-040",
+      "name": "Marshadow",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "040",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/040",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Nakamura Ippan"
     },
     {
       "id": "sm10-81",

@@ -1,6 +1,6 @@
 {
   "name": "Spiritomb",
-  "totalCards": 24,
+  "totalCards": 26,
   "cards": [
     {
       "id": "A2-104",
@@ -120,6 +120,19 @@
       "illustrator": "IKEDA Saki"
     },
     {
+      "id": "me05-035",
+      "name": "Spiritomb",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "035",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/035",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "danciao"
+    },
+    {
       "id": "pl4-32",
       "name": "Spiritomb",
       "set": "pl4",
@@ -222,6 +235,19 @@
         "Psychic"
       ],
       "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh11.5tg-TG09",
+      "name": "Spiritomb",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Hitoshi Ariga"
     },
     {
       "id": "swsh11-117",

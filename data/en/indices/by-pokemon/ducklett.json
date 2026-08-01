@@ -1,6 +1,6 @@
 {
   "name": "Ducklett",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A1-085",
@@ -192,6 +192,19 @@
       "number": "SV095",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV095",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV095",
+      "name": "Ducklett",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV095",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

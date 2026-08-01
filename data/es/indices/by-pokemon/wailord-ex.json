@@ -1,7 +1,33 @@
 {
-  "name": "Wailord EX",
-  "totalCards": 2,
+  "name": "Wailord ex",
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "me05-016",
+      "name": "Wailord ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "016",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me05/016",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-097",
+      "name": "Wailord ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "097",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/097",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "xy5-147",
       "name": "Wailord EX",

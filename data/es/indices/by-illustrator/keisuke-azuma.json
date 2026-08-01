@@ -1,6 +1,6 @@
 {
   "name": "Keisuke Azuma",
-  "totalCards": 2,
+  "totalCards": 4,
   "cards": [
     {
       "id": "me04-015",
@@ -25,6 +25,32 @@
       "image": "https://assets.tcgdex.net/es/me/me04/099",
       "types": [
         "Fuego"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
+      "id": "me05-065",
+      "name": "Mega-Excadrill ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "065",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me05/065",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
+      "id": "me05-103",
+      "name": "Mega-Excadrill ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "103",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/103",
+      "types": [
+        "Metálica"
       ],
       "illustrator": "Keisuke Azuma"
     }

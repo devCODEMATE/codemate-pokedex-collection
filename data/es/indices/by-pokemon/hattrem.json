@@ -1,6 +1,6 @@
 {
   "name": "Hattrem",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-84",
@@ -36,6 +36,19 @@
       "number": "SV055",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV055",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV055",
+      "name": "Hattrem",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV055",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

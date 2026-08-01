@@ -1,7 +1,18 @@
 {
   "name": "Mel",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG26",
+      "name": "Mel",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
+    },
     {
       "id": "swsh10-TG26",
       "name": "Mel",
@@ -23,6 +34,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG64",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG64",
+      "name": "Mel",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG64",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
     },
     {
       "id": "swsh6-146",

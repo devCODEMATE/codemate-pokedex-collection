@@ -1,6 +1,6 @@
 {
   "name": "SIE NANAHARA",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A4-210",
@@ -207,6 +207,19 @@
       "image": "https://assets.tcgdex.net/en/sv/svp/167",
       "types": [
         "Fire"
+      ],
+      "illustrator": "SIE NANAHARA"
+    },
+    {
+      "id": "swsh12.5gg-GG56",
+      "name": "Hisuian Zoroark VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG56",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Colorless"
       ],
       "illustrator": "SIE NANAHARA"
     }

@@ -1,7 +1,20 @@
 {
   "name": "Koji Nakata",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "me05-066",
+      "name": "Pikipek",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "066",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/066",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Koji Nakata"
+    },
     {
       "id": "sv08-090",
       "name": "Sandygast",

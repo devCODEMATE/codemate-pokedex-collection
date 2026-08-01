@@ -1,6 +1,6 @@
 {
   "name": "Grimmsnarl VMAX",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh3-115",
@@ -23,6 +23,19 @@
       "number": "SV117",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV117",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV117",
+      "name": "Grimmsnarl VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV117",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Oscura"
       ],

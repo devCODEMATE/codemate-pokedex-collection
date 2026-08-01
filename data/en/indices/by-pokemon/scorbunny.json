@@ -1,6 +1,6 @@
 {
   "name": "Scorbunny",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "2021swsh-16",
@@ -127,6 +127,19 @@
       "number": "SV015",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV015",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV015",
+      "name": "Scorbunny",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV015",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fire"
       ],

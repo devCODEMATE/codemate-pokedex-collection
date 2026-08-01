@@ -1,6 +1,6 @@
 {
   "name": "chibi",
-  "totalCards": 42,
+  "totalCards": 46,
   "cards": [
     {
       "id": "2022swsh-7",
@@ -393,6 +393,32 @@
       "illustrator": "chibi"
     },
     {
+      "id": "swsh10.5tg-TG18",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh11.5tg-TG04",
+      "name": "Chandelure",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "chibi"
+    },
+    {
       "id": "swsh1-140",
       "name": "Snorlax",
       "set": "swsh1",
@@ -402,6 +428,30 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/140",
       "types": [
         "Incolora"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh12.5gg-GG58",
+      "name": "Cuidados de Cheren",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG58",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh12.5tg-TG02",
+      "name": "Milotic",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Agua"
       ],
       "illustrator": "chibi"
     },

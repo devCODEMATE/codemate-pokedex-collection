@@ -1,6 +1,6 @@
 {
   "name": "Cramorant",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1a-024",
@@ -140,6 +140,19 @@
       "number": "SV030",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV030",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh4.5sv-SV030",
+      "name": "Cramorant",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV030",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

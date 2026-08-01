@@ -1,7 +1,20 @@
 {
   "name": "Crobat V",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
     {
       "id": "swsh11-TG20",
       "name": "Crobat V",

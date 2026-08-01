@@ -1,6 +1,6 @@
 {
   "name": "Inkay",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "2014xy-6",
@@ -27,6 +27,19 @@
         "Darkness"
       ],
       "illustrator": "miki kudo"
+    },
+    {
+      "id": "me05-051",
+      "name": "Inkay",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "051",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/051",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Yuriko Akase"
     },
     {
       "id": "sm10-118",

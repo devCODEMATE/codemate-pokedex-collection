@@ -1,6 +1,6 @@
 {
   "name": "Cynthia's Ambition",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh12.5-GG60",
@@ -12,6 +12,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG60",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG60",
+      "name": "Cynthia's Ambition",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG60",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Atsuya Uki"
     },
     {
       "id": "swsh9-138",

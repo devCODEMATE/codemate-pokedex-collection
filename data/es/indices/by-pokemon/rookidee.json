@@ -1,6 +1,6 @@
 {
   "name": "Rookidee",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "sv02-164",
@@ -62,6 +62,19 @@
       "number": "SV101",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV101",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV101",
+      "name": "Rookidee",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV101",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

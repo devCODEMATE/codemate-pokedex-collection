@@ -1,6 +1,6 @@
 {
   "name": "Nurikabe",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A1-055",
@@ -298,6 +298,19 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10/070",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "swsh12.5gg-GG02",
+      "name": "Kricketune",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG02",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
       ],
       "illustrator": "Nurikabe"
     }

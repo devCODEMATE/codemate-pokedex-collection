@@ -1,6 +1,6 @@
 {
   "name": "Dark Gyarados",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "base5-25",
@@ -34,6 +34,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "8A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "cel25cc-CC005",
+      "name": "Dark Gyarados",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC005",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

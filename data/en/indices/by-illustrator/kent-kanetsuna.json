@@ -1,6 +1,6 @@
 {
   "name": "Kent Kanetsuna",
-  "totalCards": 78,
+  "totalCards": 79,
   "cards": [
     {
       "id": "B1a-057",
@@ -65,6 +65,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "107A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kent Kanetsuna"
+    },
+    {
+      "id": "cel25cc-CC019",
+      "name": "Donphan",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC019",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

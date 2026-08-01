@@ -1,6 +1,6 @@
 {
   "name": "Heatran",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A2-120",
@@ -92,6 +92,19 @@
         "Fire"
       ],
       "illustrator": "Shizurow"
+    },
+    {
+      "id": "me05-007",
+      "name": "Heatran",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "007",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/007",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Takeshi Nakamura"
     },
     {
       "id": "pl4-3",

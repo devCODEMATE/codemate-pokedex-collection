@@ -1,6 +1,6 @@
 {
   "name": "Grookey",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "2021swsh-8",
@@ -88,6 +88,19 @@
       "number": "SV004",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh4.5sv-SV004",
+      "name": "Grookey",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV004",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],

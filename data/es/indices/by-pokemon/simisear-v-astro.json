@@ -1,6 +1,6 @@
 {
   "name": "Simisear V-ASTRO",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-023",
@@ -27,6 +27,19 @@
         "Fuego"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG37",
+      "name": "Simisear V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG37",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "nagano"
     }
   ]
 }

@@ -1,7 +1,20 @@
 {
   "name": "Galarian Articuno V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG16",
+      "name": "Galarian Articuno V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
     {
       "id": "swsh10-TG16",
       "name": "Galarian Articuno V",

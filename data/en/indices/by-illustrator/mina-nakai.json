@@ -1,6 +1,6 @@
 {
   "name": "Mina Nakai",
-  "totalCards": 100,
+  "totalCards": 102,
   "cards": [
     {
       "id": "2018sm-5",
@@ -337,6 +337,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/014",
       "types": [
         "Fire"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "me05-002",
+      "name": "Grubbin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/002",
+      "types": [
+        "Grass"
       ],
       "illustrator": "Mina Nakai"
     },
@@ -1013,6 +1026,19 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/17",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "swsh12.5gg-GG08",
+      "name": "Electivire",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG08",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
       ],
       "illustrator": "Mina Nakai"
     },

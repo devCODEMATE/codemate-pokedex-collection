@@ -1,6 +1,6 @@
 {
   "name": "Uta",
-  "totalCards": 48,
+  "totalCards": 50,
   "cards": [
     {
       "id": "A1-042",
@@ -64,6 +64,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/007",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me05-064",
+      "name": "Bronzong",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "064",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/064",
+      "types": [
+        "Metálica"
       ],
       "illustrator": "Uta"
     },
@@ -402,6 +415,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/101",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "swsh12.5gg-GG16",
+      "name": "Absol",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG16",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Uta"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Masahiko Ishii",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "cel25-93A",
@@ -8,6 +8,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "93A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Masahiko Ishii"
+    },
+    {
+      "id": "cel25cc-CC014",
+      "name": "Gardevoir ex",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC014",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

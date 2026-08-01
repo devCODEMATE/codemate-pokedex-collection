@@ -1,6 +1,6 @@
 {
   "name": "Simisear VSTAR",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh12.5-023",
@@ -27,6 +27,19 @@
         "Fire"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG37",
+      "name": "Simisear VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG37",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "nagano"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Wooloo",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A1-214",
@@ -75,6 +75,19 @@
       "number": "SV103",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV103",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV103",
+      "name": "Wooloo",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV103",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

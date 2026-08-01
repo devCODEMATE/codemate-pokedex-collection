@@ -1,7 +1,20 @@
 {
   "name": "Corviknight VMAX",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "swsh12.5tg-TG19",
+      "name": "Corviknight VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
     {
       "id": "swsh12-TG19",
       "name": "Corviknight VMAX",

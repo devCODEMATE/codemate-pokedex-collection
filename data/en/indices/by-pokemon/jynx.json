@@ -1,6 +1,6 @@
 {
   "name": "Jynx",
-  "totalCards": 26,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A1-127",
@@ -198,6 +198,19 @@
       "illustrator": "Minahamu"
     },
     {
+      "id": "me05-032",
+      "name": "Jynx",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "032",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/032",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
+    },
+    {
       "id": "neo3-31",
       "name": "Jynx",
       "set": "neo3",
@@ -287,6 +300,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG04",
+      "name": "Jynx",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
     },
     {
       "id": "swsh12-062",

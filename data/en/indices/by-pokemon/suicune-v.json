@@ -1,6 +1,6 @@
 {
   "name": "Suicune V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5-GG38",
@@ -14,6 +14,19 @@
         "Water"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG38",
+      "name": "Suicune V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG38",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Atsushi Furusawa"
     },
     {
       "id": "swsh7-173",

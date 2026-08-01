@@ -1,6 +1,6 @@
 {
   "name": "Nelnal",
-  "totalCards": 20,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A1-054",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/021",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Nelnal"
+    },
+    {
+      "id": "me05-029",
+      "name": "Slowpoke",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "029",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/029",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Nelnal"
     },
@@ -259,6 +272,19 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10.5w/138",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Nelnal"
+    },
+    {
+      "id": "swsh12.5gg-GG09",
+      "name": "Toxtricity",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Nelnal"
     }

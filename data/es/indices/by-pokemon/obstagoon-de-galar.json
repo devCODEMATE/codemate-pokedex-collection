@@ -1,6 +1,6 @@
 {
   "name": "Obstagoon de Galar",
-  "totalCards": 10,
+  "totalCards": 12,
   "cards": [
     {
       "id": "me02.5-132",
@@ -27,6 +27,19 @@
         "Oscura"
       ],
       "illustrator": "Krgc"
+    },
+    {
+      "id": "swsh10.5tg-TG10",
+      "name": "Obstagoon de Galar",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "swsh10-TG10",
@@ -75,6 +88,19 @@
       "number": "SV080",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV080",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV080",
+      "name": "Obstagoon de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV080",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

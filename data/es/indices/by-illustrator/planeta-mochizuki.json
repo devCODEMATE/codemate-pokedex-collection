@@ -1,6 +1,6 @@
 {
   "name": "PLANETA Mochizuki",
-  "totalCards": 117,
+  "totalCards": 120,
   "cards": [
     {
       "id": "A1-036",
@@ -822,6 +822,32 @@
       "illustrator": "PLANETA Mochizuki"
     },
     {
+      "id": "swsh12.5tg-TG29",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh12.5tg-TG30",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
       "id": "swsh3.5-1",
       "name": "Venusaur V",
       "set": "swsh3.5",
@@ -959,6 +985,19 @@
       "number": "SV116",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV116",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "PLANETA Mochizuki"
+    },
+    {
+      "id": "swsh4.5sv-SV116",
+      "name": "Grimmsnarl V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV116",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Oscura"
       ],

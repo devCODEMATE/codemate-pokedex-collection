@@ -1,6 +1,6 @@
 {
   "name": "Cinderace",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "B2-026",
@@ -75,6 +75,19 @@
       "number": "SV017",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV017",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "swsh4.5sv-SV017",
+      "name": "Cinderace",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV017",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fire"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "GOTO minori",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A3-179",
@@ -64,6 +64,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/043",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "GOTO minori"
+    },
+    {
+      "id": "me05-054",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/054",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "GOTO minori"
     },

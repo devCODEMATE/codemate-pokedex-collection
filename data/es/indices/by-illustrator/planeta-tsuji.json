@@ -1,6 +1,6 @@
 {
   "name": "PLANETA Tsuji",
-  "totalCards": 102,
+  "totalCards": 105,
   "cards": [
     {
       "id": "A1-047",
@@ -861,6 +861,19 @@
       "illustrator": "PLANETA Tsuji"
     },
     {
+      "id": "swsh4.5sv-SV119",
+      "name": "Ditto VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV119",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
       "id": "swsh4-174",
       "name": "Sirfetch'd de Galar V",
       "set": "swsh4",
@@ -1221,6 +1234,32 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh8/267",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh9.5tg-TG29",
+      "name": "Urshifu Golpe Brusco VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "PLANETA Tsuji"
+    },
+    {
+      "id": "swsh9.5tg-TG30",
+      "name": "Urshifu Golpe Fluido VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Lucha"
       ],
       "illustrator": "PLANETA Tsuji"
     },

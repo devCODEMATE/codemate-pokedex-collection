@@ -1,7 +1,20 @@
 {
   "name": "Galarian Moltres V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG20",
+      "name": "Galarian Moltres V",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
     {
       "id": "swsh10-TG20",
       "name": "Galarian Moltres V",

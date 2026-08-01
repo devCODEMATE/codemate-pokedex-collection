@@ -1,6 +1,6 @@
 {
   "name": "GOTO minori",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A3-179",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/043",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "GOTO minori"
+    },
+    {
+      "id": "me05-054",
+      "name": "Thievul",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/054",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "GOTO minori"
     },

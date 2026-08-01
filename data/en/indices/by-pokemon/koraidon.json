@@ -1,6 +1,6 @@
 {
   "name": "Koraidon",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "2024sv-8",
@@ -27,6 +27,19 @@
         "Fighting"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-047",
+      "name": "Koraidon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "047",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/047",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kodama"
     },
     {
       "id": "sv01-124",

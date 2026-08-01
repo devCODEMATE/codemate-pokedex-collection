@@ -1,6 +1,6 @@
 {
   "name": "Hoopa V",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5-GG53",
@@ -14,6 +14,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG53",
+      "name": "Hoopa V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG53",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "OKACHEKE"
     },
     {
       "id": "swsh8-253",

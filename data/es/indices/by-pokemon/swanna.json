@@ -1,6 +1,6 @@
 {
   "name": "Swanna",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-086",
@@ -153,6 +153,19 @@
       "number": "SV096",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV096",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV096",
+      "name": "Swanna",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV096",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

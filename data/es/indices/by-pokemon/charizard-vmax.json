@@ -1,6 +1,6 @@
 {
   "name": "Charizard VMAX",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh3.5-74",
@@ -36,6 +36,19 @@
       "number": "SV107",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV107",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV107",
+      "name": "Charizard VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV107",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Fuego"
       ],

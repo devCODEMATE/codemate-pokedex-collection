@@ -1,6 +1,6 @@
 {
   "name": "Yoshimoto Yoshimon",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "me02.5-083",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/008",
       "types": [
         "Fire"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
+    },
+    {
+      "id": "me05-032",
+      "name": "Jynx",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "032",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/032",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Yoshimoto Yoshimon"
     }

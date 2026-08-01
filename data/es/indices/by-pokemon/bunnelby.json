@@ -1,6 +1,6 @@
 {
   "name": "Bunnelby",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "me03-064",
@@ -88,6 +88,19 @@
       "number": "SV097",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV097",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV097",
+      "name": "Bunnelby",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV097",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

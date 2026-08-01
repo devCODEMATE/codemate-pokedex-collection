@@ -1,6 +1,6 @@
 {
   "name": "Mew",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A1-283",
@@ -300,6 +300,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG10",
+      "name": "Mew",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Ryota Murayama"
     },
     {
       "id": "xy10-29",

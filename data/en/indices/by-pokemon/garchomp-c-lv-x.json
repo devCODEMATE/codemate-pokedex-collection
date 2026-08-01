@@ -1,6 +1,6 @@
 {
   "name": "Garchomp C LV.X",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "cel25-145A",
@@ -8,6 +8,19 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "145A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Shizurow"
+    },
+    {
+      "id": "cel25cc-CC018",
+      "name": "Garchomp C LV.X",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC018",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

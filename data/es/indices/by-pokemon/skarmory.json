@@ -1,6 +1,6 @@
 {
   "name": "Skarmory",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A2-111",
@@ -53,6 +53,19 @@
         "Metálica"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me05-060",
+      "name": "Skarmory",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "060",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/060",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Anesaki Dynamic"
     },
     {
       "id": "P-A-039",

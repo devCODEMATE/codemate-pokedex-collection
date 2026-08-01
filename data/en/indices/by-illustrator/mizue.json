@@ -1,6 +1,6 @@
 {
   "name": "Mizue",
-  "totalCards": 205,
+  "totalCards": 208,
   "cards": [
     {
       "id": "2021swsh-1",
@@ -2116,6 +2116,45 @@
       "number": "SV051",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV051",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV011",
+      "name": "Eldegoss",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV011",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV049",
+      "name": "Galarian Corsola",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV049",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV051",
+      "name": "Dedenne",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV051",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

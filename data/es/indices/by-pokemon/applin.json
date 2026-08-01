@@ -1,6 +1,6 @@
 {
   "name": "Applin",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "sv06-017",
@@ -127,6 +127,19 @@
       "number": "SV012",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV012",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV012",
+      "name": "Applin",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV012",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

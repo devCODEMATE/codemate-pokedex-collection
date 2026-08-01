@@ -1,6 +1,6 @@
 {
   "name": "Suicune",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "B2a-127",
@@ -88,6 +88,19 @@
       "number": "SV022",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV022",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV022",
+      "name": "Suicune",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV022",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

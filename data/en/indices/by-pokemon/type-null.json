@@ -1,6 +1,6 @@
 {
   "name": "Type: Null",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A3a-060",
@@ -27,6 +27,19 @@
         "Colorless"
       ],
       "illustrator": "Taiga Kasai"
+    },
+    {
+      "id": "me05-069",
+      "name": "Type: Null",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "069",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/069",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Ligton"
     },
     {
       "id": "sm11-183",

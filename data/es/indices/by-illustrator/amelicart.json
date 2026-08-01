@@ -1,6 +1,6 @@
 {
   "name": "Amelicart",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-283",
@@ -155,6 +155,19 @@
       "image": null,
       "types": [
         "Fuego"
+      ],
+      "illustrator": "Amelicart"
+    },
+    {
+      "id": "swsh12.5gg-GG25",
+      "name": "Bibarel",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG25",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Amelicart"
     }

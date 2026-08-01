@@ -1,6 +1,6 @@
 {
   "name": "DOM",
-  "totalCards": 40,
+  "totalCards": 44,
   "cards": [
     {
       "id": "A1-235",
@@ -162,6 +162,30 @@
       "number": "112",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me03/112",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me05-095",
+      "name": "Silvally",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "095",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/095",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me05-118",
+      "name": "Combate Final de Gladio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "118",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me05/118",
       "types": null,
       "illustrator": "DOM"
     },
@@ -500,6 +524,32 @@
       "setName": "SVP Black Star Promos",
       "number": "182",
       "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "swsh12.5gg-GG46",
+      "name": "Deoxys V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG46",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "swsh9.5tg-TG04",
+      "name": "Jolteon",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
       "image": null,
       "types": [
         "Rayo"

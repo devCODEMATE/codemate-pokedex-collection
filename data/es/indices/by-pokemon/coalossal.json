@@ -1,6 +1,6 @@
 {
   "name": "Coalossal",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me02.5-120",
@@ -62,6 +62,19 @@
       "number": "SV069",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV069",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV069",
+      "name": "Coalossal",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV069",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

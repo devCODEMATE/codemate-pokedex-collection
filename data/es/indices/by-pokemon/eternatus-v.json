@@ -1,7 +1,20 @@
 {
   "name": "Eternatus V",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG21",
+      "name": "Eternatus V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kodama"
+    },
     {
       "id": "swsh11-TG21",
       "name": "Eternatus V",
@@ -36,6 +49,19 @@
       "number": "SV121",
       "rarity": "Rara Secreta",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV121",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV121",
+      "name": "Eternatus V",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV121",
+      "rarity": "Rara Secreta",
+      "image": null,
       "types": [
         "Oscura"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "AKIRA EGAWA",
-  "totalCards": 86,
+  "totalCards": 95,
   "cards": [
     {
       "id": "A1-095",
@@ -311,6 +311,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/025",
       "types": [
         "Agua"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me05-116",
+      "name": "Mega-Darkrai ex",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "116",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me05/116",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "AKIRA EGAWA"
     },
@@ -755,6 +768,19 @@
       "illustrator": "AKIRA EGAWA"
     },
     {
+      "id": "swsh11.5tg-TG18",
+      "name": "Enamorus V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "swsh1-129",
       "name": "Mawile",
       "set": "swsh1",
@@ -764,6 +790,84 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/129",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG67",
+      "name": "Palkia Origen V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG67",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG68",
+      "name": "Dialga Origen V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG68",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG69",
+      "name": "Giratina V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG69",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5gg-GG70",
+      "name": "Arceus V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG70",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5tg-TG21",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
       ],
       "illustrator": "AKIRA EGAWA"
     },
@@ -1050,6 +1154,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh8/40",
       "types": [
         "Fuego"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh9.5tg-TG05",
+      "name": "Zekrom",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
       ],
       "illustrator": "AKIRA EGAWA"
     },

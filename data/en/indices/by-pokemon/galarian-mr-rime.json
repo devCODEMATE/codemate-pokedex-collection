@@ -1,6 +1,6 @@
 {
   "name": "Galarian Mr. Rime",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2-031",
@@ -49,6 +49,19 @@
       "number": "SV021",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV021",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV021",
+      "name": "Galarian Mr. Rime",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV021",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

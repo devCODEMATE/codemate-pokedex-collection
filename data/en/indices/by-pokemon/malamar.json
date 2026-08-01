@@ -1,6 +1,6 @@
 {
   "name": "Malamar",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A4a-052",
@@ -14,6 +14,19 @@
         "Darkness"
       ],
       "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "me05-052",
+      "name": "Malamar",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "052",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/052",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Naoki Saito"
     },
     {
       "id": "sm10-119",
@@ -118,6 +131,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG06",
+      "name": "Malamar",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG06",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Fumie Kittaka"
     },
     {
       "id": "swsh12-TG06",

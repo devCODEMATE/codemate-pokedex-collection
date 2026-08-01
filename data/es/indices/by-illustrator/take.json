@@ -1,6 +1,6 @@
 {
   "name": "take",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "sm3-127",
@@ -54,6 +54,17 @@
       "number": "208",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/sm/sm8/208",
+      "types": null,
+      "illustrator": "take"
+    },
+    {
+      "id": "swsh12.5tg-TG27",
+      "name": "Roy",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
       "types": null,
       "illustrator": "take"
     },

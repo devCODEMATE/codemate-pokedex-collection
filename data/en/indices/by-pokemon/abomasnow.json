@@ -1,6 +1,6 @@
 {
   "name": "Abomasnow",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A2-045",
@@ -144,6 +144,19 @@
         "Water"
       ],
       "illustrator": "kamonabe"
+    },
+    {
+      "id": "swsh10.5tg-TG01",
+      "name": "Abomasnow",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG01",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "swsh10-TG01",

@@ -1,7 +1,20 @@
 {
   "name": "Inkay",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
+    {
+      "id": "me05-051",
+      "name": "Inkay",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "051",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/051",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
     {
       "id": "sm10-118",
       "name": "Inkay",

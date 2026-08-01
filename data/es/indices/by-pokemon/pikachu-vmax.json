@@ -1,7 +1,33 @@
 {
   "name": "Pikachu VMAX",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG17",
+      "name": "Pikachu VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh11.5tg-TG29",
+      "name": "Pikachu VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "aky CG Works"
+    },
     {
       "id": "swsh11-TG17",
       "name": "Pikachu VMAX",

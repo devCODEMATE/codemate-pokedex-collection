@@ -1,6 +1,6 @@
 {
   "name": "Bun Toujo",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "me01-056",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/061",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "id": "me05-033",
+      "name": "Shuppet",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "033",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/033",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Bun Toujo"
     },

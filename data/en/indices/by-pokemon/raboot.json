@@ -1,6 +1,6 @@
 {
   "name": "Raboot",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "B2-025",
@@ -101,6 +101,19 @@
       "number": "SV016",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV016",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Lee HyunJung"
+    },
+    {
+      "id": "swsh4.5sv-SV016",
+      "name": "Raboot",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV016",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fire"
       ],

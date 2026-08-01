@@ -1,6 +1,6 @@
 {
   "name": "Taira Akitsu",
-  "totalCards": 54,
+  "totalCards": 60,
   "cards": [
     {
       "id": "A1-224",
@@ -86,6 +86,19 @@
       "number": "097",
       "rarity": "Rara Ilustración",
       "image": "https://assets.tcgdex.net/es/me/me02/097",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "me05-020",
+      "name": "Primarina",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "020",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/020",
       "types": [
         "Agua"
       ],
@@ -392,6 +405,67 @@
       "rarity": "Ninguno",
       "image": null,
       "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh10.5tg-TG03",
+      "name": "Kingdra",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh10.5tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11.5tg-TG23",
+      "name": "Descubrimiento de Aventurera",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11.5tg-TG28",
+      "name": "Sally",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh12.5gg-GG06",
+      "name": "Manaphy",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG06",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
       "illustrator": "Taira Akitsu"
     },
     {

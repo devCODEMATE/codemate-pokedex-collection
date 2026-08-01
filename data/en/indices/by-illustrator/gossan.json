@@ -1,6 +1,6 @@
 {
   "name": "GOSSAN",
-  "totalCards": 77,
+  "totalCards": 83,
   "cards": [
     {
       "id": "A1-052",
@@ -291,6 +291,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/033",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me05-043",
+      "name": "Primeape",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "043",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/043",
+      "types": [
+        "Fighting"
       ],
       "illustrator": "GOSSAN"
     },
@@ -941,6 +954,69 @@
       "rarity": "None",
       "image": null,
       "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10.5tg-TG09",
+      "name": "Mightyena",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10.5tg-TG10",
+      "name": "Galarian Obstagoon",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10.5tg-TG28",
+      "name": "Piers",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh11.5tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh12.5gg-GG44",
+      "name": "Mewtwo VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG44",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
       "illustrator": "GOSSAN"
     }
   ]

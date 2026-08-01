@@ -1,6 +1,6 @@
 {
   "name": "Takeshi Nakamura",
-  "totalCards": 31,
+  "totalCards": 32,
   "cards": [
     {
       "id": "A3-103",
@@ -155,6 +155,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/026",
       "types": [
         "Water"
+      ],
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "id": "me05-007",
+      "name": "Heatran",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "007",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/007",
+      "types": [
+        "Fire"
       ],
       "illustrator": "Takeshi Nakamura"
     },

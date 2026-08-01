@@ -1,6 +1,6 @@
 {
   "name": "Hideki Ishikawa",
-  "totalCards": 95,
+  "totalCards": 102,
   "cards": [
     {
       "id": "A1-223",
@@ -161,6 +161,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/006",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "me05-044",
+      "name": "Cranidos",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "044",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/044",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Hideki Ishikawa"
     },
@@ -699,6 +712,43 @@
       "illustrator": "Hideki Ishikawa"
     },
     {
+      "id": "swsh11.5tg-TG26",
+      "name": "Naboru",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12.5tg-TG07",
+      "name": "Rockruff",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12.5tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh2-132",
       "name": "Durant",
       "set": "swsh2",
@@ -867,6 +917,45 @@
       "number": "SV100",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV100",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV021",
+      "name": "Mr. Rime de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV021",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV042",
+      "name": "Toxtricity",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV042",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV100",
+      "name": "Greedent",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV100",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

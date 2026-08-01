@@ -1,6 +1,6 @@
 {
   "name": "Rolycoly",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "B1-145",
@@ -75,6 +75,19 @@
       "number": "SV067",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV067",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV067",
+      "name": "Rolycoly",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV067",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

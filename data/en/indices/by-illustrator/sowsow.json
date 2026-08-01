@@ -1,6 +1,6 @@
 {
   "name": "sowsow",
-  "totalCards": 117,
+  "totalCards": 122,
   "cards": [
     {
       "id": "2021swsh-2",
@@ -348,6 +348,19 @@
       "number": "036",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me04/036",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "me05-037",
+      "name": "Lampent",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "037",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/037",
       "types": [
         "Psychic"
       ],
@@ -1147,6 +1160,19 @@
       "illustrator": "sowsow"
     },
     {
+      "id": "swsh12.5gg-GG11",
+      "name": "Lunatone",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG11",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
       "id": "swsh2-115",
       "name": "Skuntank",
       "set": "swsh2",
@@ -1284,6 +1310,45 @@
       "number": "SV090",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV090",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV039",
+      "name": "Yamper",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV039",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV065",
+      "name": "Galarian Yamask",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV065",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV090",
+      "name": "Cufant",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV090",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metal"
       ],

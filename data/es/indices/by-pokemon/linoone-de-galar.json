@@ -1,6 +1,6 @@
 {
   "name": "Linoone de Galar",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "me02.5-131",
@@ -49,6 +49,19 @@
       "number": "SV079",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV079",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "swsh4.5sv-SV079",
+      "name": "Linoone de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV079",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

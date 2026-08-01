@@ -1,7 +1,20 @@
 {
   "name": "Poltchageist",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "me05-005",
+      "name": "Poltchageist",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "005",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/005",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Mousho"
+    },
     {
       "id": "sv06-020",
       "name": "Poltchageist",

@@ -1,6 +1,6 @@
 {
   "name": "Voltorb de Hisui",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh10-002",
@@ -27,6 +27,19 @@
         "Planta"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG01",
+      "name": "Voltorb de Hisui",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
     }
   ]
 }

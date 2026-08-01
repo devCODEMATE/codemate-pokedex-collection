@@ -1,6 +1,6 @@
 {
   "name": "Galarian Corsola",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "A4a-034",
@@ -36,6 +36,19 @@
       "number": "SV049",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV049",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "swsh4.5sv-SV049",
+      "name": "Galarian Corsola",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV049",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

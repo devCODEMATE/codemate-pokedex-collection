@@ -1,6 +1,6 @@
 {
   "name": "Minccino",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
     {
       "id": "A1-212",
@@ -244,6 +244,19 @@
       "number": "SV093",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV093",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
+      "id": "swsh4.5sv-SV093",
+      "name": "Minccino",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV093",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],

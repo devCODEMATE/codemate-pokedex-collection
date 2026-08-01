@@ -1,6 +1,6 @@
 {
   "name": "Crushing Hammer",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "bw11-111",
@@ -43,6 +43,17 @@
       "number": "071",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me03/071",
+      "types": null,
+      "illustrator": "Ayaka Yoshida"
+    },
+    {
+      "id": "me05-105",
+      "name": "Crushing Hammer",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "105",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/105",
       "types": null,
       "illustrator": "Ayaka Yoshida"
     },

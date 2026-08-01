@@ -1,6 +1,6 @@
 {
   "name": "Indeedee",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "sv01-153",
@@ -88,6 +88,19 @@
       "number": "SV059",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV059",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "swsh4.5sv-SV059",
+      "name": "Indeedee",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV059",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psíquico"
       ],

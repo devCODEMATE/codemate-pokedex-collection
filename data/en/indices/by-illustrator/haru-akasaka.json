@@ -1,6 +1,6 @@
 {
   "name": "Haru Akasaka",
-  "totalCards": 18,
+  "totalCards": 20,
   "cards": [
     {
       "id": "A1-234",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/063",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
+      "id": "me05-041",
+      "name": "Annihilape",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/041",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "Haru Akasaka"
     },
@@ -233,6 +246,19 @@
       "image": "https://assets.tcgdex.net/en/sv/sv10.5w/123",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
+      "id": "swsh12.5gg-GG54",
+      "name": "Zamazenta V",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG54",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Metal"
       ],
       "illustrator": "Haru Akasaka"
     }

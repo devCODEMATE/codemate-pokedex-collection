@@ -1,6 +1,6 @@
 {
   "name": "Krgc",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "A2-062",
@@ -75,6 +75,19 @@
       "number": "245",
       "rarity": "Rara Ilustración",
       "image": "https://assets.tcgdex.net/es/me/me02.5/245",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Krgc"
+    },
+    {
+      "id": "me05-053",
+      "name": "Nickit",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "053",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/053",
       "types": [
         "Oscura"
       ],

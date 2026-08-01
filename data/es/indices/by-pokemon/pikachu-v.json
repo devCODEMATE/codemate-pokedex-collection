@@ -1,7 +1,20 @@
 {
   "name": "Pikachu V",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG16",
+      "name": "Pikachu V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
     {
       "id": "swsh11-TG16",
       "name": "Pikachu V",

@@ -1,6 +1,6 @@
 {
   "name": "Clobbopus",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1-162",
@@ -88,6 +88,19 @@
       "number": "SV072",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV072",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV072",
+      "name": "Clobbopus",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV072",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

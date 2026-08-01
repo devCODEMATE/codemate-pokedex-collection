@@ -1,6 +1,6 @@
 {
   "name": "sowsow",
-  "totalCards": 108,
+  "totalCards": 113,
   "cards": [
     {
       "id": "2022swsh-10",
@@ -244,6 +244,19 @@
       "number": "036",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me04/036",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "me05-037",
+      "name": "Lampent",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "037",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/037",
       "types": [
         "Psíquico"
       ],
@@ -1030,6 +1043,19 @@
       "illustrator": "sowsow"
     },
     {
+      "id": "swsh12.5gg-GG11",
+      "name": "Lunatone",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
       "id": "swsh2-115",
       "name": "Skuntank",
       "set": "swsh2",
@@ -1167,6 +1193,45 @@
       "number": "SV090",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV090",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV039",
+      "name": "Yamper",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV039",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV065",
+      "name": "Yamask de Galar",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV065",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "swsh4.5sv-SV090",
+      "name": "Cufant",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV090",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Metálica"
       ],

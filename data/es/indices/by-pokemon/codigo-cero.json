@@ -1,7 +1,20 @@
 {
   "name": "Código Cero",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "me05-069",
+      "name": "Código Cero",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "069",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/069",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Ligton"
+    },
     {
       "id": "sm11-183",
       "name": "Código Cero",

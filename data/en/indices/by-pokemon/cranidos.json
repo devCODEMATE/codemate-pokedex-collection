@@ -1,6 +1,6 @@
 {
   "name": "Cranidos",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A2-088",
@@ -40,6 +40,19 @@
         "Fighting"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me05-044",
+      "name": "Cranidos",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "044",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/044",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hideki Ishikawa"
     },
     {
       "id": "pl1-46",

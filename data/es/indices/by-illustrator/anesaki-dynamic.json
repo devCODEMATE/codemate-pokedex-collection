@@ -1,6 +1,6 @@
 {
   "name": "Anesaki Dynamic",
-  "totalCards": 152,
+  "totalCards": 153,
   "cards": [
     {
       "id": "2023sv-5",
@@ -324,6 +324,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/066",
       "types": [
         "Dragón"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me05-060",
+      "name": "Skarmory",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "060",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/060",
+      "types": [
+        "Metálica"
       ],
       "illustrator": "Anesaki Dynamic"
     },

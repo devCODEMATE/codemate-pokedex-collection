@@ -1,6 +1,6 @@
 {
   "name": "Hisuian Samurott VSTAR",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10-102",
@@ -53,6 +53,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG52",
+      "name": "Hisuian Samurott VSTAR",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG52",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shibuzoh."
     }
   ]
 }

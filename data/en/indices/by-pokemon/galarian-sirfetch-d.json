@@ -1,6 +1,6 @@
 {
   "name": "Galarian Sirfetch'd",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-95",
@@ -36,6 +36,19 @@
       "number": "SV064",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV064",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV064",
+      "name": "Galarian Sirfetch'd",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV064",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Fighting"
       ],

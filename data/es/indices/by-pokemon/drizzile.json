@@ -1,6 +1,6 @@
 {
   "name": "Drizzile",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "me01-040",
@@ -49,6 +49,19 @@
       "number": "SV026",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV026",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh4.5sv-SV026",
+      "name": "Drizzile",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV026",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

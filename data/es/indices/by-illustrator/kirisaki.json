@@ -1,6 +1,6 @@
 {
   "name": "kirisAki",
-  "totalCards": 163,
+  "totalCards": 169,
   "cards": [
     {
       "id": "A1-082",
@@ -1013,6 +1013,32 @@
       "illustrator": "kirisAki"
     },
     {
+      "id": "swsh10.5tg-TG06",
+      "name": "Wyrdeer",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh10.5tg-TG19",
+      "name": "Zapdos de Galar V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
       "id": "swsh1-117",
       "name": "Zigzagoon de Galar",
       "set": "swsh1",
@@ -1083,6 +1109,17 @@
       "number": "176",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/176",
+      "types": null,
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh12.5tg-TG26",
+      "name": "Profesora Pimpinela",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
       "types": null,
       "illustrator": "kirisAki"
     },
@@ -1365,6 +1402,45 @@
       "number": "SV094",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV094",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV038",
+      "name": "Rotom",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV038",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV089",
+      "name": "Corviknight",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV089",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh4.5sv-SV094",
+      "name": "Cinccino",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV094",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

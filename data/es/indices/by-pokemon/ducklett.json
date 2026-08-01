@@ -1,6 +1,6 @@
 {
   "name": "Ducklett",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-085",
@@ -153,6 +153,19 @@
       "number": "SV095",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV095",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "swsh4.5sv-SV095",
+      "name": "Ducklett",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV095",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

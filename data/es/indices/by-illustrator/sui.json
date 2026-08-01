@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 157,
+  "totalCards": 159,
   "cards": [
     {
       "id": "2022swsh-9",
@@ -1392,6 +1392,19 @@
       "illustrator": "sui"
     },
     {
+      "id": "swsh12.5gg-GG47",
+      "name": "Hatterene VMAX",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG47",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sui"
+    },
+    {
       "id": "swsh1-97",
       "name": "Rhyhorn",
       "set": "swsh1",
@@ -1596,6 +1609,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh7/38",
       "types": [
         "Agua"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "swsh9.5tg-TG15",
+      "name": "Sylveon VMAX",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "sui"
     },

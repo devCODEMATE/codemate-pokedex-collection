@@ -1,7 +1,20 @@
 {
   "name": "Sinistcha",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
+    {
+      "id": "me05-006",
+      "name": "Sinistcha",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "006",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/006",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "mingo"
+    },
     {
       "id": "sv06-022",
       "name": "Sinistcha",

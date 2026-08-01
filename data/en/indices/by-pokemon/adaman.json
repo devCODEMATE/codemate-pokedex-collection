@@ -1,6 +1,6 @@
 {
   "name": "Adaman",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A2a-075",
@@ -67,6 +67,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG57",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG57",
+      "name": "Adaman",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG57",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
     }
   ]
 }

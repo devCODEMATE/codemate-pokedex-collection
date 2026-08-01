@@ -1,6 +1,6 @@
 {
   "name": "Decidueye",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "sm1-11",
@@ -88,6 +88,19 @@
       "number": "SV003",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV003",
+      "name": "Decidueye",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV003",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

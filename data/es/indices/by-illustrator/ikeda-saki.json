@@ -1,6 +1,6 @@
 {
   "name": "IKEDA Saki",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A2a-078",
@@ -88,6 +88,19 @@
       "number": "051",
       "rarity": "Rara",
       "image": "https://assets.tcgdex.net/es/me/me04/051",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "id": "me05-059",
+      "name": "Chi-Yu",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "059",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/059",
       "types": [
         "Oscura"
       ],

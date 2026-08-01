@@ -1,6 +1,6 @@
 {
   "name": "Thwackey",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "sv06-015",
@@ -75,6 +75,19 @@
       "number": "SV005",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV005",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV005",
+      "name": "Thwackey",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV005",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Planta"
       ],

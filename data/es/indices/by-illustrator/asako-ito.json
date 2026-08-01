@@ -1,6 +1,6 @@
 {
   "name": "Asako Ito",
-  "totalCards": 34,
+  "totalCards": 36,
   "cards": [
     {
       "id": "A1-100",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A2a/037",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "me05-015",
+      "name": "Wailmer",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "015",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/015",
+      "types": [
+        "Agua"
       ],
       "illustrator": "Asako Ito"
     },
@@ -337,6 +350,19 @@
       "image": "https://assets.tcgdex.net/es/sv/sv10.5b/151",
       "types": [
         "Incolora"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "swsh12.5gg-GG19",
+      "name": "Altaria",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG19",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Dragón"
       ],
       "illustrator": "Asako Ito"
     },

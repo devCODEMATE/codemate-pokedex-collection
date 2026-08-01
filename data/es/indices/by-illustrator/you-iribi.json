@@ -1,6 +1,6 @@
 {
   "name": "You Iribi",
-  "totalCards": 47,
+  "totalCards": 51,
   "cards": [
     {
       "id": "A1-010",
@@ -465,6 +465,19 @@
       "illustrator": "You Iribi"
     },
     {
+      "id": "swsh11.5tg-TG08",
+      "name": "Arcanine de Hisui",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
       "id": "swsh1-154",
       "name": "Dubwool",
       "set": "swsh1",
@@ -472,6 +485,32 @@
       "number": "154",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/154",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh12.5gg-GG21",
+      "name": "Goodra de Hisui",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG21",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh12.5tg-TG22",
+      "name": "Blissey V",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Holo Rara V",
+      "image": null,
       "types": [
         "Incolora"
       ],
@@ -539,6 +578,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh7/167",
       "types": [
         "Planta"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh9.5tg-TG01",
+      "name": "Flareon",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
       ],
       "illustrator": "You Iribi"
     },

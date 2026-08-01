@@ -1,7 +1,20 @@
 {
   "name": "Zarude",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "me05-056",
+      "name": "Zarude",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "056",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/056",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "matazo"
+    },
     {
       "id": "sv08-011",
       "name": "Zarude",

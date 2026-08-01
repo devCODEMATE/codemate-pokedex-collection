@@ -1,6 +1,6 @@
 {
   "name": "Skwovet",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "sv01-151",
@@ -114,6 +114,19 @@
       "number": "SV099",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV099",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh4.5sv-SV099",
+      "name": "Skwovet",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV099",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Incolora"
       ],

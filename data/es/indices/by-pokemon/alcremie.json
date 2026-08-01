@@ -1,6 +1,6 @@
 {
   "name": "Alcremie",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "me02-044",
@@ -68,6 +68,19 @@
       "illustrator": "MAHOU"
     },
     {
+      "id": "swsh4.5sv-SV058",
+      "name": "Alcremie",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV058",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "MAHOU"
+    },
+    {
       "id": "swsh4-81",
       "name": "Alcremie",
       "set": "swsh4",
@@ -79,6 +92,19 @@
         "Psíquico"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh9.5tg-TG08",
+      "name": "Alcremie",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "OKACHEKE"
     },
     {
       "id": "swsh9-071",

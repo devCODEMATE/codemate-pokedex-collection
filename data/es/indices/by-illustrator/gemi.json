@@ -1,6 +1,6 @@
 {
   "name": "Gemi",
-  "totalCards": 22,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A1-244",
@@ -90,6 +90,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/013",
       "types": [
         "Fuego"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
+      "id": "me05-087",
+      "name": "Goldeen",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "087",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/087",
+      "types": [
+        "Agua"
       ],
       "illustrator": "Gemi"
     },
@@ -283,6 +296,19 @@
       "number": "048",
       "rarity": "Ninguno",
       "image": "https://assets.tcgdex.net/es/sv/svp/048",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
+      "id": "swsh12.5gg-GG40",
+      "name": "Glaceon V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG40",
+      "rarity": "Ultra Rara",
+      "image": null,
       "types": [
         "Agua"
       ],

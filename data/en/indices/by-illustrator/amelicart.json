@@ -1,6 +1,6 @@
 {
   "name": "Amelicart",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A1-283",
@@ -181,6 +181,19 @@
       "image": null,
       "types": [
         "Fire"
+      ],
+      "illustrator": "Amelicart"
+    },
+    {
+      "id": "swsh12.5gg-GG25",
+      "name": "Bibarel",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG25",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Amelicart"
     }

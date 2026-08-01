@@ -1,6 +1,6 @@
 {
   "name": "Toxel",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "me02-067",
@@ -114,6 +114,19 @@
       "number": "SV041",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV041",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV041",
+      "name": "Toxel",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV041",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Rillaboom V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh2-17",
@@ -36,6 +36,19 @@
       "number": "SV105",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV105",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV105",
+      "name": "Rillaboom V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV105",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Grass"
       ],

@@ -1,7 +1,33 @@
 {
   "name": "Pikachu VMAX",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "swsh11.5tg-TG17",
+      "name": "Pikachu VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh11.5tg-TG29",
+      "name": "Pikachu VMAX",
+      "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
+    },
     {
       "id": "swsh11-TG17",
       "name": "Pikachu VMAX",

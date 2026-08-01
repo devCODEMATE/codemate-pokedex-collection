@@ -1,6 +1,6 @@
 {
   "name": "nisimono",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1a-023",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/052",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
+      "id": "me05-003",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "003",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/003",
+      "types": [
+        "Planta"
       ],
       "illustrator": "nisimono"
     },

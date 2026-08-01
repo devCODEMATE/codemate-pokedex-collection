@@ -1,6 +1,6 @@
 {
   "name": "Grubbin",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "2017sm-2",
@@ -40,6 +40,19 @@
         "Grass"
       ],
       "illustrator": "Jerky"
+    },
+    {
+      "id": "me05-002",
+      "name": "Grubbin",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Mina Nakai"
     },
     {
       "id": "sm10-18",

@@ -1,6 +1,6 @@
 {
   "name": "Eiscue",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me01-044",
@@ -62,6 +62,19 @@
       "number": "SV035",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV035",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "swsh4.5sv-SV035",
+      "name": "Eiscue",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV035",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Agua"
       ],

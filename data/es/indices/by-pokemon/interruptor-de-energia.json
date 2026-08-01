@@ -1,6 +1,6 @@
 {
   "name": "Interruptor de Energía",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "bw1-94",
@@ -21,6 +21,17 @@
       "number": "115",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me01/115",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me05-107",
+      "name": "Interruptor de Energía",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "107",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/107",
       "types": null,
       "illustrator": "Studio Bora Inc."
     },

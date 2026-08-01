@@ -1,6 +1,6 @@
 {
   "name": "Galarian Rapidash",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "B2-059",
@@ -36,6 +36,19 @@
       "number": "SV048",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV048",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "swsh4.5sv-SV048",
+      "name": "Galarian Rapidash",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV048",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

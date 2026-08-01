@@ -1,6 +1,6 @@
 {
   "name": "Carkol",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "me02.5-119",
@@ -49,6 +49,19 @@
       "number": "SV068",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV068",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV068",
+      "name": "Carkol",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV068",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Lucha"
       ],

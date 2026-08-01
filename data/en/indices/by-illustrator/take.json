@@ -1,6 +1,6 @@
 {
   "name": "take",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "sm3-127",
@@ -65,6 +65,17 @@
       "number": "SV81",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/sm/sma/SV81",
+      "types": null,
+      "illustrator": "take"
+    },
+    {
+      "id": "swsh12.5tg-TG27",
+      "name": "Raihan",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Full Art Trainer",
+      "image": null,
       "types": null,
       "illustrator": "take"
     },

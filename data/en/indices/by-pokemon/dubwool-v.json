@@ -1,6 +1,6 @@
 {
   "name": "Dubwool V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-153",
@@ -36,6 +36,19 @@
       "number": "SV120",
       "rarity": "Shiny rare V",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV120",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV120",
+      "name": "Dubwool V",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV120",
+      "rarity": "Shiny rare V",
+      "image": null,
       "types": [
         "Colorless"
       ],

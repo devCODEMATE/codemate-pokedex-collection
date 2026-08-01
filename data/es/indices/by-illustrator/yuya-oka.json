@@ -1,6 +1,6 @@
 {
   "name": "Yuya Oka",
-  "totalCards": 30,
+  "totalCards": 32,
   "cards": [
     {
       "id": "2023sv-10",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/146",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "id": "me05-009",
+      "name": "Sizzlipede",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "009",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/009",
+      "types": [
+        "Fuego"
       ],
       "illustrator": "Yuya Oka"
     },
@@ -311,6 +324,19 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/158",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "id": "swsh11.5tg-TG14",
+      "name": "Centiskorch V",
+      "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
       ],
       "illustrator": "Yuya Oka"
     },

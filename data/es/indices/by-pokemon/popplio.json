@@ -1,6 +1,6 @@
 {
   "name": "Popplio",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A3-045",
@@ -27,6 +27,19 @@
         "Agua"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-018",
+      "name": "Popplio",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "018",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/018",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Oswaldo KATO"
     },
     {
       "id": "mep-045",

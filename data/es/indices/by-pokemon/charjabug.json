@@ -1,6 +1,6 @@
 {
   "name": "Charjabug",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A3-064",
@@ -27,6 +27,19 @@
         "Rayo"
       ],
       "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "me05-025",
+      "name": "Charjabug",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "025",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/025",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kazuhisa Uragami"
     },
     {
       "id": "sm10-58",

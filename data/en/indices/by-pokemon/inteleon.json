@@ -1,6 +1,6 @@
 {
   "name": "Inteleon",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "me01-041",
@@ -75,6 +75,19 @@
       "number": "SV027",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV027",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh4.5sv-SV027",
+      "name": "Inteleon",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV027",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Water"
       ],

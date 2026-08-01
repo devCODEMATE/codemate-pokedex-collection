@@ -1,6 +1,6 @@
 {
   "name": "Dragapult",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "2024sv-6",
@@ -49,6 +49,19 @@
       "number": "SV062",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV062",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh4.5sv-SV062",
+      "name": "Dragapult",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV062",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

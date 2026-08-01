@@ -1,6 +1,6 @@
 {
   "name": "Toxtricity",
-  "totalCards": 12,
+  "totalCards": 14,
   "cards": [
     {
       "id": "me02-068",
@@ -94,6 +94,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12.5gg-GG09",
+      "name": "Toxtricity",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Nelnal"
+    },
+    {
       "id": "swsh2-69",
       "name": "Toxtricity",
       "set": "swsh2",
@@ -127,6 +140,19 @@
       "number": "SV042",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV042",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh4.5sv-SV042",
+      "name": "Toxtricity",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV042",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Rayo"
       ],

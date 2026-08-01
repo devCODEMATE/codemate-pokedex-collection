@@ -1,6 +1,6 @@
 {
   "name": "Nakamura Ippan",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me01-053",
@@ -25,6 +25,32 @@
       "image": "https://assets.tcgdex.net/es/me/me02/096",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
+      "id": "me05-040",
+      "name": "Marshadow",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "040",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me05/040",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Nakamura Ippan"
+    },
+    {
+      "id": "me05-091",
+      "name": "Dhelmise",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "091",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/091",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Nakamura Ippan"
     },

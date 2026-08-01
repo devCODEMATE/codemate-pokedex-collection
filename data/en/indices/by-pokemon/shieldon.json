@@ -1,6 +1,6 @@
 {
   "name": "Shieldon",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A2-113",
@@ -40,6 +40,19 @@
         "Metal"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me05-061",
+      "name": "Shieldon",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "061",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/061",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Kurata So"
     },
     {
       "id": "pl1-62",

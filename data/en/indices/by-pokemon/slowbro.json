@@ -1,6 +1,6 @@
 {
   "name": "Slowbro",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A1-119",
@@ -118,6 +118,32 @@
         "Water"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me05-030",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "030",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/030",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "CHORISO"
+    },
+    {
+      "id": "me05-090",
+      "name": "Slowbro",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "090",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/090",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mékayu"
     },
     {
       "id": "sm10-43",

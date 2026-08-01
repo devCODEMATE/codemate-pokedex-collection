@@ -1,6 +1,6 @@
 {
   "name": "Charizard VMAX",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh3.5-74",
@@ -36,6 +36,19 @@
       "number": "SV107",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV107",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "swsh4.5sv-SV107",
+      "name": "Charizard VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV107",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Fire"
       ],

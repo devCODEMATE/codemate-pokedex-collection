@@ -1,6 +1,6 @@
 {
   "name": "otumami",
-  "totalCards": 43,
+  "totalCards": 46,
   "cards": [
     {
       "id": "2024sv-7",
@@ -452,6 +452,45 @@
       "number": "SV054",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV054",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV012",
+      "name": "Applin",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV012",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV028",
+      "name": "Chewtle",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV028",
+      "rarity": "Shiny rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "otumami"
+    },
+    {
+      "id": "swsh4.5sv-SV054",
+      "name": "Hatenna",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV054",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

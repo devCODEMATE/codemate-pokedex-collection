@@ -1,6 +1,6 @@
 {
   "name": "Altaria",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "bw6-84",
@@ -92,6 +92,32 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG19",
+      "name": "Altaria",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG19",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "swsh12.5tg-TG11",
+      "name": "Altaria",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Yuu Nishida"
     },
     {
       "id": "swsh12-143",

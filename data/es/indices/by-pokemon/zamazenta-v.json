@@ -1,6 +1,6 @@
 {
   "name": "Zamazenta V",
-  "totalCards": 12,
+  "totalCards": 14,
   "cards": [
     {
       "id": "cel25-18",
@@ -14,6 +14,19 @@
         "Lucha"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "swsh10.5tg-TG22",
+      "name": "Zamazenta V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Ryuta Fuse"
     },
     {
       "id": "swsh10-TG22",
@@ -79,6 +92,19 @@
         "Metálica"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG54",
+      "name": "Zamazenta V",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG54",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Haru Akasaka"
     },
     {
       "id": "swsh1-212",

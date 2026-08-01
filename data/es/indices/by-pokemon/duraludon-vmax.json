@@ -1,6 +1,6 @@
 {
   "name": "Duraludon VMAX",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh12.5-104",
@@ -14,6 +14,32 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5tg-TG21",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12.5tg-TG30",
+      "name": "Duraludon VMAX",
+      "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh12-TG21",

@@ -1,6 +1,6 @@
 {
   "name": "Rillaboom VMAX",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh2-18",
@@ -36,6 +36,19 @@
       "number": "SV106",
       "rarity": "Shiny rare VMAX",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV106",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh4.5sv-SV106",
+      "name": "Rillaboom VMAX",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV106",
+      "rarity": "Shiny rare VMAX",
+      "image": null,
       "types": [
         "Planta"
       ],

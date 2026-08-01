@@ -1,6 +1,6 @@
 {
   "name": "akagi",
-  "totalCards": 37,
+  "totalCards": 39,
   "cards": [
     {
       "id": "A2-150",
@@ -235,6 +235,28 @@
       "types": [
         "Fire"
       ],
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-077",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "077",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me05/077",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me05-108",
+      "name": "Gladion's Final Battle",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "108",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/108",
+      "types": null,
       "illustrator": "akagi"
     },
     {

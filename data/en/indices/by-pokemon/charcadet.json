@@ -1,6 +1,6 @@
 {
   "name": "Charcadet",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "B2a-019",
@@ -27,6 +27,19 @@
         "Fire"
       ],
       "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "me05-011",
+      "name": "Charcadet",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "011",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me05/011",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Ryuta Fuse"
     },
     {
       "id": "mep-022",

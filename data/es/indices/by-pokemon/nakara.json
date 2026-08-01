@@ -1,6 +1,6 @@
 {
   "name": "Nákara",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A2a-072",
@@ -67,6 +67,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG63",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG63",
+      "name": "Nákara",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG63",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
     }
   ]
 }

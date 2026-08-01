@@ -1,6 +1,6 @@
 {
   "name": "Jiro Sasumo",
-  "totalCards": 19,
+  "totalCards": 25,
   "cards": [
     {
       "id": "me01-186",
@@ -62,6 +62,32 @@
       "image": "https://assets.tcgdex.net/es/me/me02/098",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-012",
+      "name": "Armarouge",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "012",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me05/012",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me05-085",
+      "name": "Fomantis",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "085",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me05/085",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Jiro Sasumo"
     },
@@ -244,6 +270,56 @@
       "image": "https://assets.tcgdex.net/es/sv/svp/101",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh10.5tg-TG20",
+      "name": "Moltres de Galar V",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh10.5tg-TG24",
+      "name": "Alistair",
+      "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh12.5gg-GG35",
+      "name": "Leafeon V-ASTRO",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG35",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh9.5tg-TG02",
+      "name": "Vaporeon",
+      "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
       ],
       "illustrator": "Jiro Sasumo"
     }

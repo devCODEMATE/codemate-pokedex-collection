@@ -1,6 +1,6 @@
 {
   "name": "Thwackey",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "B1-026",
@@ -88,6 +88,19 @@
       "number": "SV005",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV005",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "tetsuya koizumi"
+    },
+    {
+      "id": "swsh4.5sv-SV005",
+      "name": "Thwackey",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV005",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Grass"
       ],

@@ -1,7 +1,20 @@
 {
   "name": "Zarude",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "me05-056",
+      "name": "Zarude",
+      "set": "me05",
+      "setName": "Pitch Black",
+      "number": "056",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me05/056",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "matazo"
+    },
     {
       "id": "sv08-011",
       "name": "Zarude",

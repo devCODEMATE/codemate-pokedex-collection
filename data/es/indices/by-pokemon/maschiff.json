@@ -1,6 +1,6 @@
 {
   "name": "Maschiff",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "B2a-067",
@@ -14,6 +14,19 @@
         "Oscura"
       ],
       "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "me05-057",
+      "name": "Maschiff",
+      "set": "me05",
+      "setName": "Oscuridad Absoluta",
+      "number": "057",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me05/057",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "ryoma uratsuka"
     },
     {
       "id": "sv01-135",

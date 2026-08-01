@@ -1,6 +1,6 @@
 {
   "name": "Adamas",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A2a-075",
@@ -67,6 +67,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12.5/GG57",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG57",
+      "name": "Adamas",
+      "set": "swsh12.5gg",
+      "setName": "Cenit Supremo Galería de Galar",
+      "number": "GG57",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
     }
   ]
 }

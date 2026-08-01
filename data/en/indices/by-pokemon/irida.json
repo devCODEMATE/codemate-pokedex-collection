@@ -1,6 +1,6 @@
 {
   "name": "Irida",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A2a-072",
@@ -67,6 +67,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12.5/GG63",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG63",
+      "name": "Irida",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG63",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
     }
   ]
 }

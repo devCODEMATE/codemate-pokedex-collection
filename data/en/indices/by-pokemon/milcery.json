@@ -1,6 +1,6 @@
 {
   "name": "Milcery",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A3b-036",
@@ -88,6 +88,19 @@
       "number": "SV057",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV057",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Motofumi Fujiwara"
+    },
+    {
+      "id": "swsh4.5sv-SV057",
+      "name": "Milcery",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV057",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Psychic"
       ],

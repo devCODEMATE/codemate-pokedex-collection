@@ -1,6 +1,6 @@
 {
   "name": "Altaria",
-  "totalCards": 26,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A4a-055",
@@ -248,6 +248,32 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12.5gg-GG19",
+      "name": "Altaria",
+      "set": "swsh12.5gg",
+      "setName": "Crown Zenith Galarian Gallery",
+      "number": "GG19",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "swsh12.5tg-TG11",
+      "name": "Altaria",
+      "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Yuu Nishida"
     },
     {
       "id": "swsh12-143",

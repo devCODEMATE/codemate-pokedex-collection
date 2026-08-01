@@ -1,6 +1,6 @@
 {
   "name": "Impidimp",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "sv07-094",
@@ -49,6 +49,19 @@
       "number": "SV083",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/es/swsh/swsh4.5/SV083",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Misa Tsutsui"
+    },
+    {
+      "id": "swsh4.5sv-SV083",
+      "name": "Impidimp",
+      "set": "swsh4.5sv",
+      "setName": "Destinos Brillantes Tesoro Brillante",
+      "number": "SV083",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Oscura"
       ],

@@ -1,7 +1,33 @@
 {
   "name": "Shadow Rider Calyrex VMAX",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "swsh10.5tg-TG18",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh10.5tg-TG30",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "swsh10-TG18",
       "name": "Shadow Rider Calyrex VMAX",

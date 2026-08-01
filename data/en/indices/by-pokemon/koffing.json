@@ -1,6 +1,6 @@
 {
   "name": "Koffing",
-  "totalCards": 28,
+  "totalCards": 29,
   "cards": [
     {
       "id": "A1-176",
@@ -322,6 +322,19 @@
       "number": "SV076",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV076",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Yumi"
+    },
+    {
+      "id": "swsh4.5sv-SV076",
+      "name": "Koffing",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV076",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Darkness"
       ],

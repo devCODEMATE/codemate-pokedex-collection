@@ -1,6 +1,6 @@
 {
   "name": "Shizurow",
-  "totalCards": 81,
+  "totalCards": 83,
   "cards": [
     {
       "id": "bw11-29",
@@ -346,6 +346,32 @@
       "set": "cel25",
       "setName": "Celebrations",
       "number": "54A",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Shizurow"
+    },
+    {
+      "id": "cel25cc-CC018",
+      "name": "Garchomp C LV.X",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC018",
+      "rarity": "Classic Collection",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Shizurow"
+    },
+    {
+      "id": "cel25cc-CC022",
+      "name": "Mewtwo EX",
+      "set": "cel25cc",
+      "setName": "Celebrations Classic Collection",
+      "number": "CC022",
       "rarity": "Classic Collection",
       "image": null,
       "types": [

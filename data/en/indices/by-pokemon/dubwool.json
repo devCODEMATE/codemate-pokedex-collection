@@ -1,6 +1,6 @@
 {
   "name": "Dubwool",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A1-215",
@@ -75,6 +75,19 @@
       "number": "SV104",
       "rarity": "Shiny rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/SV104",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "swsh4.5sv-SV104",
+      "name": "Dubwool",
+      "set": "swsh4.5sv",
+      "setName": "Shining Fates Shiny Vault",
+      "number": "SV104",
+      "rarity": "Shiny rare",
+      "image": null,
       "types": [
         "Colorless"
       ],
