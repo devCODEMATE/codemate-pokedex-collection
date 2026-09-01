@@ -1,6 +1,6 @@
 {
   "name": "Eternatus VMAX",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh11.5tg-TG22",
@@ -27,6 +27,19 @@
         "Oscura"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG22",
+      "name": "Eternatus VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "swsh3-117",

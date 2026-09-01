@@ -1,6 +1,6 @@
 {
   "name": "Misaki Hashimoto",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "sm12-240",
@@ -32,6 +32,19 @@
       "id": "swsh10.5tg-TG02",
       "name": "Flapple",
       "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG02",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Misaki Hashimoto"
+    },
+    {
+      "id": "swsh10tg-TG02",
+      "name": "Flapple",
+      "set": "swsh10tg",
       "setName": "Astral Radiance Trainer Gallery",
       "number": "TG02",
       "rarity": "Rare",

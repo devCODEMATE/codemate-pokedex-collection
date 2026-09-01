@@ -1,6 +1,6 @@
 {
   "name": "Rapid Strike Urshifu VMAX",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
     {
       "id": "swsh5-169",
@@ -92,6 +92,32 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG21",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "swsh9tg-TG30",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "PLANETA Tsuji"
     }
   ]
 }

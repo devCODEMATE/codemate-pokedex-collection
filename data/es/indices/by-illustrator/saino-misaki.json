@@ -1,6 +1,6 @@
 {
   "name": "saino misaki",
-  "totalCards": 38,
+  "totalCards": 43,
   "cards": [
     {
       "id": "A1-215",
@@ -429,6 +429,30 @@
       "illustrator": "saino misaki"
     },
     {
+      "id": "swsh11tg-TG02",
+      "name": "Roserade",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh11tg-TG27",
+      "name": "Cathy",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
+    },
+    {
       "id": "swsh12.5gg-GG64",
       "name": "Mel",
       "set": "swsh12.5gg",
@@ -466,9 +490,48 @@
       "illustrator": "saino misaki"
     },
     {
+      "id": "swsh12tg-TG03",
+      "name": "Flaaffy",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh12tg-TG17",
+      "name": "Mawile V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
       "id": "swsh9.5tg-TG16",
       "name": "Mimikyu V",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
+      "id": "swsh9tg-TG16",
+      "name": "Mimikyu V",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG16",
       "rarity": "Ultra Rara",

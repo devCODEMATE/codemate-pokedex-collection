@@ -1,6 +1,6 @@
 {
   "name": "Naboru",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh11.5tg-TG26",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh11/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG26",
+      "name": "Naboru",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Hideki Ishikawa"
     },
     {
       "id": "swsh3.5-55",

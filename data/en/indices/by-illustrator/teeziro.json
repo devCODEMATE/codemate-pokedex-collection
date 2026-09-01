@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 106,
+  "totalCards": 109,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -1123,6 +1123,19 @@
       "illustrator": "Teeziro"
     },
     {
+      "id": "swsh11tg-TG13",
+      "name": "Orbeetle VMAX",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
       "id": "swsh12.5gg-GG20",
       "name": "Latias",
       "set": "swsh12.5gg",
@@ -1152,6 +1165,32 @@
       "id": "swsh12.5tg-TG13",
       "name": "Serperior V",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12tg-TG09",
+      "name": "Druddigon",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12tg-TG13",
+      "name": "Serperior V",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG13",
       "rarity": "Holo Rare V",

@@ -1,6 +1,6 @@
 {
   "name": "NC Empire",
-  "totalCards": 36,
+  "totalCards": 38,
   "cards": [
     {
       "id": "A1-277",
@@ -184,6 +184,17 @@
       "id": "swsh11.5tg-TG24",
       "name": "Órdenes de Jefes",
       "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh11tg-TG24",
+      "name": "Órdenes de Jefes",
+      "set": "swsh11tg",
       "setName": "Origen Perdido Galería de Entrenador",
       "number": "TG24",
       "rarity": "Ultra Rara",
@@ -438,6 +449,19 @@
       "id": "swsh9.5tg-TG10",
       "name": "Houndoom",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "NC Empire"
+    },
+    {
+      "id": "swsh9tg-TG10",
+      "name": "Houndoom",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG10",
       "rarity": "Rara",

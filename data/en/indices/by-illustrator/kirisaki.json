@@ -1,6 +1,6 @@
 {
   "name": "kirisAki",
-  "totalCards": 200,
+  "totalCards": 203,
   "cards": [
     {
       "id": "2016xy-1",
@@ -1414,6 +1414,32 @@
       "illustrator": "kirisAki"
     },
     {
+      "id": "swsh10tg-TG06",
+      "name": "Wyrdeer",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG06",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh10tg-TG19",
+      "name": "Galarian Zapdos V",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
       "id": "swsh1-117",
       "name": "Galarian Zigzagoon",
       "set": "swsh1",
@@ -1539,6 +1565,17 @@
       "number": "209",
       "rarity": "Secret Rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/209",
+      "types": null,
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh12tg-TG26",
+      "name": "Professor Burnet",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Full Art Trainer",
+      "image": null,
       "types": null,
       "illustrator": "kirisAki"
     },

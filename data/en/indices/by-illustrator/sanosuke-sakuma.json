@@ -1,6 +1,6 @@
 {
   "name": "Sanosuke Sakuma",
-  "totalCards": 197,
+  "totalCards": 202,
   "cards": [
     {
       "id": "2021swsh-25",
@@ -1575,6 +1575,30 @@
       "illustrator": "Sanosuke Sakuma"
     },
     {
+      "id": "swsh10tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh10tg-TG27",
+      "name": "Milo",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh11.5tg-TG25",
       "name": "Cook",
       "set": "swsh11.5tg",
@@ -1586,9 +1610,31 @@
       "illustrator": "Sanosuke Sakuma"
     },
     {
+      "id": "swsh11tg-TG25",
+      "name": "Cook",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh12.5tg-TG23",
       "name": "Friends in Galar",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh12tg-TG23",
+      "name": "Friends in Galar",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG23",
       "rarity": "Full Art Trainer",
@@ -2008,6 +2054,17 @@
       "id": "swsh9.5tg-TG25",
       "name": "Café Master",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh9tg-TG25",
+      "name": "Café Master",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG25",
       "rarity": "Ultra Rare",

@@ -1,6 +1,6 @@
 {
   "name": "Tizonio y Dargo",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5tg-TG28",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG28",
+      "name": "Tizonio y Dargo",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh5-135",

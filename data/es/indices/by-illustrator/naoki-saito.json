@@ -1,6 +1,6 @@
 {
   "name": "Naoki Saito",
-  "totalCards": 233,
+  "totalCards": 236,
   "cards": [
     {
       "id": "A1-031",
@@ -2061,6 +2061,19 @@
       "illustrator": "Naoki Saito"
     },
     {
+      "id": "swsh12tg-TG01",
+      "name": "Braixen",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
       "id": "swsh1-35",
       "name": "Cinderace",
       "set": "swsh1",
@@ -2467,6 +2480,30 @@
       "id": "swsh9.5tg-TG26",
       "name": "Gloria",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh9tg-TG17",
+      "name": "Mimikyu VMAX",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh9tg-TG26",
+      "name": "Gloria",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG26",
       "rarity": "Ultra Rara",

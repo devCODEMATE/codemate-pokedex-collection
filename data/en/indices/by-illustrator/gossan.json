@@ -1,6 +1,6 @@
 {
   "name": "GOSSAN",
-  "totalCards": 83,
+  "totalCards": 87,
   "cards": [
     {
       "id": "A1-052",
@@ -994,9 +994,59 @@
       "illustrator": "GOSSAN"
     },
     {
+      "id": "swsh10tg-TG09",
+      "name": "Mightyena",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10tg-TG10",
+      "name": "Galarian Obstagoon",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10tg-TG28",
+      "name": "Piers",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh11.5tg-TG20",
       "name": "Crobat V",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh11tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG20",
       "rarity": "Ultra Rare",

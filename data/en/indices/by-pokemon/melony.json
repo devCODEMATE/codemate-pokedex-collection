@@ -1,6 +1,6 @@
 {
   "name": "Melony",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh10.5tg-TG26",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh10/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG26",
+      "name": "Melony",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh12.5-GG64",

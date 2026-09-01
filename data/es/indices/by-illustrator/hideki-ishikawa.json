@@ -1,6 +1,6 @@
 {
   "name": "Hideki Ishikawa",
-  "totalCards": 102,
+  "totalCards": 105,
   "cards": [
     {
       "id": "A1-223",
@@ -723,6 +723,17 @@
       "illustrator": "Hideki Ishikawa"
     },
     {
+      "id": "swsh11tg-TG26",
+      "name": "Naboru",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh12.5tg-TG07",
       "name": "Rockruff",
       "set": "swsh12.5tg",
@@ -739,6 +750,32 @@
       "id": "swsh12.5tg-TG20",
       "name": "Rayquaza VMAX",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG07",
+      "name": "Rockruff",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG20",
       "rarity": "Holo Rara VMAX",

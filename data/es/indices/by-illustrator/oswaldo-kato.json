@@ -1,6 +1,6 @@
 {
   "name": "Oswaldo KATO",
-  "totalCards": 88,
+  "totalCards": 91,
   "cards": [
     {
       "id": "A1-127",
@@ -878,6 +878,19 @@
       "illustrator": "Oswaldo KATO"
     },
     {
+      "id": "swsh10tg-TG17",
+      "name": "Calyrex Jinete Espectral V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "swsh11.5tg-TG01",
       "name": "Parasect",
       "set": "swsh11.5tg",
@@ -894,6 +907,32 @@
       "id": "swsh11.5tg-TG15",
       "name": "Centiskorch VMAX",
       "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "swsh11tg-TG01",
+      "name": "Parasect",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "swsh11tg-TG15",
+      "name": "Centiskorch VMAX",
+      "set": "swsh11tg",
       "setName": "Origen Perdido Galería de Entrenador",
       "number": "TG15",
       "rarity": "Ultra Rara",

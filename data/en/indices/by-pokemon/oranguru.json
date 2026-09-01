@@ -1,6 +1,6 @@
 {
   "name": "Oranguru",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A3-140",
@@ -222,6 +222,19 @@
         "Colorless"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG12",
+      "name": "Oranguru",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Akira Komayama"
     }
   ]
 }

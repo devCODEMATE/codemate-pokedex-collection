@@ -1,6 +1,6 @@
 {
   "name": "Scav",
-  "totalCards": 44,
+  "totalCards": 45,
   "cards": [
     {
       "id": "A1-186",
@@ -565,6 +565,19 @@
       "id": "swsh9.5tg-TG21",
       "name": "Rapid Strike Urshifu VMAX",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "swsh9tg-TG21",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG21",
       "rarity": "Ultra Rare",

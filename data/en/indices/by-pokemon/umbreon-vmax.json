@@ -1,6 +1,6 @@
 {
   "name": "Umbreon VMAX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh7-214",
@@ -66,6 +66,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG23",
+      "name": "Umbreon VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kawayoo"
     }
   ]
 }

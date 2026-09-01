@@ -1,6 +1,6 @@
 {
   "name": "take",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "sm3-127",
@@ -61,6 +61,17 @@
       "id": "swsh12.5tg-TG27",
       "name": "Roy",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
+    },
+    {
+      "id": "swsh12tg-TG27",
+      "name": "Roy",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG27",
       "rarity": "Entrenador de arte completo",

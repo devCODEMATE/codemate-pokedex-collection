@@ -1,6 +1,6 @@
 {
   "name": "Yuya Oka",
-  "totalCards": 33,
+  "totalCards": 34,
   "cards": [
     {
       "id": "2023sv-10",
@@ -344,6 +344,19 @@
       "id": "swsh11.5tg-TG14",
       "name": "Centiskorch V",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Yuya Oka"
+    },
+    {
+      "id": "swsh11tg-TG14",
+      "name": "Centiskorch V",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG14",
       "rarity": "Ultra Rare",

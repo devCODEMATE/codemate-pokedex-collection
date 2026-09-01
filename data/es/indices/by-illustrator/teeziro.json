@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 92,
+  "totalCards": 95,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -959,6 +959,19 @@
       "illustrator": "Teeziro"
     },
     {
+      "id": "swsh11tg-TG13",
+      "name": "Orbeetle VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
       "id": "swsh12.5gg-GG20",
       "name": "Latias",
       "set": "swsh12.5gg",
@@ -988,6 +1001,32 @@
       "id": "swsh12.5tg-TG13",
       "name": "Serperior V",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12tg-TG09",
+      "name": "Druddigon",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "swsh12tg-TG13",
+      "name": "Serperior V",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG13",
       "rarity": "Holo Rara V",

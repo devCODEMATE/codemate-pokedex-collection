@@ -1,6 +1,6 @@
 {
   "name": "Starmie V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10.5tg-TG13",
@@ -53,6 +53,19 @@
         "Agua"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG13",
+      "name": "Starmie V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "aoki",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A1-093",
@@ -188,6 +188,32 @@
       "id": "swsh10.5tg-TG21",
       "name": "Zacian V",
       "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh10tg-TG04",
+      "name": "Frosmoth",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh10tg-TG21",
+      "name": "Zacian V",
+      "set": "swsh10tg",
       "setName": "Resplandor Astral Galería de Entrenador",
       "number": "TG21",
       "rarity": "Ultra Rara",

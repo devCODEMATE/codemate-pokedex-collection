@@ -1,6 +1,6 @@
 {
   "name": "Rayquaza VMAX",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "swsh12.5-101",
@@ -79,6 +79,32 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG29",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh7-111",

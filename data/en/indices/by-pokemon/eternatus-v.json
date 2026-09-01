@@ -1,6 +1,6 @@
 {
   "name": "Eternatus V",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh11.5tg-TG21",
@@ -27,6 +27,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG21",
+      "name": "Eternatus V",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kodama"
     },
     {
       "id": "swsh3-116",

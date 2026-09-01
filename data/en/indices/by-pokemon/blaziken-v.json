@@ -1,6 +1,6 @@
 {
   "name": "Blaziken V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh12.5tg-TG14",
@@ -27,6 +27,19 @@
         "Fire"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG14",
+      "name": "Blaziken V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh6-161",

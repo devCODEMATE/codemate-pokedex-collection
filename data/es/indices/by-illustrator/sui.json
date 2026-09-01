@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 159,
+  "totalCards": 160,
   "cards": [
     {
       "id": "2022swsh-9",
@@ -1616,6 +1616,19 @@
       "id": "swsh9.5tg-TG15",
       "name": "Sylveon VMAX",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "swsh9tg-TG15",
+      "name": "Sylveon VMAX",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG15",
       "rarity": "Ultra Rara",

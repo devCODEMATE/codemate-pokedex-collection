@@ -1,6 +1,6 @@
 {
   "name": "Corviknight V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh12.5tg-TG18",
@@ -27,6 +27,19 @@
         "Metal"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG18",
+      "name": "Corviknight V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
       "id": "swsh5-109",

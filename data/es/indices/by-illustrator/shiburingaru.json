@@ -1,6 +1,6 @@
 {
   "name": "Shiburingaru",
-  "totalCards": 34,
+  "totalCards": 35,
   "cards": [
     {
       "id": "A1-191",
@@ -422,6 +422,19 @@
       "id": "swsh9.5tg-TG09",
       "name": "Ariados",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "swsh9tg-TG09",
+      "name": "Ariados",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG09",
       "rarity": "Rara",

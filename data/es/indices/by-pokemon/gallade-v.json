@@ -1,6 +1,6 @@
 {
   "name": "Gallade V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh11.5tg-TG19",
@@ -40,6 +40,19 @@
         "Lucha"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG19",
+      "name": "Gallade V",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "swshp-SWSH258",

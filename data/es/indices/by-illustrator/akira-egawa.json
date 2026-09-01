@@ -1,6 +1,6 @@
 {
   "name": "AKIRA EGAWA",
-  "totalCards": 95,
+  "totalCards": 99,
   "cards": [
     {
       "id": "A1-095",
@@ -794,6 +794,19 @@
       "illustrator": "AKIRA EGAWA"
     },
     {
+      "id": "swsh11tg-TG18",
+      "name": "Enamorus V",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
       "id": "swsh12.5gg-GG67",
       "name": "Palkia Origen V-ASTRO",
       "set": "swsh12.5gg",
@@ -862,6 +875,32 @@
       "id": "swsh12.5tg-TG21",
       "name": "Duraludon VMAX",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG21",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12tg-TG21",
+      "name": "Duraludon VMAX",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG21",
       "rarity": "Holo Rara VMAX",
@@ -1161,6 +1200,19 @@
       "id": "swsh9.5tg-TG05",
       "name": "Zekrom",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh9tg-TG05",
+      "name": "Zekrom",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG05",
       "rarity": "Rara",

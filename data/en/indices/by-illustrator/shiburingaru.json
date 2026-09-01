@@ -1,6 +1,6 @@
 {
   "name": "Shiburingaru",
-  "totalCards": 38,
+  "totalCards": 39,
   "cards": [
     {
       "id": "A1-191",
@@ -474,6 +474,19 @@
       "id": "swsh9.5tg-TG09",
       "name": "Ariados",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "swsh9tg-TG09",
+      "name": "Ariados",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG09",
       "rarity": "Rare",

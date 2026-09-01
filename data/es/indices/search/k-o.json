@@ -1,5 +1,5 @@
 {
-  "totalCards": 3146,
+  "totalCards": 3169,
   "cards": [
     {
       "id": "A1-158",
@@ -1642,6 +1642,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh10tg-TG03",
+      "name": "Kingdra",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
       "id": "swsh11-037",
       "name": "Kingdra",
       "set": "swsh11",
@@ -2501,6 +2514,19 @@
         "Lucha"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG08",
+      "name": "Kleavor",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "swsh10-087",
@@ -4018,6 +4044,19 @@
         "Planta"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
     },
     {
       "id": "swsh5-6",
@@ -17641,6 +17680,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG06",
+      "name": "Malamar",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Fumie Kittaka"
+    },
+    {
       "id": "swsh3.5-45",
       "name": "Malamar",
       "set": "swsh3.5",
@@ -21365,6 +21417,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG17",
+      "name": "Mawile V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
       "id": "swsh12-071",
       "name": "Mawile V-ASTRO",
       "set": "swsh12",
@@ -23909,6 +23974,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG26",
+      "name": "Mel",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh12.5-GG64",
@@ -26508,6 +26584,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG30",
+      "name": "Mew VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "swsh8-114",
       "name": "Mew VMAX",
       "set": "swsh8",
@@ -27767,6 +27856,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh10tg-TG09",
+      "name": "Mightyena",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh4-104",
       "name": "Mightyena",
       "set": "swsh4",
@@ -28045,6 +28147,19 @@
         "Agua"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG02",
+      "name": "Milotic",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "chibi"
     },
     {
       "id": "swsh3-39",
@@ -28769,6 +28884,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG16",
+      "name": "Mimikyu V",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "saino misaki"
+    },
+    {
       "id": "swsh9.5tg-TG17",
       "name": "Mimikyu VMAX",
       "set": "swsh9.5tg",
@@ -28806,6 +28934,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG17",
+      "name": "Mimikyu VMAX",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoki Saito"
     },
     {
       "id": "swsh2-160",
@@ -30263,6 +30404,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh10tg-TG20",
+      "name": "Moltres de Galar V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
       "id": "swsh6-97",
       "name": "Moltres de Galar V",
       "set": "swsh6",
@@ -31404,6 +31558,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG24",
+      "name": "Morris",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh7-149",
       "name": "Morris",
       "set": "swsh7",
@@ -31514,6 +31679,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG28",
+      "name": "Mostaz Estilo Brusco",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
       "id": "swsh5-132",
       "name": "Mostaz Estilo Fluido",
       "set": "swsh5",
@@ -31567,6 +31743,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh9/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG27",
+      "name": "Mostaz Estilo Fluido",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
       "id": "A2a-003",
@@ -33309,6 +33496,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG26",
+      "name": "Naboru",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh3.5-55",
       "name": "Naboru",
       "set": "swsh3.5",
@@ -34319,6 +34517,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG28",
+      "name": "Nerio",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
     },
     {
       "id": "swsh3.5-58",
@@ -37294,6 +37503,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh10tg-TG10",
+      "name": "Obstagoon de Galar",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh3.5-37",
       "name": "Obstagoon de Galar",
       "set": "swsh3.5",
@@ -37498,6 +37720,19 @@
         "Agua"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG03",
+      "name": "Octillery",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shinya Komatsu"
     },
     {
       "id": "swshp-SWSH089",
@@ -39040,6 +39275,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG12",
+      "name": "Oranguru",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
       "id": "swsh10-133",
       "name": "Oranguru V",
       "set": "swsh10",
@@ -39207,6 +39455,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG12",
+      "name": "Orbeetle V",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
       "id": "swsh4-20",
       "name": "Orbeetle V",
       "set": "swsh4",
@@ -39270,6 +39531,19 @@
         "Planta"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG13",
+      "name": "Orbeetle VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Teeziro"
     },
     {
       "id": "swsh4-21",
@@ -39395,6 +39669,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh11/TG24",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG24",
+      "name": "Órdenes de Jefes",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "NC Empire"
     },
     {
       "id": "swsh2-154",

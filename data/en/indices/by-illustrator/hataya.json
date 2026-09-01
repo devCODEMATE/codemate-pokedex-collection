@@ -1,11 +1,24 @@
 {
   "name": "Hataya",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "swsh10.5tg-TG11",
       "name": "Bronzong",
       "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Hataya"
+    },
+    {
+      "id": "swsh10tg-TG11",
+      "name": "Bronzong",
+      "set": "swsh10tg",
       "setName": "Astral Radiance Trainer Gallery",
       "number": "TG11",
       "rarity": "Rare",

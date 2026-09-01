@@ -1,6 +1,6 @@
 {
   "name": "Judge",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "hgss2-78",
@@ -111,6 +111,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12/TG25",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG25",
+      "name": "Judge",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
     },
     {
       "id": "swsh8-235",

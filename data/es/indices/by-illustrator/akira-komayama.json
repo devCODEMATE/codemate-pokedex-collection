@@ -1,6 +1,6 @@
 {
   "name": "Akira Komayama",
-  "totalCards": 229,
+  "totalCards": 232,
   "cards": [
     {
       "id": "2023sv-2",
@@ -1837,6 +1837,19 @@
       "illustrator": "Akira Komayama"
     },
     {
+      "id": "swsh10tg-TG13",
+      "name": "Starmie V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
       "id": "swsh11.5tg-TG06",
       "name": "Gengar",
       "set": "swsh11.5tg",
@@ -1885,6 +1898,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/150",
       "types": [
         "Incolora"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh11tg-TG06",
+      "name": "Gengar",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Akira Komayama"
     },
@@ -2490,6 +2516,19 @@
       "id": "swsh9.5tg-TG12",
       "name": "Oranguru",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "swsh9tg-TG12",
+      "name": "Oranguru",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG12",
       "rarity": "Rara",

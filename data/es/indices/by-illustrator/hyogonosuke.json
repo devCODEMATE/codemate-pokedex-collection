@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 87,
+  "totalCards": 90,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -770,6 +770,19 @@
       "illustrator": "HYOGONOSUKE"
     },
     {
+      "id": "swsh10tg-TG12",
+      "name": "Hoothoot",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
       "id": "swsh12.5gg-GG01",
       "name": "Voltorb de Hisui",
       "set": "swsh12.5gg",
@@ -799,6 +812,32 @@
       "id": "swsh12.5tg-TG12",
       "name": "Kricketune V",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12tg-TG04",
+      "name": "Jynx",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG12",
       "rarity": "Holo Rara V",

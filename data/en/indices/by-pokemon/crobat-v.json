@@ -1,6 +1,6 @@
 {
   "name": "Crobat V",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh11.5tg-TG20",
@@ -27,6 +27,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "swsh3-104",

@@ -1,6 +1,6 @@
 {
   "name": "GOSSAN",
-  "totalCards": 75,
+  "totalCards": 79,
   "cards": [
     {
       "id": "A1-052",
@@ -894,9 +894,59 @@
       "illustrator": "GOSSAN"
     },
     {
+      "id": "swsh10tg-TG09",
+      "name": "Mightyena",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10tg-TG10",
+      "name": "Obstagoon de Galar",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh10tg-TG28",
+      "name": "Nerio",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh11.5tg-TG20",
       "name": "Crobat V",
       "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "swsh11tg-TG20",
+      "name": "Crobat V",
+      "set": "swsh11tg",
       "setName": "Origen Perdido Galería de Entrenador",
       "number": "TG20",
       "rarity": "Ultra Rara",

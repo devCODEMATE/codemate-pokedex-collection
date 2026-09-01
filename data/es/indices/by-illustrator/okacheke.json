@@ -1,6 +1,6 @@
 {
   "name": "OKACHEKE",
-  "totalCards": 67,
+  "totalCards": 68,
   "cards": [
     {
       "id": "2023sv-6",
@@ -858,6 +858,19 @@
       "id": "swsh9.5tg-TG08",
       "name": "Alcremie",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "id": "swsh9tg-TG08",
+      "name": "Alcremie",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG08",
       "rarity": "Rara",

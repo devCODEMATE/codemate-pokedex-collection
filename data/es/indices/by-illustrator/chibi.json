@@ -1,6 +1,6 @@
 {
   "name": "chibi",
-  "totalCards": 46,
+  "totalCards": 49,
   "cards": [
     {
       "id": "2022swsh-7",
@@ -406,6 +406,19 @@
       "illustrator": "chibi"
     },
     {
+      "id": "swsh10tg-TG18",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "chibi"
+    },
+    {
       "id": "swsh11.5tg-TG04",
       "name": "Chandelure",
       "set": "swsh11.5tg",
@@ -432,6 +445,19 @@
       "illustrator": "chibi"
     },
     {
+      "id": "swsh11tg-TG04",
+      "name": "Chandelure",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "chibi"
+    },
+    {
       "id": "swsh12.5gg-GG58",
       "name": "Cuidados de Cheren",
       "set": "swsh12.5gg",
@@ -446,6 +472,19 @@
       "id": "swsh12.5tg-TG02",
       "name": "Milotic",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh12tg-TG02",
+      "name": "Milotic",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG02",
       "rarity": "Holo Rara",

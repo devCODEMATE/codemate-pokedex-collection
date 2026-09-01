@@ -1,6 +1,6 @@
 {
   "name": "Eternatus VMAX",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh11.5tg-TG22",
@@ -27,6 +27,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG22",
+      "name": "Eternatus VMAX",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG22",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "swsh3-117",

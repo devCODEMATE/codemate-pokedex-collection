@@ -1,6 +1,6 @@
 {
   "name": "Shinya Komatsu",
-  "totalCards": 25,
+  "totalCards": 26,
   "cards": [
     {
       "id": "A1-062",
@@ -318,6 +318,19 @@
       "id": "swsh9.5tg-TG03",
       "name": "Octillery",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
+    {
+      "id": "swsh9tg-TG03",
+      "name": "Octillery",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG03",
       "rarity": "Rare",

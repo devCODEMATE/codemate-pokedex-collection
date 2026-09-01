@@ -1,6 +1,6 @@
 {
   "name": "Kinu Nishimura",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "me02-128",
@@ -45,6 +45,19 @@
       "id": "swsh10.5tg-TG07",
       "name": "Falinks",
       "set": "swsh10.5tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kinu Nishimura"
+    },
+    {
+      "id": "swsh10tg-TG07",
+      "name": "Falinks",
+      "set": "swsh10tg",
       "setName": "Resplandor Astral Galería de Entrenador",
       "number": "TG07",
       "rarity": "Rara",

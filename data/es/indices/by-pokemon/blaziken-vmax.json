@@ -1,6 +1,6 @@
 {
   "name": "Blaziken VMAX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh12.5tg-TG15",
@@ -27,6 +27,19 @@
         "Fuego"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG15",
+      "name": "Blaziken VMAX",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
       "id": "swsh6-200",

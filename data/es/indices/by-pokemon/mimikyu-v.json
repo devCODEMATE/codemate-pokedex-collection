@@ -1,6 +1,6 @@
 {
   "name": "Mimikyu V",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh5-148",
@@ -66,6 +66,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG16",
+      "name": "Mimikyu V",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "saino misaki"
     }
   ]
 }

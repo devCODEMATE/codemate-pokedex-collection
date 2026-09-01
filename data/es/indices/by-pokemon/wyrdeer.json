@@ -1,6 +1,6 @@
 {
   "name": "Wyrdeer",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10.5tg-TG06",
@@ -40,6 +40,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG06",
+      "name": "Wyrdeer",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kirisAki"
     },
     {
       "id": "swshp-SWSH206",

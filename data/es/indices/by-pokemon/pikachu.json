@@ -1,6 +1,6 @@
 {
   "name": "Pikachu",
-  "totalCards": 64,
+  "totalCards": 65,
   "cards": [
     {
       "id": "2022swsh-7",
@@ -612,6 +612,19 @@
         "Rayo"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
     },
     {
       "id": "swsh12.5-160",

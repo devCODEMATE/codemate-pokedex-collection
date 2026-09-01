@@ -1,6 +1,6 @@
 {
   "name": "Duraludon VMAX",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
     {
       "id": "swsh12.5-104",
@@ -66,6 +66,32 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG21",
+      "name": "Duraludon VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "swsh12tg-TG30",
+      "name": "Duraludon VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh7-123",

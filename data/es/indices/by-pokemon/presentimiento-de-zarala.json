@@ -1,6 +1,6 @@
 {
   "name": "Presentimiento de Zarala",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh9.5tg-TG24",
@@ -34,6 +34,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh9/TG24",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG24",
+      "name": "Presentimiento de Zarala",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "yuu"
     }
   ]
 }

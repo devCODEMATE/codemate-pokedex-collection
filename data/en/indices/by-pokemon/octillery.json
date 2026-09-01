@@ -1,6 +1,6 @@
 {
   "name": "Octillery",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A4-056",
@@ -235,6 +235,19 @@
         "Water"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG03",
+      "name": "Octillery",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shinya Komatsu"
     },
     {
       "id": "swshp-SWSH089",

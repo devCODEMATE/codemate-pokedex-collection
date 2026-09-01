@@ -1,6 +1,6 @@
 {
   "name": "Nessa",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh11.5tg-TG27",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh11/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG27",
+      "name": "Nessa",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
     },
     {
       "id": "swsh12.5-136",

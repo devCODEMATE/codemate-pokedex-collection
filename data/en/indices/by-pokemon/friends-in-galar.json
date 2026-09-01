@@ -1,6 +1,6 @@
 {
   "name": "Friends in Galar",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5tg-TG23",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12/TG23",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG23",
+      "name": "Friends in Galar",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh9-140",

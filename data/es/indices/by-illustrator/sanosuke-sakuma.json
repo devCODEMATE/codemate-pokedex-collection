@@ -1,6 +1,6 @@
 {
   "name": "Sanosuke Sakuma",
-  "totalCards": 165,
+  "totalCards": 170,
   "cards": [
     {
       "id": "2024sv-12",
@@ -1234,6 +1234,30 @@
       "illustrator": "Sanosuke Sakuma"
     },
     {
+      "id": "swsh10tg-TG05",
+      "name": "Gardevoir",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh10tg-TG27",
+      "name": "Percy",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh11.5tg-TG25",
       "name": "Chef",
       "set": "swsh11.5tg",
@@ -1245,9 +1269,31 @@
       "illustrator": "Sanosuke Sakuma"
     },
     {
+      "id": "swsh11tg-TG25",
+      "name": "Chef",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
       "id": "swsh12.5tg-TG23",
       "name": "Amigos de Galar",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh12tg-TG23",
+      "name": "Amigos de Galar",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG23",
       "rarity": "Entrenador de arte completo",
@@ -1667,6 +1713,17 @@
       "id": "swsh9.5tg-TG25",
       "name": "Barista",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "swsh9tg-TG25",
+      "name": "Barista",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG25",
       "rarity": "Ultra Rara",

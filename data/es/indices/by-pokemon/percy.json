@@ -1,6 +1,6 @@
 {
   "name": "Percy",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh10.5tg-TG27",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG27",
+      "name": "Percy",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh2-161",

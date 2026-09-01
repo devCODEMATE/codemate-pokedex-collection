@@ -1,6 +1,6 @@
 {
   "name": "Rapid Strike Style Mustard",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh5-132",
@@ -56,6 +56,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh9/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG27",
+      "name": "Rapid Strike Style Mustard",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "KIYOTAKA OSHIYAMA"
     }
   ]
 }

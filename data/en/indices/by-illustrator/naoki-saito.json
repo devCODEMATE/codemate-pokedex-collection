@@ -1,6 +1,6 @@
 {
   "name": "Naoki Saito",
-  "totalCards": 301,
+  "totalCards": 304,
   "cards": [
     {
       "id": "2014xy-8",
@@ -2742,6 +2742,19 @@
       "illustrator": "Naoki Saito"
     },
     {
+      "id": "swsh12tg-TG01",
+      "name": "Braixen",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG01",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
       "id": "swsh1-35",
       "name": "Cinderace",
       "set": "swsh1",
@@ -3148,6 +3161,30 @@
       "id": "swsh9.5tg-TG26",
       "name": "Gloria",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh9tg-TG17",
+      "name": "Mimikyu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "swsh9tg-TG26",
+      "name": "Gloria",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG26",
       "rarity": "Ultra Rare",

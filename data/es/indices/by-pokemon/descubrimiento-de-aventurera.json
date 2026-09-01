@@ -1,6 +1,6 @@
 {
   "name": "Descubrimiento de Aventurera",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh11.5tg-TG23",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh11/TG23",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG23",
+      "name": "Descubrimiento de Aventurera",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
     },
     {
       "id": "swsh8-224",

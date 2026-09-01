@@ -1,6 +1,6 @@
 {
   "name": "Souichirou Gunjima",
-  "totalCards": 105,
+  "totalCards": 111,
   "cards": [
     {
       "id": "2024sv-9",
@@ -1055,6 +1055,30 @@
       "illustrator": "Souichirou Gunjima"
     },
     {
+      "id": "swsh10tg-TG08",
+      "name": "Kleavor",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh10tg-TG25",
+      "name": "Judith",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
       "id": "swsh11.5tg-TG17",
       "name": "Pikachu VMAX",
       "set": "swsh11.5tg",
@@ -1071,6 +1095,32 @@
       "id": "swsh11.5tg-TG19",
       "name": "Gallade V",
       "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh11tg-TG17",
+      "name": "Pikachu VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh11tg-TG19",
+      "name": "Gallade V",
+      "set": "swsh11tg",
       "setName": "Origen Perdido Galería de Entrenador",
       "number": "TG19",
       "rarity": "Ultra Rara",
@@ -1305,6 +1355,30 @@
       "id": "swsh9.5tg-TG28",
       "name": "Mostaz Estilo Brusco",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh9tg-TG11",
+      "name": "Eevee",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh9tg-TG28",
+      "name": "Mostaz Estilo Brusco",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG28",
       "rarity": "Ultra Rara",

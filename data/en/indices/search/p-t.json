@@ -1,5 +1,5 @@
 {
-  "totalCards": 6997,
+  "totalCards": 7029,
   "cards": [
     {
       "id": "basep-24",
@@ -3471,6 +3471,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG01",
+      "name": "Parasect",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG01",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "swsh3-4",
       "name": "Parasect",
       "set": "swsh3",
@@ -3682,6 +3695,19 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG08",
+      "name": "Passimian",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG08",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh3-97",
@@ -8132,6 +8158,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh10tg-TG28",
+      "name": "Piers",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
+    },
+    {
       "id": "swsh3.5-58",
       "name": "Piers",
       "set": "swsh3.5",
@@ -9641,6 +9678,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
       "id": "swsh12.5-160",
       "name": "Pikachu",
       "set": "swsh12.5",
@@ -10328,6 +10378,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG16",
+      "name": "Pikachu V",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
       "id": "swsh4-43",
       "name": "Pikachu V",
       "set": "swsh4",
@@ -10560,6 +10623,32 @@
         "Lightning"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG17",
+      "name": "Pikachu VMAX",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh11tg-TG29",
+      "name": "Pikachu VMAX",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
     },
     {
       "id": "swsh4-44",
@@ -19044,6 +19133,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG26",
+      "name": "Professor Burnet",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "kirisAki"
+    },
+    {
       "id": "swshp-SWSH167",
       "name": "Professor Burnet",
       "set": "swshp",
@@ -24766,6 +24866,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG27",
+      "name": "Raihan",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
+    },
+    {
       "id": "swsh7-152",
       "name": "Raihan",
       "set": "swsh7",
@@ -26086,6 +26197,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG27",
+      "name": "Rapid Strike Style Mustard",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
       "id": "swsh6-44",
       "name": "Rapid Strike Urshifu",
       "set": "swsh6",
@@ -26162,6 +26284,19 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG20",
+      "name": "Rapid Strike Urshifu V",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "takuyoa"
     },
     {
       "id": "swshp-SWSH107",
@@ -26266,6 +26401,32 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG21",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "swsh9tg-TG30",
+      "name": "Rapid Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "PLANETA Tsuji"
     },
     {
       "id": "A1-043",
@@ -28168,6 +28329,32 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG29",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh7-111",
@@ -34120,6 +34307,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG07",
+      "name": "Rockruff",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG07",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh3.5-29",
       "name": "Rockruff",
       "set": "swsh3.5",
@@ -35289,6 +35489,19 @@
         "Grass"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG02",
+      "name": "Roserade",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG02",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "saino misaki"
     },
     {
       "id": "xy2-9",
@@ -44732,6 +44945,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG13",
+      "name": "Serperior V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
       "id": "swsh12-008",
       "name": "Serperior VSTAR",
       "set": "swsh12",
@@ -45315,6 +45541,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh10tg-TG17",
+      "name": "Shadow Rider Calyrex V",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "swsh6-74",
       "name": "Shadow Rider Calyrex V",
       "set": "swsh6",
@@ -45417,6 +45656,32 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG18",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "chibi"
+    },
+    {
+      "id": "swsh10tg-TG30",
+      "name": "Shadow Rider Calyrex VMAX",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "swsh6-75",
@@ -50846,6 +51111,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG28",
+      "name": "Single Strike Style Mustard",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
       "id": "swsh6-108",
       "name": "Single Strike Urshifu",
       "set": "swsh6",
@@ -50922,6 +51198,19 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG18",
+      "name": "Single Strike Urshifu V",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Yuu Nishida"
     },
     {
       "id": "swshp-SWSH106",
@@ -51026,6 +51315,32 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG19",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh9tg-TG29",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "PLANETA Tsuji"
     },
     {
       "id": "me05-006",
@@ -55785,6 +56100,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG10",
+      "name": "Smeargle",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
       "id": "swsh7-128",
       "name": "Smeargle",
       "set": "swsh7",
@@ -57161,6 +57489,19 @@
         "Colorless"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG10",
+      "name": "Snorlax",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "swsh12.5-109",
@@ -59263,6 +59604,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG28",
+      "name": "Sordward & Shielbert",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh5-135",
       "name": "Sordward & Shielbert",
       "set": "swsh5",
@@ -60918,6 +61270,19 @@
         "Darkness"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG09",
+      "name": "Spiritomb",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG09",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Hitoshi Ariga"
     },
     {
       "id": "swsh2-116",
@@ -63543,6 +63908,19 @@
         "Water"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG13",
+      "name": "Starmie V",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "ex11-15",
@@ -70398,6 +70776,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG14",
+      "name": "Sylveon V",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Megumi Mizutani"
+    },
+    {
       "id": "swshp-SWSH202",
       "name": "Sylveon V",
       "set": "swshp",
@@ -70474,6 +70865,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG15",
+      "name": "Sylveon VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sui"
     },
     {
       "id": "sma-SV76",

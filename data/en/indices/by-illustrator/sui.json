@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 224,
+  "totalCards": 225,
   "cards": [
     {
       "id": "2011bw-5",
@@ -2407,6 +2407,19 @@
       "id": "swsh9.5tg-TG15",
       "name": "Sylveon VMAX",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "swsh9tg-TG15",
+      "name": "Sylveon VMAX",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG15",
       "rarity": "Ultra Rare",

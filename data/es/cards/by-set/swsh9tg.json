@@ -1,0 +1,3482 @@
+[
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG01",
+    "illustrator": "You Iribi",
+    "localId": "TG01",
+    "name": "Flareon",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608733,
+            "avg": 21.96,
+            "low": 4.99,
+            "trend": 18.8,
+            "avg1": 20.07,
+            "avg7": 19.41,
+            "avg30": 19.63,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      136
+    ],
+    "hp": 110,
+    "types": [
+      "Fuego"
+    ],
+    "evolveFrom": "Eevee",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Despertar Incandescente",
+        "effect": "Si este Pokémon tiene 1 Cápsula de Memoria unida a él, los Pokémon Grass en juego (tanto tuyos como de tu rival) no tienen ninguna habilidad."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Fuego",
+          "Fuego",
+          "Incolora"
+        ],
+        "name": "Crin de Fuego",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Agua",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608733,
+        "avg": 21.96,
+        "low": 4.99,
+        "trend": 18.8,
+        "avg1": 20.07,
+        "avg7": 19.41,
+        "avg30": 19.63,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG02",
+    "illustrator": "Jiro Sasumo",
+    "localId": "TG02",
+    "name": "Vaporeon",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608734,
+            "avg": 21.73,
+            "low": 7,
+            "trend": 21.33,
+            "avg1": 20,
+            "avg7": 21.43,
+            "avg30": 21.8,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      134
+    ],
+    "hp": 110,
+    "types": [
+      "Agua"
+    ],
+    "evolveFrom": "Eevee",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Despertar Torrencial",
+        "effect": "Si este Pokémon tiene 1 Cápsula de Memoria unida a él, los Pokémon Fire en juego (tanto tuyos como de tu rival) no tienen ninguna habilidad."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Agua",
+          "Incolora"
+        ],
+        "name": "Rayo Aurora",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Rayo",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608734,
+        "avg": 21.73,
+        "low": 7,
+        "trend": 21.33,
+        "avg1": 20,
+        "avg7": 21.43,
+        "avg30": 21.8,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG03",
+    "illustrator": "Shinya Komatsu",
+    "localId": "TG03",
+    "name": "Octillery",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608735,
+            "avg": 2.56,
+            "low": 0.49,
+            "trend": 2.74,
+            "avg1": 3,
+            "avg7": 2.78,
+            "avg30": 2.58,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      224
+    ],
+    "hp": 110,
+    "types": [
+      "Agua"
+    ],
+    "evolveFrom": "Remoraid",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Búsqueda de Golpe Fluido",
+        "effect": "Una vez durante tu turno, puedes buscar en tu baraja 1 carta de Golpe Fluido, enseñarla y ponerla en tu mano. Después, baraja las cartas de tu baraja. No puedes usar más de 1 habilidad Búsqueda de Golpe Fluido en cada turno."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Agua",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Cascada",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Rayo",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608735,
+        "avg": 2.56,
+        "low": 0.49,
+        "trend": 2.74,
+        "avg1": 3,
+        "avg7": 2.78,
+        "avg30": 2.58,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG04",
+    "illustrator": "DOM",
+    "localId": "TG04",
+    "name": "Jolteon",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608736,
+            "avg": 19.85,
+            "low": 4.35,
+            "trend": 15.12,
+            "avg1": 12.3,
+            "avg7": 15.1,
+            "avg30": 18.44,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      135
+    ],
+    "hp": 100,
+    "types": [
+      "Rayo"
+    ],
+    "evolveFrom": "Eevee",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Despertar Atronador",
+        "effect": "Si este Pokémon tiene 1 Cápsula de Memoria unida a él, los Pokémon Water en juego (tanto tuyos como de tu rival) no tienen ninguna habilidad."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Rayo",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Bola Eléctrica",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lucha",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608736,
+        "avg": 19.85,
+        "low": 4.35,
+        "trend": 15.12,
+        "avg1": 12.3,
+        "avg7": 15.1,
+        "avg30": 18.44,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG05",
+    "illustrator": "AKIRA EGAWA",
+    "localId": "TG05",
+    "name": "Zekrom",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608737,
+            "avg": 13.98,
+            "low": 1.99,
+            "trend": 12.23,
+            "avg1": 12.57,
+            "avg7": 13.02,
+            "avg30": 13.65,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      644
+    ],
+    "hp": 130,
+    "types": [
+      "Rayo"
+    ],
+    "stage": "Básico",
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Cuchillada",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Rayo",
+          "Rayo",
+          "Incolora"
+        ],
+        "name": "Voltio Salvaje",
+        "effect": "Este Pokémon también se hace 60 puntos de daño a sí mismo. El Pokémon Activo de tu rival pasa a estar Paralizado.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lucha",
+        "value": "×2"
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608737,
+        "avg": 13.98,
+        "low": 1.99,
+        "trend": 12.23,
+        "avg1": 12.57,
+        "avg7": 13.02,
+        "avg30": 13.65,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG06",
+    "illustrator": "Megumi Higuchi",
+    "localId": "TG06",
+    "name": "Dusknoir",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.697Z",
+            "unit": "EUR",
+            "idProduct": 608738,
+            "avg": 2.45,
+            "low": 0.95,
+            "trend": 2.48,
+            "avg1": 1.6,
+            "avg7": 2.47,
+            "avg30": 2.45,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "reverse-holofoil": {
+              "productId": 263778,
+              "lowPrice": 0.07,
+              "midPrice": 0.25,
+              "highPrice": 19.98,
+              "marketPrice": 0.25,
+              "directLowPrice": null
+            },
+            "holofoil": {
+              "productId": 263778,
+              "lowPrice": 0.03,
+              "midPrice": 0.24,
+              "highPrice": 19.98,
+              "marketPrice": 0.17,
+              "directLowPrice": null
+            }
+          }
+        }
+      }
+    ],
+    "dexId": [
+      477
+    ],
+    "hp": 150,
+    "types": [
+      "Psíquico"
+    ],
+    "evolveFrom": "Dusclops",
+    "stage": "Fase 2",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Brecha Espectral",
+        "effect": "Todas las Energías Especiales unidas a los Pokémon (tanto tuyos como de tu rival) proporcionan 1 Energía Colorless y no tienen ningún otro efecto."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Psíquico",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Disparo Embrujado",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Oscura",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lucha",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.697Z",
+        "unit": "EUR",
+        "idProduct": 608738,
+        "avg": 2.45,
+        "low": 0.95,
+        "trend": 2.48,
+        "avg1": 1.6,
+        "avg7": 2.47,
+        "avg30": 2.45,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "reverse-holofoil": {
+          "productId": 263778,
+          "lowPrice": 0.07,
+          "midPrice": 0.25,
+          "highPrice": 19.98,
+          "marketPrice": 0.25,
+          "directLowPrice": null
+        },
+        "holofoil": {
+          "productId": 263778,
+          "lowPrice": 0.03,
+          "midPrice": 0.24,
+          "highPrice": 19.98,
+          "marketPrice": 0.17,
+          "directLowPrice": null
+        }
+      }
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG07",
+    "illustrator": "kurumitsu",
+    "localId": "TG07",
+    "name": "Dedenne",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608739,
+            "avg": 4.6,
+            "low": 1,
+            "trend": 4.98,
+            "avg1": 3.43,
+            "avg7": 4.48,
+            "avg30": 4.56,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "reverse-holofoil": {
+              "productId": 263783,
+              "lowPrice": 0.05,
+              "midPrice": 0.25,
+              "highPrice": 19.98,
+              "marketPrice": 0.23,
+              "directLowPrice": null
+            },
+            "normal": {
+              "productId": 263783,
+              "lowPrice": 0.01,
+              "midPrice": 0.19,
+              "highPrice": 19.98,
+              "marketPrice": 0.18,
+              "directLowPrice": null
+            }
+          }
+        }
+      }
+    ],
+    "dexId": [
+      702
+    ],
+    "hp": 70,
+    "types": [
+      "Psíquico"
+    ],
+    "stage": "Básico",
+    "attacks": [
+      {
+        "cost": [
+          "Psíquico"
+        ],
+        "name": "Dede-Flash",
+        "effect": "Si a tu rival le queda exactamente 1 carta de Premio, este ataque hace 60 puntos de daño más, y el Pokémon Activo de tu rival pasa a estar Confundido.",
+        "damage": "20+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metálica",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608739,
+        "avg": 4.6,
+        "low": 1,
+        "trend": 4.98,
+        "avg1": 3.43,
+        "avg7": 4.48,
+        "avg30": 4.56,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "reverse-holofoil": {
+          "productId": 263783,
+          "lowPrice": 0.05,
+          "midPrice": 0.25,
+          "highPrice": 19.98,
+          "marketPrice": 0.23,
+          "directLowPrice": null
+        },
+        "normal": {
+          "productId": 263783,
+          "lowPrice": 0.01,
+          "midPrice": 0.19,
+          "highPrice": 19.98,
+          "marketPrice": 0.18,
+          "directLowPrice": null
+        }
+      }
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG08",
+    "illustrator": "OKACHEKE",
+    "localId": "TG08",
+    "name": "Alcremie",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608740,
+            "avg": 2.44,
+            "low": 0.99,
+            "trend": 2.17,
+            "avg1": 2.19,
+            "avg7": 2.3,
+            "avg30": 2.43,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "normal": {
+              "productId": 263787,
+              "lowPrice": 0.01,
+              "midPrice": 0.29,
+              "highPrice": 19.18,
+              "marketPrice": 0.28,
+              "directLowPrice": null
+            },
+            "reverse-holofoil": {
+              "productId": 263787,
+              "lowPrice": 0.1,
+              "midPrice": 0.41,
+              "highPrice": 19.98,
+              "marketPrice": 0.42,
+              "directLowPrice": 0.39
+            }
+          }
+        }
+      }
+    ],
+    "dexId": [
+      869
+    ],
+    "hp": 90,
+    "types": [
+      "Psíquico"
+    ],
+    "evolveFrom": "Milcery",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Pedido Adicional",
+        "effect": "Mientras este Pokémon esté en el Puesto Activo, tu turno no termina cuando uses Barista."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Sabor Arcoíris",
+        "effect": "Este ataque hace 40 puntos de daño más por cada tipo de Energía Básica unida a todos tus Pokémon.",
+        "damage": "10+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metálica",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608740,
+        "avg": 2.44,
+        "low": 0.99,
+        "trend": 2.17,
+        "avg1": 2.19,
+        "avg7": 2.3,
+        "avg30": 2.43,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "normal": {
+          "productId": 263787,
+          "lowPrice": 0.01,
+          "midPrice": 0.29,
+          "highPrice": 19.18,
+          "marketPrice": 0.28,
+          "directLowPrice": null
+        },
+        "reverse-holofoil": {
+          "productId": 263787,
+          "lowPrice": 0.1,
+          "midPrice": 0.41,
+          "highPrice": 19.98,
+          "marketPrice": 0.42,
+          "directLowPrice": 0.39
+        }
+      }
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG09",
+    "illustrator": "Shiburingaru",
+    "localId": "TG09",
+    "name": "Ariados",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608741,
+            "avg": 2.37,
+            "low": 0.55,
+            "trend": 2.3,
+            "avg1": 2.01,
+            "avg7": 2.28,
+            "avg30": 2.34,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      168
+    ],
+    "hp": 110,
+    "types": [
+      "Oscura"
+    ],
+    "evolveFrom": "Spinarak",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Red de Araña",
+        "effect": "Cuando juegas este Pokémon de tu mano para hacer evolucionar a 1 de tus Pokémon durante tu turno, puedes cambiar 1 de los Pokémon Evolución en Banca de tu rival por su Pokémon Activo."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Oscura",
+          "Incolora"
+        ],
+        "name": "Picotazo Veneno",
+        "effect": "El Pokémon Activo de tu rival pasa a estar Envenenado.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lucha",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608741,
+        "avg": 2.37,
+        "low": 0.55,
+        "trend": 2.3,
+        "avg1": 2.01,
+        "avg7": 2.28,
+        "avg30": 2.34,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG10",
+    "illustrator": "NC Empire",
+    "localId": "TG10",
+    "name": "Houndoom",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608742,
+            "avg": 2.68,
+            "low": 0.98,
+            "trend": 2.79,
+            "avg1": 3.3,
+            "avg7": 2.76,
+            "avg30": 2.64,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      229
+    ],
+    "hp": 130,
+    "types": [
+      "Oscura"
+    ],
+    "evolveFrom": "Houndour",
+    "stage": "Fase 1",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Rugido Golpe Brusco",
+        "effect": "Una vez durante tu turno, puedes buscar en tu baraja 1 carta de Energía Golpe Brusco y unirla a 1 de tus Pokémon Golpe Brusco. Después, baraja las cartas de tu baraja. Si has unido Energía a un Pokémon de esta manera, pon 2 contadores de daño en ese Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Oscura",
+          "Incolora"
+        ],
+        "name": "Colmillo de Oscuridad",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Planta",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608742,
+        "avg": 2.68,
+        "low": 0.98,
+        "trend": 2.79,
+        "avg1": 3.3,
+        "avg7": 2.76,
+        "avg30": 2.64,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG11",
+    "illustrator": "Souichirou Gunjima",
+    "localId": "TG11",
+    "name": "Eevee",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608743,
+            "avg": 18.05,
+            "low": 5,
+            "trend": 15.56,
+            "avg1": 17.87,
+            "avg7": 16.76,
+            "avg30": 18.26,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      133
+    ],
+    "hp": 70,
+    "types": [
+      "Incolora"
+    ],
+    "stage": "Básico",
+    "attacks": [
+      {
+        "cost": [
+          "Incolora"
+        ],
+        "name": "Vee por V",
+        "effect": "Busca en tu baraja hasta 3 Pokémon V, enséñalos y ponlos en tu mano. Después, baraja las cartas de tu baraja."
+      },
+      {
+        "cost": [
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Estampida",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lucha",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608743,
+        "avg": 18.05,
+        "low": 5,
+        "trend": 15.56,
+        "avg1": 17.87,
+        "avg7": 16.76,
+        "avg30": 18.26,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG12",
+    "illustrator": "Akira Komayama",
+    "localId": "TG12",
+    "name": "Oranguru",
+    "rarity": "Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.697Z",
+            "unit": "EUR",
+            "idProduct": 608744,
+            "avg": 2.27,
+            "low": 0.5,
+            "trend": 2.19,
+            "avg1": 2.31,
+            "avg7": 2.09,
+            "avg30": 2.27,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      765
+    ],
+    "hp": 120,
+    "types": [
+      "Incolora"
+    ],
+    "stage": "Básico",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Sabiduría Primate",
+        "effect": "Una vez durante tu turno, puedes cambiar 1 carta de tu mano por la primera carta de tu baraja."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Zurrar",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lucha",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.697Z",
+        "unit": "EUR",
+        "idProduct": 608744,
+        "avg": 2.27,
+        "low": 0.5,
+        "trend": 2.19,
+        "avg1": 2.31,
+        "avg7": 2.09,
+        "avg30": 2.27,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG13",
+    "illustrator": "GIDORA",
+    "localId": "TG13",
+    "name": "Boltund V",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.697Z",
+            "unit": "EUR",
+            "idProduct": 608745,
+            "avg": 10.51,
+            "low": 4,
+            "trend": 10.9,
+            "avg1": 11.5,
+            "avg7": 9.98,
+            "avg30": 10.51,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      836
+    ],
+    "hp": 200,
+    "types": [
+      "Rayo"
+    ],
+    "stage": "Básico",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Rayo"
+        ],
+        "name": "Electrificación",
+        "effect": "Busca en tu baraja hasta 2 cartas de Energía Lightning y únelas a tus Pokémon en Banca de la manera que desees. Después, baraja las cartas de tu baraja."
+      },
+      {
+        "cost": [
+          "Rayo",
+          "Incolora"
+        ],
+        "name": "Tormenta de Relámpagos",
+        "effect": "Este ataque hace 30 puntos de daño más por cada Energía Lightning unida a todos tus Pokémon.",
+        "damage": "10+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lucha",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "D",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.697Z",
+        "unit": "EUR",
+        "idProduct": 608745,
+        "avg": 10.51,
+        "low": 4,
+        "trend": 10.9,
+        "avg1": 11.5,
+        "avg7": 9.98,
+        "avg30": 10.51,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG14",
+    "illustrator": "Megumi Mizutani",
+    "localId": "TG14",
+    "name": "Sylveon V",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608746,
+            "avg": 50.47,
+            "low": 16,
+            "trend": 41.44,
+            "avg1": 42.17,
+            "avg7": 41.63,
+            "avg30": 47.26,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      700
+    ],
+    "hp": 200,
+    "types": [
+      "Psíquico"
+    ],
+    "stage": "Básico",
+    "suffix": "V",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Regalo de Ensueño",
+        "effect": "Una vez durante tu turno, puedes buscar en tu baraja 1 carta de Objeto, enseñarla y ponerla en tu mano. Después, baraja las cartas de tu baraja. Si usas esta habilidad, tu turno termina."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Disparo Mágico",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metálica",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608746,
+        "avg": 50.47,
+        "low": 16,
+        "trend": 41.44,
+        "avg1": 42.17,
+        "avg7": 41.63,
+        "avg30": 47.26,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG15",
+    "illustrator": "sui",
+    "localId": "TG15",
+    "name": "Sylveon VMAX",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608747,
+            "avg": 56.46,
+            "low": 20,
+            "trend": 55.36,
+            "avg1": 25,
+            "avg7": 48.18,
+            "avg30": 53.16,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      700
+    ],
+    "hp": 310,
+    "types": [
+      "Psíquico"
+    ],
+    "evolveFrom": "Sylveon V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Psíquico"
+        ],
+        "name": "Toque Precioso",
+        "effect": "Une 1 carta de Energía de tu mano a 1 de tus Pokémon en Banca. Si lo haces, cura 120 puntos de daño a ese Pokémon."
+      },
+      {
+        "cost": [
+          "Incolora",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Maxiarmonía",
+        "effect": "Este ataque hace 30 puntos de daño más por cada tipo de Pokémon diferente en tu Banca.",
+        "damage": "70+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metálica",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608747,
+        "avg": 56.46,
+        "low": 20,
+        "trend": 55.36,
+        "avg1": 25,
+        "avg7": 48.18,
+        "avg30": 53.16,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG16",
+    "illustrator": "saino misaki",
+    "localId": "TG16",
+    "name": "Mimikyu V",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.793Z",
+            "unit": "EUR",
+            "idProduct": 608748,
+            "avg": 55.37,
+            "low": 25,
+            "trend": 50.63,
+            "avg1": 55,
+            "avg7": 51.2,
+            "avg30": 54.2,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "holofoil": {
+              "productId": 263784,
+              "lowPrice": 1.79,
+              "midPrice": 3.49,
+              "highPrice": 96.95,
+              "marketPrice": 3.46,
+              "directLowPrice": 3.24
+            }
+          }
+        }
+      }
+    ],
+    "dexId": [
+      778
+    ],
+    "hp": 160,
+    "types": [
+      "Psíquico"
+    ],
+    "stage": "Básico",
+    "suffix": "V",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Muñeco Ficticio",
+        "effect": "Cuando juegas este Pokémon de tu mano a tu Banca durante tu turno, puedes evitar todo el daño infligido a este Mimikyu V por ataques de los Pokémon de tu rival hasta el final del próximo turno de tu rival."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Psíquico"
+        ],
+        "name": "Ojos Celosos",
+        "effect": "Pon 3 contadores de daño en el Pokémon Activo de tu rival por cada carta de Premio que haya cogido tu rival."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Oscura",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lucha",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.793Z",
+        "unit": "EUR",
+        "idProduct": 608748,
+        "avg": 55.37,
+        "low": 25,
+        "trend": 50.63,
+        "avg1": 55,
+        "avg7": 51.2,
+        "avg30": 54.2,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "holofoil": {
+          "productId": 263784,
+          "lowPrice": 1.79,
+          "midPrice": 3.49,
+          "highPrice": 96.95,
+          "marketPrice": 3.46,
+          "directLowPrice": 3.24
+        }
+      }
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG17",
+    "illustrator": "Naoki Saito",
+    "localId": "TG17",
+    "name": "Mimikyu VMAX",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608749,
+            "avg": 41.77,
+            "low": 15.74,
+            "trend": 45.03,
+            "avg1": 45,
+            "avg7": 38.23,
+            "avg30": 41.37,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "holofoil": {
+              "productId": 263785,
+              "lowPrice": 9,
+              "midPrice": 13.69,
+              "highPrice": 125,
+              "marketPrice": 13.53,
+              "directLowPrice": 15.85
+            }
+          }
+        }
+      }
+    ],
+    "dexId": [
+      778
+    ],
+    "hp": 300,
+    "types": [
+      "Psíquico"
+    ],
+    "evolveFrom": "Mimikyu V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Números de Mal Agüero",
+        "effect": "Pon 4 contadores de daño en los Pokémon de tu rival de la manera que desees. Si has jugado Presentimiento de Zarala de tu mano durante este turno, pon 13 contadores de daño en vez de 4."
+      },
+      {
+        "cost": [
+          "Psíquico",
+          "Psíquico"
+        ],
+        "name": "Maxipenumbra",
+        "effect": "Descarta 1 carta aleatoria de la mano de tu rival.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Oscura",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lucha",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608749,
+        "avg": 41.77,
+        "low": 15.74,
+        "trend": 45.03,
+        "avg1": 45,
+        "avg7": 38.23,
+        "avg30": 41.37,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "holofoil": {
+          "productId": 263785,
+          "lowPrice": 9,
+          "midPrice": 13.69,
+          "highPrice": 125,
+          "marketPrice": 13.53,
+          "directLowPrice": 15.85
+        }
+      }
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG18",
+    "illustrator": "Yuu Nishida",
+    "localId": "TG18",
+    "name": "Urshifu Golpe Brusco V",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608750,
+            "avg": 5.36,
+            "low": 2,
+            "trend": 4.57,
+            "avg1": 4.98,
+            "avg7": 4.64,
+            "avg30": 5.21,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      892
+    ],
+    "hp": 220,
+    "types": [
+      "Lucha"
+    ],
+    "stage": "Básico",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Lucha"
+        ],
+        "name": "Aguzar",
+        "effect": "Busca en tu baraja hasta 2 cartas de Energía Fighting y únelas a este Pokémon. Después, baraja las cartas de tu baraja."
+      },
+      {
+        "cost": [
+          "Lucha",
+          "Lucha",
+          "Incolora"
+        ],
+        "name": "Golpe Impactante",
+        "effect": "Durante tu próximo turno, este Pokémon no puede usar Golpe Impactante.",
+        "damage": 180
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psíquico",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608750,
+        "avg": 5.36,
+        "low": 2,
+        "trend": 4.57,
+        "avg1": 4.98,
+        "avg7": 4.64,
+        "avg30": 5.21,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG19",
+    "illustrator": "kodama",
+    "localId": "TG19",
+    "name": "Urshifu Golpe Brusco VMAX",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608751,
+            "avg": 8.22,
+            "low": 4,
+            "trend": 7.73,
+            "avg1": 9.74,
+            "avg7": 7.89,
+            "avg30": 8.06,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      892
+    ],
+    "hp": 330,
+    "types": [
+      "Lucha"
+    ],
+    "evolveFrom": "Urshifu Golpe Brusco V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Derrumbar",
+        "damage": 100
+      },
+      {
+        "cost": [
+          "Lucha",
+          "Lucha",
+          "Lucha",
+          "Incolora"
+        ],
+        "name": "Gigagolpe Brusco",
+        "effect": "Descarta todas las Energías de este Pokémon. El daño de este ataque no se ve afectado por ningún efecto en el Pokémon Activo de tu rival.",
+        "damage": 270
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psíquico",
+        "value": "×2"
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608751,
+        "avg": 8.22,
+        "low": 4,
+        "trend": 7.73,
+        "avg1": 9.74,
+        "avg7": 7.89,
+        "avg30": 8.06,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG20",
+    "illustrator": "takuyoa",
+    "localId": "TG20",
+    "name": "Urshifu Golpe Fluido V",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.697Z",
+            "unit": "EUR",
+            "idProduct": 608752,
+            "avg": 5.39,
+            "low": 2,
+            "trend": 5.54,
+            "avg1": 4.4,
+            "avg7": 5.92,
+            "avg30": 5.38,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      892
+    ],
+    "hp": 220,
+    "types": [
+      "Lucha"
+    ],
+    "stage": "Básico",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Lucha"
+        ],
+        "name": "Pasada de Ataque",
+        "effect": "Puedes cambiar este Pokémon por 1 de tus Pokémon en Banca.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Lucha",
+          "Lucha",
+          "Incolora"
+        ],
+        "name": "Cien Golpes Furiosos",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psíquico",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.697Z",
+        "unit": "EUR",
+        "idProduct": 608752,
+        "avg": 5.39,
+        "low": 2,
+        "trend": 5.54,
+        "avg1": 4.4,
+        "avg7": 5.92,
+        "avg30": 5.38,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG21",
+    "illustrator": "Scav",
+    "localId": "TG21",
+    "name": "Urshifu Golpe Fluido VMAX",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608753,
+            "avg": 11.03,
+            "low": 4.99,
+            "trend": 10.8,
+            "avg1": 10,
+            "avg7": 10.54,
+            "avg30": 11.14,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      892
+    ],
+    "hp": 330,
+    "types": [
+      "Lucha"
+    ],
+    "evolveFrom": "Urshifu Golpe Fluido V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Lucha"
+        ],
+        "name": "Impulso Vendaval",
+        "effect": "Si este Pokémon se ha movido de tu Banca al Puesto Activo en este turno, este ataque hace 120 puntos de daño más.",
+        "damage": "30+"
+      },
+      {
+        "cost": [
+          "Lucha",
+          "Lucha",
+          "Incolora"
+        ],
+        "name": "Gigagolpe Fluido",
+        "effect": "Descarta todas las Energías de este Pokémon. Este ataque hace 120 puntos de daño a 2 de los Pokémon de tu rival. (No apliques Debilidad y Resistencia a los Pokémon en Banca)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psíquico",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608753,
+        "avg": 11.03,
+        "low": 4.99,
+        "trend": 10.8,
+        "avg1": 10,
+        "avg7": 10.54,
+        "avg30": 11.14,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG22",
+    "illustrator": "Ligton",
+    "localId": "TG22",
+    "name": "Umbreon V",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608754,
+            "avg": 73.63,
+            "low": 24,
+            "trend": 64.12,
+            "avg1": 59,
+            "avg7": 65.55,
+            "avg30": 66.06,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      197
+    ],
+    "hp": 200,
+    "types": [
+      "Oscura"
+    ],
+    "stage": "Básico",
+    "suffix": "V",
+    "attacks": [
+      {
+        "cost": [
+          "Oscura"
+        ],
+        "name": "Mal de Ojo",
+        "effect": "Durante el próximo turno de tu rival, el Pokémon Defensor no puede retirarse.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Oscura",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Tajo Luz Lunar",
+        "effect": "Si este Pokémon tiene algún contador de daño sobre él, este ataque hace 80 puntos de daño más.",
+        "damage": "80+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Planta",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608754,
+        "avg": 73.63,
+        "low": 24,
+        "trend": 64.12,
+        "avg1": 59,
+        "avg7": 65.55,
+        "avg30": 66.06,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG23",
+    "illustrator": "kawayoo",
+    "localId": "TG23",
+    "name": "Umbreon VMAX",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608755,
+            "avg": 88.15,
+            "low": 22.99,
+            "trend": 68.24,
+            "avg1": 64.5,
+            "avg7": 71.49,
+            "avg30": 83.72,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      197
+    ],
+    "hp": 310,
+    "types": [
+      "Oscura"
+    ],
+    "evolveFrom": "Umbreon V",
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Habilidad",
+        "name": "Señal Oscura",
+        "effect": "Cuando juegas este Pokémon de tu mano para hacer evolucionar a 1 de tus Pokémon durante tu turno, puedes cambiar 1 de los Pokémon en Banca de tu rival por su Pokémon Activo."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Oscura",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Maxisombra",
+        "damage": 160
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Planta",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608755,
+        "avg": 88.15,
+        "low": 22.99,
+        "trend": 68.24,
+        "avg1": 64.5,
+        "avg7": 71.49,
+        "avg30": 83.72,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Entrenador",
+    "id": "swsh9tg-TG24",
+    "illustrator": "yuu",
+    "localId": "TG24",
+    "name": "Presentimiento de Zarala",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608756,
+            "avg": 6.17,
+            "low": 2.99,
+            "trend": 6.91,
+            "avg1": 13.99,
+            "avg7": 7.47,
+            "avg30": 6.5,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "reverse-holofoil": {
+              "productId": 263852,
+              "lowPrice": 0.04,
+              "midPrice": 0.26,
+              "highPrice": 2,
+              "marketPrice": 0.23,
+              "directLowPrice": 0.19
+            },
+            "normal": {
+              "productId": 263852,
+              "lowPrice": 0.01,
+              "midPrice": 0.18,
+              "highPrice": 1.69,
+              "marketPrice": 0.15,
+              "directLowPrice": 0.01
+            }
+          }
+        }
+      },
+      {
+        "type": "reversa",
+        "size": "estándar",
+        "variantId": "cm4kqul3x1bwlz1f",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608756,
+            "avg": 6.17,
+            "low": 2.99,
+            "trend": 6.91,
+            "avg1": 13.99,
+            "avg7": 7.47,
+            "avg30": 6.5,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "reverse-holofoil": {
+              "productId": 263852,
+              "lowPrice": 0.04,
+              "midPrice": 0.26,
+              "highPrice": 2,
+              "marketPrice": 0.23,
+              "directLowPrice": 0.19
+            },
+            "normal": {
+              "productId": 263852,
+              "lowPrice": 0.01,
+              "midPrice": 0.18,
+              "highPrice": 1.69,
+              "marketPrice": 0.15,
+              "directLowPrice": 0.01
+            }
+          }
+        }
+      }
+    ],
+    "effect": "Tu rival enseña las cartas de su mano, y tú robas 1 carta por cada carta de Entrenador que encuentres entre ellas.",
+    "trainerType": "Partidario",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608756,
+        "avg": 6.17,
+        "low": 2.99,
+        "trend": 6.91,
+        "avg1": 13.99,
+        "avg7": 7.47,
+        "avg30": 6.5,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "reverse-holofoil": {
+          "productId": 263852,
+          "lowPrice": 0.04,
+          "midPrice": 0.26,
+          "highPrice": 2,
+          "marketPrice": 0.23,
+          "directLowPrice": 0.19
+        },
+        "normal": {
+          "productId": 263852,
+          "lowPrice": 0.01,
+          "midPrice": 0.18,
+          "highPrice": 1.69,
+          "marketPrice": 0.15,
+          "directLowPrice": 0.01
+        }
+      }
+    }
+  },
+  {
+    "category": "Entrenador",
+    "id": "swsh9tg-TG25",
+    "illustrator": "Sanosuke Sakuma",
+    "localId": "TG25",
+    "name": "Barista",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608757,
+            "avg": 2.07,
+            "low": 0.45,
+            "trend": 2.08,
+            "avg1": 2.48,
+            "avg7": 2.3,
+            "avg30": 2.14,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "Elige hasta 3 de tus Pokémon en Banca. Para cada uno de esos Pokémon, busca en tu baraja 1 carta de Energía Básica de tipo diferente y únela a ese Pokémon. Después, baraja las cartas de tu baraja. Tu turno termina.",
+    "trainerType": "Partidario",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608757,
+        "avg": 2.07,
+        "low": 0.45,
+        "trend": 2.08,
+        "avg1": 2.48,
+        "avg7": 2.3,
+        "avg30": 2.14,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Entrenador",
+    "id": "swsh9tg-TG26",
+    "illustrator": "Naoki Saito",
+    "localId": "TG26",
+    "name": "Gloria",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": true,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608758,
+            "avg": 4.41,
+            "low": 1.1,
+            "trend": 5.64,
+            "avg1": 10,
+            "avg7": 6.31,
+            "avg30": 4.65,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "normal": {
+              "productId": 263863,
+              "lowPrice": 0.01,
+              "midPrice": 0.16,
+              "highPrice": 1.99,
+              "marketPrice": 0.1,
+              "directLowPrice": 0.01
+            },
+            "reverse-holofoil": {
+              "productId": 263863,
+              "lowPrice": 0.03,
+              "midPrice": 0.21,
+              "highPrice": 18.14,
+              "marketPrice": 0.14,
+              "directLowPrice": 0.08
+            }
+          }
+        }
+      },
+      {
+        "type": "reversa",
+        "size": "estándar",
+        "variantId": "cm4kqul3x1bwlz1f",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608758,
+            "avg": 4.41,
+            "low": 1.1,
+            "trend": 5.64,
+            "avg1": 10,
+            "avg7": 6.31,
+            "avg30": 4.65,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-09-01T09:34:11.179Z",
+            "normal": {
+              "productId": 263863,
+              "lowPrice": 0.01,
+              "midPrice": 0.16,
+              "highPrice": 1.99,
+              "marketPrice": 0.1,
+              "directLowPrice": 0.01
+            },
+            "reverse-holofoil": {
+              "productId": 263863,
+              "lowPrice": 0.03,
+              "midPrice": 0.21,
+              "highPrice": 18.14,
+              "marketPrice": 0.14,
+              "directLowPrice": 0.08
+            }
+          }
+        }
+      }
+    ],
+    "effect": "Busca en tu baraja hasta 3 Pokémon Básicos que no tengan un recuadro de regla y ponlos en tu Banca. Después, baraja las cartas de tu baraja. (Pokémon V, Pokémon-GX, etc. tienen recuadros de regla).",
+    "trainerType": "Partidario",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608758,
+        "avg": 4.41,
+        "low": 1.1,
+        "trend": 5.64,
+        "avg1": 10,
+        "avg7": 6.31,
+        "avg30": 4.65,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-09-01T09:34:11.179Z",
+        "normal": {
+          "productId": 263863,
+          "lowPrice": 0.01,
+          "midPrice": 0.16,
+          "highPrice": 1.99,
+          "marketPrice": 0.1,
+          "directLowPrice": 0.01
+        },
+        "reverse-holofoil": {
+          "productId": 263863,
+          "lowPrice": 0.03,
+          "midPrice": 0.21,
+          "highPrice": 18.14,
+          "marketPrice": 0.14,
+          "directLowPrice": 0.08
+        }
+      }
+    }
+  },
+  {
+    "category": "Entrenador",
+    "id": "swsh9tg-TG27",
+    "illustrator": "KIYOTAKA OSHIYAMA",
+    "localId": "TG27",
+    "name": "Mostaz Estilo Fluido",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608759,
+            "avg": 1.69,
+            "low": 0.75,
+            "trend": 1.74,
+            "avg1": 1.5,
+            "avg7": 1.88,
+            "avg30": 1.71,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "$$$CARD.RULES.MISSING.TOKEN$$$",
+    "trainerType": "Partidario",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608759,
+        "avg": 1.69,
+        "low": 0.75,
+        "trend": 1.74,
+        "avg1": 1.5,
+        "avg7": 1.88,
+        "avg30": 1.71,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Entrenador",
+    "id": "swsh9tg-TG28",
+    "illustrator": "Souichirou Gunjima",
+    "localId": "TG28",
+    "name": "Mostaz Estilo Brusco",
+    "rarity": "Ultra Rara",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.698Z",
+            "unit": "EUR",
+            "idProduct": 608760,
+            "avg": 1.73,
+            "low": 0.7,
+            "trend": 1.67,
+            "avg1": 1.69,
+            "avg7": 1.57,
+            "avg30": 1.73,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "effect": "$$$CARD.RULES.MISSING.TOKEN$$$",
+    "trainerType": "Partidario",
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-08-20T01:40:12+01:00",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.698Z",
+        "unit": "EUR",
+        "idProduct": 608760,
+        "avg": 1.73,
+        "low": 0.7,
+        "trend": 1.67,
+        "avg1": 1.69,
+        "avg7": 1.57,
+        "avg30": 1.73,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG29",
+    "illustrator": "PLANETA Tsuji",
+    "localId": "TG29",
+    "name": "Urshifu Golpe Brusco VMAX",
+    "rarity": "Rara Secreta",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.760Z",
+            "unit": "EUR",
+            "idProduct": 608761,
+            "avg": 3.07,
+            "low": 1.49,
+            "trend": 3.25,
+            "avg1": 3.04,
+            "avg7": 2.9,
+            "avg30": 3.07,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      892
+    ],
+    "hp": 330,
+    "types": [
+      "Lucha"
+    ],
+    "evolveFrom": "Urshifu Golpe Brusco V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Incolora",
+          "Incolora",
+          "Incolora"
+        ],
+        "name": "Derrumbar",
+        "damage": 100
+      },
+      {
+        "cost": [
+          "Lucha",
+          "Lucha",
+          "Lucha",
+          "Incolora"
+        ],
+        "name": "Gigagolpe Brusco",
+        "effect": "Descarta todas las Energías de este Pokémon. El daño de este ataque no se ve afectado por ningún efecto en el Pokémon Activo de tu rival.",
+        "damage": 270
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psíquico",
+        "value": "×2"
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.760Z",
+        "unit": "EUR",
+        "idProduct": 608761,
+        "avg": 3.07,
+        "low": 1.49,
+        "trend": 3.25,
+        "avg1": 3.04,
+        "avg7": 2.9,
+        "avg30": 3.07,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Pokémon",
+    "id": "swsh9tg-TG30",
+    "illustrator": "PLANETA Tsuji",
+    "localId": "TG30",
+    "name": "Urshifu Golpe Fluido VMAX",
+    "rarity": "Rara Secreta",
+    "set": {
+      "cardCount": {
+        "official": 30,
+        "total": 30
+      },
+      "id": "swsh9tg",
+      "name": "Astros Brillantes Galería de Entrenador"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": true,
+      "normal": false,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "holo",
+        "size": "estándar",
+        "variantId": "jr7oetx1mqug9",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-09-01T09:33:39.760Z",
+            "unit": "EUR",
+            "idProduct": 608762,
+            "avg": 2.66,
+            "low": 1.44,
+            "trend": 2.98,
+            "avg1": 2.33,
+            "avg7": 3.06,
+            "avg30": 2.77,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": null
+        }
+      }
+    ],
+    "dexId": [
+      892
+    ],
+    "hp": 330,
+    "types": [
+      "Lucha"
+    ],
+    "evolveFrom": "Urshifu Golpe Fluido V",
+    "stage": "VMAX",
+    "attacks": [
+      {
+        "cost": [
+          "Lucha"
+        ],
+        "name": "Impulso Vendaval",
+        "effect": "Si este Pokémon se ha movido de tu Banca al Puesto Activo en este turno, este ataque hace 120 puntos de daño más.",
+        "damage": "30+"
+      },
+      {
+        "cost": [
+          "Lucha",
+          "Lucha",
+          "Incolora"
+        ],
+        "name": "Gigagolpe Fluido",
+        "effect": "Descarta todas las Energías de este Pokémon. Este ataque hace 120 puntos de daño a 2 de los Pokémon de tu rival. (No apliques Debilidad y Resistencia a los Pokémon en Banca)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psíquico",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "E",
+    "legal": {
+      "standard": false,
+      "expanded": true
+    },
+    "updated": "2026-07-06T13:59:47Z",
+    "pricing": {
+      "cardmarket": {
+        "updated": "2026-09-01T09:33:39.760Z",
+        "unit": "EUR",
+        "idProduct": 608762,
+        "avg": 2.66,
+        "low": 1.44,
+        "trend": 2.98,
+        "avg1": 2.33,
+        "avg7": 3.06,
+        "avg30": 2.77,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": null
+    }
+  }
+]

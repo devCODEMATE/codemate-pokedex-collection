@@ -1,6 +1,6 @@
 {
   "name": "Mawile V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh12.5tg-TG17",
@@ -53,6 +53,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG17",
+      "name": "Mawile V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG17",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "saino misaki"
     }
   ]
 }

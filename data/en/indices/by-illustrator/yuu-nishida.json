@@ -1,6 +1,6 @@
 {
   "name": "Yuu Nishida",
-  "totalCards": 90,
+  "totalCards": 92,
   "cards": [
     {
       "id": "A1-132",
@@ -770,6 +770,19 @@
       "illustrator": "Yuu Nishida"
     },
     {
+      "id": "swsh12tg-TG11",
+      "name": "Altaria",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Yuu Nishida"
+    },
+    {
       "id": "swsh4.5-3",
       "name": "Celebi",
       "set": "swsh4.5",
@@ -991,6 +1004,19 @@
       "id": "swsh9.5tg-TG18",
       "name": "Single Strike Urshifu V",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Yuu Nishida"
+    },
+    {
+      "id": "swsh9tg-TG18",
+      "name": "Single Strike Urshifu V",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG18",
       "rarity": "Ultra Rare",

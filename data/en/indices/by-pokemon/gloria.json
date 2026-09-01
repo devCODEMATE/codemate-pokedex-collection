@@ -1,6 +1,6 @@
 {
   "name": "Gloria",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh9.5tg-TG26",
@@ -34,6 +34,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh9/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG26",
+      "name": "Gloria",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Naoki Saito"
     }
   ]
 }

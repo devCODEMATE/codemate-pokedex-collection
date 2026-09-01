@@ -1,6 +1,6 @@
 {
   "name": "take",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "sm3-127",
@@ -72,6 +72,17 @@
       "id": "swsh12.5tg-TG27",
       "name": "Raihan",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
+    },
+    {
+      "id": "swsh12tg-TG27",
+      "name": "Raihan",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG27",
       "rarity": "Full Art Trainer",

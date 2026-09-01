@@ -1,6 +1,6 @@
 {
   "name": "Sally",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh11.5tg-TG28",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh11/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG28",
+      "name": "Sally",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
     },
     {
       "id": "swsh4-158",

@@ -1,6 +1,6 @@
 {
   "name": "Mimikyu VMAX",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh9.5tg-TG17",
@@ -40,6 +40,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG17",
+      "name": "Mimikyu VMAX",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoki Saito"
     }
   ]
 }

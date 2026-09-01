@@ -1,6 +1,6 @@
 {
   "name": "Pikachu V",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "swsh11.5tg-TG16",
@@ -27,6 +27,19 @@
         "Lightning"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG16",
+      "name": "Pikachu V",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Ryota Murayama"
     },
     {
       "id": "swsh4-170",

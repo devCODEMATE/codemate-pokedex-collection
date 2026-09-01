@@ -1,6 +1,6 @@
 {
   "name": "Ligton",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A3-158",
@@ -173,6 +173,19 @@
       "id": "swsh9.5tg-TG22",
       "name": "Umbreon V",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG22",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Ligton"
+    },
+    {
+      "id": "swsh9tg-TG22",
+      "name": "Umbreon V",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG22",
       "rarity": "Ultra Rare",

@@ -1,6 +1,6 @@
 {
   "name": "5ban Graphics",
-  "totalCards": 1436,
+  "totalCards": 1439,
   "cards": [
     {
       "id": "A1-089",
@@ -11815,6 +11815,32 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "swsh10tg-TG29",
+      "name": "Calyrex Jinete Glacial VMAX",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh10tg-TG30",
+      "name": "Calyrex Jinete Espectral VMAX",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "swsh11.5tg-TG30",
       "name": "Mew VMAX",
       "set": "swsh11.5tg",
@@ -11950,6 +11976,19 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/195",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "swsh11tg-TG30",
+      "name": "Mew VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG30",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "5ban Graphics"
     },

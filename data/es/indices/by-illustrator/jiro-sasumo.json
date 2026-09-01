@@ -1,6 +1,6 @@
 {
   "name": "Jiro Sasumo",
-  "totalCards": 25,
+  "totalCards": 28,
   "cards": [
     {
       "id": "me01-186",
@@ -298,6 +298,30 @@
       "illustrator": "Jiro Sasumo"
     },
     {
+      "id": "swsh10tg-TG20",
+      "name": "Moltres de Galar V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh10tg-TG24",
+      "name": "Alistair",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Jiro Sasumo"
+    },
+    {
       "id": "swsh12.5gg-GG35",
       "name": "Leafeon V-ASTRO",
       "set": "swsh12.5gg",
@@ -314,6 +338,19 @@
       "id": "swsh9.5tg-TG02",
       "name": "Vaporeon",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "swsh9tg-TG02",
+      "name": "Vaporeon",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG02",
       "rarity": "Rara",

@@ -1,6 +1,6 @@
 {
   "name": "Single Strike Style Mustard",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh5-134",
@@ -56,6 +56,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh9/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG28",
+      "name": "Single Strike Style Mustard",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
     }
   ]
 }

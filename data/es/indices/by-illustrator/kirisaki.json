@@ -1,6 +1,6 @@
 {
   "name": "kirisAki",
-  "totalCards": 169,
+  "totalCards": 172,
   "cards": [
     {
       "id": "A1-082",
@@ -1039,6 +1039,32 @@
       "illustrator": "kirisAki"
     },
     {
+      "id": "swsh10tg-TG06",
+      "name": "Wyrdeer",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG06",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh10tg-TG19",
+      "name": "Zapdos de Galar V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
       "id": "swsh1-117",
       "name": "Zigzagoon de Galar",
       "set": "swsh1",
@@ -1164,6 +1190,17 @@
       "number": "209",
       "rarity": "Rara Secreta",
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/209",
+      "types": null,
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "swsh12tg-TG26",
+      "name": "Profesora Pimpinela",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
       "types": null,
       "illustrator": "kirisAki"
     },

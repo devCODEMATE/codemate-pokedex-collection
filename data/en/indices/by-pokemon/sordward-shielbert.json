@@ -1,6 +1,6 @@
 {
   "name": "Sordward & Shielbert",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5tg-TG28",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh12/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG28",
+      "name": "Sordward & Shielbert",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh5-135",

@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 97,
+  "totalCards": 100,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -900,6 +900,19 @@
       "illustrator": "HYOGONOSUKE"
     },
     {
+      "id": "swsh10tg-TG12",
+      "name": "Hoothoot",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
       "id": "swsh12.5gg-GG01",
       "name": "Hisuian Voltorb",
       "set": "swsh12.5gg",
@@ -929,6 +942,32 @@
       "id": "swsh12.5tg-TG12",
       "name": "Kricketune V",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12tg-TG04",
+      "name": "Jynx",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "swsh12tg-TG12",
+      "name": "Kricketune V",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG12",
       "rarity": "Holo Rare V",

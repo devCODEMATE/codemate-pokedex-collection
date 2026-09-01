@@ -1,6 +1,6 @@
 {
   "name": "You Iribi",
-  "totalCards": 51,
+  "totalCards": 54,
   "cards": [
     {
       "id": "A1-010",
@@ -491,6 +491,19 @@
       "illustrator": "You Iribi"
     },
     {
+      "id": "swsh11tg-TG08",
+      "name": "Arcanine de Hisui",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
       "id": "swsh12.5gg-GG21",
       "name": "Goodra de Hisui",
       "set": "swsh12.5gg",
@@ -507,6 +520,19 @@
       "id": "swsh12.5tg-TG22",
       "name": "Blissey V",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh12tg-TG22",
+      "name": "Blissey V",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG22",
       "rarity": "Holo Rara V",
@@ -585,6 +611,19 @@
       "id": "swsh9.5tg-TG01",
       "name": "Flareon",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh9tg-TG01",
+      "name": "Flareon",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG01",
       "rarity": "Rara",

@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 50,
+  "totalCards": 52,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -511,6 +511,32 @@
       "id": "swsh11.5tg-TG11",
       "name": "Castform",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG11",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG05",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11tg-TG11",
+      "name": "Castform",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG11",
       "rarity": "Rare",

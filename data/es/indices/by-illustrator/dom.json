@@ -1,6 +1,6 @@
 {
   "name": "DOM",
-  "totalCards": 44,
+  "totalCards": 45,
   "cards": [
     {
       "id": "A1-235",
@@ -547,6 +547,19 @@
       "id": "swsh9.5tg-TG04",
       "name": "Jolteon",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG04",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "swsh9tg-TG04",
+      "name": "Jolteon",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG04",
       "rarity": "Rara",

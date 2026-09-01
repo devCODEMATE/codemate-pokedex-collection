@@ -1,6 +1,6 @@
 {
   "name": "Hideki Ishikawa",
-  "totalCards": 116,
+  "totalCards": 119,
   "cards": [
     {
       "id": "A1-223",
@@ -893,6 +893,17 @@
       "illustrator": "Hideki Ishikawa"
     },
     {
+      "id": "swsh11tg-TG26",
+      "name": "Kabu",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh12.5tg-TG07",
       "name": "Rockruff",
       "set": "swsh12.5tg",
@@ -909,6 +920,32 @@
       "id": "swsh12.5tg-TG20",
       "name": "Rayquaza VMAX",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG07",
+      "name": "Rockruff",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG07",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG20",
       "rarity": "Holo Rare VMAX",

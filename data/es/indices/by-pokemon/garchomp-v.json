@@ -1,6 +1,6 @@
 {
   "name": "Garchomp V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10.5tg-TG23",
@@ -53,6 +53,19 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Taira Akitsu"
     }
   ]
 }

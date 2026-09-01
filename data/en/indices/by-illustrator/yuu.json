@@ -1,6 +1,6 @@
 {
   "name": "yuu",
-  "totalCards": 39,
+  "totalCards": 41,
   "cards": [
     {
       "id": "2023sv-13",
@@ -459,9 +459,33 @@
       "illustrator": "yuu"
     },
     {
+      "id": "swsh12tg-TG16",
+      "name": "Zeraora V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "yuu"
+    },
+    {
       "id": "swsh9.5tg-TG24",
       "name": "Acerola's Premonition",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "yuu"
+    },
+    {
+      "id": "swsh9tg-TG24",
+      "name": "Acerola's Premonition",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG24",
       "rarity": "Ultra Rare",

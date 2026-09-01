@@ -1,6 +1,6 @@
 {
   "name": "yuu",
-  "totalCards": 32,
+  "totalCards": 34,
   "cards": [
     {
       "id": "2023sv-13",
@@ -378,9 +378,33 @@
       "illustrator": "yuu"
     },
     {
+      "id": "swsh12tg-TG16",
+      "name": "Zeraora V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "yuu"
+    },
+    {
       "id": "swsh9.5tg-TG24",
       "name": "Presentimiento de Zarala",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "yuu"
+    },
+    {
+      "id": "swsh9tg-TG24",
+      "name": "Presentimiento de Zarala",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG24",
       "rarity": "Ultra Rara",

@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 48,
+  "totalCards": 50,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -485,6 +485,32 @@
       "id": "swsh11.5tg-TG11",
       "name": "Castform",
       "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "swsh11tg-TG11",
+      "name": "Castform",
+      "set": "swsh11tg",
       "setName": "Origen Perdido Galería de Entrenador",
       "number": "TG11",
       "rarity": "Rara",

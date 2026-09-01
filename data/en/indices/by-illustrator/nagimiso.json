@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 187,
+  "totalCards": 191,
   "cards": [
     {
       "id": "2023sv-11",
@@ -1742,6 +1742,17 @@
       "illustrator": "nagimiso"
     },
     {
+      "id": "swsh10tg-TG26",
+      "name": "Melony",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG26",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh1-110",
       "name": "Sandaconda",
       "set": "swsh1",
@@ -1860,6 +1871,43 @@
       "number": "210",
       "rarity": "Secret Rare",
       "image": "https://assets.tcgdex.net/en/swsh/swsh1/210",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12tg-TG08",
+      "name": "Passimian",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG08",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12tg-TG14",
+      "name": "Blaziken V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG14",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12tg-TG28",
+      "name": "Sordward & Shielbert",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Full Art Trainer",
+      "image": null,
       "types": null,
       "illustrator": "nagimiso"
     },

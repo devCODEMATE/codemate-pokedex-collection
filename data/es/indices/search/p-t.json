@@ -1,5 +1,5 @@
 {
-  "totalCards": 4318,
+  "totalCards": 4341,
   "cards": [
     {
       "id": "A2b-025",
@@ -2155,6 +2155,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG01",
+      "name": "Parasect",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG01",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
       "id": "swsh3-4",
       "name": "Parasect",
       "set": "swsh3",
@@ -2329,6 +2342,19 @@
         "Lucha"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG08",
+      "name": "Passimian",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh3-97",
@@ -3797,6 +3823,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG27",
+      "name": "Percy",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh2-161",
@@ -6728,6 +6765,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG05",
+      "name": "Pikachu",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG05",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
       "id": "swsh12.5-160",
       "name": "Pikachu",
       "set": "swsh12.5",
@@ -7274,6 +7324,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG16",
+      "name": "Pikachu V",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG16",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
       "id": "swsh4-43",
       "name": "Pikachu V",
       "set": "swsh4",
@@ -7506,6 +7569,32 @@
         "Rayo"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG17",
+      "name": "Pikachu VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG17",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "swsh11tg-TG29",
+      "name": "Pikachu VMAX",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "aky CG Works"
     },
     {
       "id": "swsh4-44",
@@ -11411,6 +11500,17 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG24",
+      "name": "Presentimiento de Zarala",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "yuu"
+    },
+    {
       "id": "A3-048",
       "name": "Primarina",
       "set": "A3",
@@ -12211,6 +12311,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG26",
+      "name": "Profesora Pimpinela",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "kirisAki"
     },
     {
       "id": "swshp-SWSH167",
@@ -16555,6 +16666,32 @@
         "Dragón"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG20",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG29",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh7-111",
@@ -21061,6 +21198,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG07",
+      "name": "Rockruff",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG07",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
       "id": "swsh3.5-29",
       "name": "Rockruff",
       "set": "swsh3.5",
@@ -21791,6 +21941,19 @@
         "Planta"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG02",
+      "name": "Roserade",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG02",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "saino misaki"
     },
     {
       "id": "xy2-9",
@@ -22955,6 +23118,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG27",
+      "name": "Roy",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
     },
     {
       "id": "swsh7-152",
@@ -24340,6 +24514,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh11/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG28",
+      "name": "Sally",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
     },
     {
       "id": "swsh4-158",
@@ -28521,6 +28706,19 @@
         "Planta"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG13",
+      "name": "Serperior V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Teeziro"
     },
     {
       "id": "swsh12-008",
@@ -35180,6 +35378,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh12tg-TG10",
+      "name": "Smeargle",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
       "id": "swsh7-128",
       "name": "Smeargle",
       "set": "swsh7",
@@ -36153,6 +36364,19 @@
         "Incolora"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG10",
+      "name": "Snorlax",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "swsh12.5-109",
@@ -38630,6 +38854,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh11tg-TG09",
+      "name": "Spiritomb",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG09",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
       "id": "swsh2-116",
       "name": "Spiritomb",
       "set": "swsh2",
@@ -40318,6 +40555,19 @@
         "Agua"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG13",
+      "name": "Starmie V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG13",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "A1-074",
@@ -44154,6 +44404,19 @@
       "illustrator": null
     },
     {
+      "id": "swsh9tg-TG14",
+      "name": "Sylveon V",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Megumi Mizutani"
+    },
+    {
       "id": "swshp-SWSH202",
       "name": "Sylveon V",
       "set": "swshp",
@@ -44230,6 +44493,19 @@
         "Psíquico"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG15",
+      "name": "Sylveon VMAX",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sui"
     },
     {
       "id": "sm11-211",
@@ -49180,6 +49456,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG28",
+      "name": "Tizonio y Dargo",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh5-135",

@@ -1,6 +1,6 @@
 {
   "name": "Taira Akitsu",
-  "totalCards": 65,
+  "totalCards": 69,
   "cards": [
     {
       "id": "A1-224",
@@ -495,6 +495,32 @@
       "illustrator": "Taira Akitsu"
     },
     {
+      "id": "swsh10tg-TG03",
+      "name": "Kingdra",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG03",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh10tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
       "id": "swsh11.5tg-TG23",
       "name": "Adventurer's Discovery",
       "set": "swsh11.5tg",
@@ -509,6 +535,28 @@
       "id": "swsh11.5tg-TG28",
       "name": "Opal",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG28",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11tg-TG23",
+      "name": "Adventurer's Discovery",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11tg-TG28",
+      "name": "Opal",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG28",
       "rarity": "Ultra Rare",

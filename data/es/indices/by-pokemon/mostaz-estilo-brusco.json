@@ -1,6 +1,6 @@
 {
   "name": "Mostaz Estilo Brusco",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh5-134",
@@ -56,6 +56,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh9/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG28",
+      "name": "Mostaz Estilo Brusco",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
     }
   ]
 }

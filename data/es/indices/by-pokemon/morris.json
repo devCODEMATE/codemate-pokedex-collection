@@ -1,6 +1,6 @@
 {
   "name": "Morris",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh12.5tg-TG24",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG24",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG24",
+      "name": "Morris",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
     },
     {
       "id": "swsh7-149",

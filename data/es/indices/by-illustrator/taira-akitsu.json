@@ -1,6 +1,6 @@
 {
   "name": "Taira Akitsu",
-  "totalCards": 60,
+  "totalCards": 64,
   "cards": [
     {
       "id": "A1-224",
@@ -434,6 +434,32 @@
       "illustrator": "Taira Akitsu"
     },
     {
+      "id": "swsh10tg-TG03",
+      "name": "Kingdra",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh10tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
       "id": "swsh11.5tg-TG23",
       "name": "Descubrimiento de Aventurera",
       "set": "swsh11.5tg",
@@ -448,6 +474,28 @@
       "id": "swsh11.5tg-TG28",
       "name": "Sally",
       "set": "swsh11.5tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11tg-TG23",
+      "name": "Descubrimiento de Aventurera",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG23",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "swsh11tg-TG28",
+      "name": "Sally",
+      "set": "swsh11tg",
       "setName": "Origen Perdido Galería de Entrenador",
       "number": "TG28",
       "rarity": "Ultra Rara",

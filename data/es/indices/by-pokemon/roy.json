@@ -1,6 +1,6 @@
 {
   "name": "Roy",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "swsh12.5-140",
@@ -56,6 +56,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG27",
+      "name": "Roy",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "take"
     },
     {
       "id": "swsh7-152",

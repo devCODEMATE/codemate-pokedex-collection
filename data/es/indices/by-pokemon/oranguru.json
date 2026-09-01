@@ -1,6 +1,6 @@
 {
   "name": "Oranguru",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A3-140",
@@ -196,6 +196,19 @@
         "Incolora"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG12",
+      "name": "Oranguru",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG12",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Akira Komayama"
     }
   ]
 }

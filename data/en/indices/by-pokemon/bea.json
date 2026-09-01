@@ -1,6 +1,6 @@
 {
   "name": "Bea",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh10.5tg-TG25",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh10/TG25",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG25",
+      "name": "Bea",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "swsh12.5-123",

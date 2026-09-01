@@ -1,6 +1,6 @@
 {
   "name": "Kleavor",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10.5tg-TG08",
@@ -53,6 +53,19 @@
         "Lucha"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG08",
+      "name": "Kleavor",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Souichirou Gunjima"
     }
   ]
 }

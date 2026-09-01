@@ -1,6 +1,6 @@
 {
   "name": "Single Strike Urshifu VMAX",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
     {
       "id": "swsh5-167",
@@ -92,6 +92,32 @@
         "Fighting"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG19",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh9tg-TG29",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "PLANETA Tsuji"
     }
   ]
 }

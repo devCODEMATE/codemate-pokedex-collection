@@ -1,6 +1,6 @@
 {
   "name": "KIYOTAKA OSHIYAMA",
-  "totalCards": 23,
+  "totalCards": 27,
   "cards": [
     {
       "id": "B2a-068",
@@ -194,6 +194,45 @@
       "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
+      "id": "swsh12tg-TG10",
+      "name": "Smeargle",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG10",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "swsh12tg-TG15",
+      "name": "Blaziken VMAX",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG15",
+      "rarity": "Holo Rara VMAX",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "swsh12tg-TG18",
+      "name": "Corviknight V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
       "id": "swsh5-170",
       "name": "Urshifu Golpe Fluido VMAX",
       "set": "swsh5",
@@ -275,6 +314,17 @@
       "id": "swsh9.5tg-TG27",
       "name": "Mostaz Estilo Fluido",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "swsh9tg-TG27",
+      "name": "Mostaz Estilo Fluido",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG27",
       "rarity": "Ultra Rara",

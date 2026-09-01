@@ -1,6 +1,6 @@
 {
   "name": "Octillery",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "me04-017",
@@ -105,6 +105,19 @@
         "Agua"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG03",
+      "name": "Octillery",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG03",
+      "rarity": "Rara",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shinya Komatsu"
     },
     {
       "id": "swshp-SWSH089",

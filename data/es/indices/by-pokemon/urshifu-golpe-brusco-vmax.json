@@ -1,6 +1,6 @@
 {
   "name": "Urshifu Golpe Brusco VMAX",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
     {
       "id": "swsh5-167",
@@ -92,6 +92,32 @@
         "Lucha"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh9tg-TG19",
+      "name": "Urshifu Golpe Brusco VMAX",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG19",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh9tg-TG29",
+      "name": "Urshifu Golpe Brusco VMAX",
+      "set": "swsh9tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG29",
+      "rarity": "Rara Secreta",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "PLANETA Tsuji"
     }
   ]
 }

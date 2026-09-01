@@ -1,6 +1,6 @@
 {
   "name": "Ryuta Fuse",
-  "totalCards": 108,
+  "totalCards": 111,
   "cards": [
     {
       "id": "2024sv-1",
@@ -742,6 +742,19 @@
       "illustrator": "Ryuta Fuse"
     },
     {
+      "id": "swsh10tg-TG22",
+      "name": "Zamazenta V",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG22",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh1-124",
       "name": "Toxicroak",
       "set": "swsh1",
@@ -769,6 +782,28 @@
       "id": "swsh12.5tg-TG25",
       "name": "Judge",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG25",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh12tg-TG24",
+      "name": "Gordie",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Full Art Trainer",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh12tg-TG25",
+      "name": "Judge",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG25",
       "rarity": "Full Art Trainer",

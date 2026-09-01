@@ -1,6 +1,6 @@
 {
   "name": "KIYOTAKA OSHIYAMA",
-  "totalCards": 24,
+  "totalCards": 28,
   "cards": [
     {
       "id": "B1-057",
@@ -207,6 +207,45 @@
       "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
+      "id": "swsh12tg-TG10",
+      "name": "Smeargle",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG10",
+      "rarity": "Holo Rare",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "swsh12tg-TG15",
+      "name": "Blaziken VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "swsh12tg-TG18",
+      "name": "Corviknight V",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG18",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
       "id": "swsh5-170",
       "name": "Rapid Strike Urshifu VMAX",
       "set": "swsh5",
@@ -288,6 +327,17 @@
       "id": "swsh9.5tg-TG27",
       "name": "Rapid Strike Style Mustard",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "swsh9tg-TG27",
+      "name": "Rapid Strike Style Mustard",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG27",
       "rarity": "Ultra Rare",

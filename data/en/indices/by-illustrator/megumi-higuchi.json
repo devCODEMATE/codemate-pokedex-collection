@@ -1,6 +1,6 @@
 {
   "name": "Megumi Higuchi",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "sv02-009",
@@ -162,6 +162,19 @@
       "id": "swsh9.5tg-TG06",
       "name": "Dusknoir",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG06",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Megumi Higuchi"
+    },
+    {
+      "id": "swsh9tg-TG06",
+      "name": "Dusknoir",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG06",
       "rarity": "Rare",

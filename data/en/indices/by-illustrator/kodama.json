@@ -1,6 +1,6 @@
 {
   "name": "kodama",
-  "totalCards": 121,
+  "totalCards": 123,
   "cards": [
     {
       "id": "A1-040",
@@ -1176,6 +1176,19 @@
       "illustrator": "kodama"
     },
     {
+      "id": "swsh11tg-TG21",
+      "name": "Eternatus V",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kodama"
+    },
+    {
       "id": "swsh12.5gg-GG51",
       "name": "Hisuian Samurott V",
       "set": "swsh12.5gg",
@@ -1504,6 +1517,19 @@
       "id": "swsh9.5tg-TG19",
       "name": "Single Strike Urshifu VMAX",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "swsh9tg-TG19",
+      "name": "Single Strike Urshifu VMAX",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG19",
       "rarity": "Ultra Rare",

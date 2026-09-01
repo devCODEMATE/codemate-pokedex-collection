@@ -1,6 +1,6 @@
 {
   "name": "Rayquaza VMAX",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "swsh12.5-101",
@@ -79,6 +79,32 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG20",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "swsh12tg-TG29",
+      "name": "Rayquaza VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG29",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "PLANETA Mochizuki"
     },
     {
       "id": "swsh7-111",

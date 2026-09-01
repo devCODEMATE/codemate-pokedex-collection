@@ -1,6 +1,6 @@
 {
   "name": "Allister",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh10.5tg-TG24",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh10/TG24",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG24",
+      "name": "Allister",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG24",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "swsh4-146",

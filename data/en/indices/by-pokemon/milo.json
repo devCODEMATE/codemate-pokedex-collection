@@ -1,6 +1,6 @@
 {
   "name": "Milo",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh10.5tg-TG27",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/en/swsh/swsh10/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG27",
+      "name": "Milo",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG27",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "swsh2-161",

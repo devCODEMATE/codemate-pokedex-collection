@@ -1,6 +1,6 @@
 {
   "name": "Ryuta Fuse",
-  "totalCards": 102,
+  "totalCards": 105,
   "cards": [
     {
       "id": "2024sv-1",
@@ -664,6 +664,19 @@
       "illustrator": "Ryuta Fuse"
     },
     {
+      "id": "swsh10tg-TG22",
+      "name": "Zamazenta V",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG22",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
       "id": "swsh1-124",
       "name": "Toxicroak",
       "set": "swsh1",
@@ -691,6 +704,28 @@
       "id": "swsh12.5tg-TG25",
       "name": "Juez",
       "set": "swsh12.5tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh12tg-TG24",
+      "name": "Morris",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "swsh12tg-TG25",
+      "name": "Juez",
+      "set": "swsh12tg",
       "setName": "Tempestad Plateada Galería de Entrenador",
       "number": "TG25",
       "rarity": "Entrenador de arte completo",

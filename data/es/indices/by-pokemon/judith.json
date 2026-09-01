@@ -1,6 +1,6 @@
 {
   "name": "Judith",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh10.5tg-TG25",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG25",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG25",
+      "name": "Judith",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "swsh12.5-123",

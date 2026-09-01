@@ -1,6 +1,6 @@
 {
   "name": "Nisota Niso",
-  "totalCards": 50,
+  "totalCards": 51,
   "cards": [
     {
       "id": "A1-121",
@@ -643,6 +643,19 @@
       "id": "swsh11.5tg-TG12",
       "name": "Orbeetle V",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG12",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "swsh11tg-TG12",
+      "name": "Orbeetle V",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG12",
       "rarity": "Ultra Rare",

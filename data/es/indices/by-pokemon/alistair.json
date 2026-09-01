@@ -1,6 +1,6 @@
 {
   "name": "Alistair",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh10.5tg-TG24",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG24",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG24",
+      "name": "Alistair",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG24",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "swsh4-146",

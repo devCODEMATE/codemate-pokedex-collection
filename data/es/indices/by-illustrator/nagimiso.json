@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 172,
+  "totalCards": 176,
   "cards": [
     {
       "id": "2023sv-11",
@@ -1547,6 +1547,17 @@
       "illustrator": "nagimiso"
     },
     {
+      "id": "swsh10tg-TG26",
+      "name": "Mel",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
       "id": "swsh1-110",
       "name": "Sandaconda",
       "set": "swsh1",
@@ -1665,6 +1676,43 @@
       "number": "210",
       "rarity": "Rara Secreta",
       "image": "https://assets.tcgdex.net/es/swsh/swsh1/210",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12tg-TG08",
+      "name": "Passimian",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG08",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12tg-TG14",
+      "name": "Blaziken V",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG14",
+      "rarity": "Holo Rara V",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "swsh12tg-TG28",
+      "name": "Tizonio y Dargo",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
       "types": null,
       "illustrator": "nagimiso"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Yuu Nishida",
-  "totalCards": 79,
+  "totalCards": 81,
   "cards": [
     {
       "id": "A1-132",
@@ -639,6 +639,19 @@
       "illustrator": "Yuu Nishida"
     },
     {
+      "id": "swsh12tg-TG11",
+      "name": "Altaria",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG11",
+      "rarity": "Holo Rara",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Yuu Nishida"
+    },
+    {
       "id": "swsh4.5-3",
       "name": "Celebi",
       "set": "swsh4.5",
@@ -860,6 +873,19 @@
       "id": "swsh9.5tg-TG18",
       "name": "Urshifu Golpe Brusco V",
       "set": "swsh9.5tg",
+      "setName": "Astros Brillantes Galería de Entrenador",
+      "number": "TG18",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Yuu Nishida"
+    },
+    {
+      "id": "swsh9tg-TG18",
+      "name": "Urshifu Golpe Brusco V",
+      "set": "swsh9tg",
       "setName": "Astros Brillantes Galería de Entrenador",
       "number": "TG18",
       "rarity": "Ultra Rara",

@@ -1,6 +1,6 @@
 {
   "name": "Corviknight VMAX",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh12.5tg-TG19",
@@ -27,6 +27,19 @@
         "Metal"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG19",
+      "name": "Corviknight VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG19",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Shigenori Negishi"
     },
     {
       "id": "swsh5-110",

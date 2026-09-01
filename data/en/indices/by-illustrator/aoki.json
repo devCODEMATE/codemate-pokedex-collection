@@ -1,6 +1,6 @@
 {
   "name": "aoki",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A1-093",
@@ -188,6 +188,32 @@
       "id": "swsh10.5tg-TG21",
       "name": "Zacian V",
       "set": "swsh10.5tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG21",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh10tg-TG04",
+      "name": "Frosmoth",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG04",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "swsh10tg-TG21",
+      "name": "Zacian V",
+      "set": "swsh10tg",
       "setName": "Astral Radiance Trainer Gallery",
       "number": "TG21",
       "rarity": "Ultra Rare",

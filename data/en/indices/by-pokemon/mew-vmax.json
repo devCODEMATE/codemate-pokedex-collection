@@ -1,6 +1,6 @@
 {
   "name": "Mew VMAX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh11.5tg-TG30",
@@ -27,6 +27,19 @@
         "Psychic"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG30",
+      "name": "Mew VMAX",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG30",
+      "rarity": "Secret Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "swsh8-114",

@@ -1,6 +1,6 @@
 {
   "name": "You Iribi",
-  "totalCards": 60,
+  "totalCards": 63,
   "cards": [
     {
       "id": "A1-010",
@@ -543,6 +543,19 @@
       "illustrator": "You Iribi"
     },
     {
+      "id": "swsh11tg-TG08",
+      "name": "Hisuian Arcanine",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG08",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
       "id": "swsh12.5gg-GG21",
       "name": "Hisuian Goodra",
       "set": "swsh12.5gg",
@@ -559,6 +572,19 @@
       "id": "swsh12.5tg-TG22",
       "name": "Blissey V",
       "set": "swsh12.5tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG22",
+      "rarity": "Holo Rare V",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh12tg-TG22",
+      "name": "Blissey V",
+      "set": "swsh12tg",
       "setName": "Silver Tempest Trainer Gallery",
       "number": "TG22",
       "rarity": "Holo Rare V",
@@ -637,6 +663,19 @@
       "id": "swsh9.5tg-TG01",
       "name": "Flareon",
       "set": "swsh9.5tg",
+      "setName": "Brilliant Stars Trainer Gallery",
+      "number": "TG01",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "swsh9tg-TG01",
+      "name": "Flareon",
+      "set": "swsh9tg",
       "setName": "Brilliant Stars Trainer Gallery",
       "number": "TG01",
       "rarity": "Rare",

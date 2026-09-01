@@ -1,6 +1,6 @@
 {
   "name": "Juez",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "me03-076",
@@ -100,6 +100,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG25",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG25",
+      "name": "Juez",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG25",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "Ryuta Fuse"
     },
     {
       "id": "swsh8-235",

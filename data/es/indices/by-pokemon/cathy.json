@@ -1,6 +1,6 @@
 {
   "name": "Cathy",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "swsh11.5tg-TG27",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh11/TG27",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG27",
+      "name": "Cathy",
+      "set": "swsh11tg",
+      "setName": "Origen Perdido Galería de Entrenador",
+      "number": "TG27",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "saino misaki"
     },
     {
       "id": "swsh12.5-136",

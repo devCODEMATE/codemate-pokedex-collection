@@ -1,6 +1,6 @@
 {
   "name": "Nerio",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh10.5tg-TG28",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG28",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG28",
+      "name": "Nerio",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG28",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "GOSSAN"
     },
     {
       "id": "swsh3.5-58",

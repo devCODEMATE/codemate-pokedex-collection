@@ -1,6 +1,6 @@
 {
   "name": "Tomomi Kaneko",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "me03-044",
@@ -56,6 +56,19 @@
       "id": "swsh11.5tg-TG07",
       "name": "Banette",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG07",
+      "rarity": "Rare",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Tomomi Kaneko"
+    },
+    {
+      "id": "swsh11tg-TG07",
+      "name": "Banette",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG07",
       "rarity": "Rare",

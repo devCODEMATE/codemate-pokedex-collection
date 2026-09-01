@@ -1,6 +1,6 @@
 {
   "name": "Mel",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "swsh10.5tg-TG26",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh10/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG26",
+      "name": "Mel",
+      "set": "swsh10tg",
+      "setName": "Resplandor Astral Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Ultra Rara",
+      "image": null,
+      "types": null,
+      "illustrator": "nagimiso"
     },
     {
       "id": "swsh12.5-GG64",

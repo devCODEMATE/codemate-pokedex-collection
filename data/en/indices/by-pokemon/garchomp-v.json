@@ -1,6 +1,6 @@
 {
   "name": "Garchomp V",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh10.5tg-TG23",
@@ -53,6 +53,19 @@
         "Dragon"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh10tg-TG23",
+      "name": "Garchomp V",
+      "set": "swsh10tg",
+      "setName": "Astral Radiance Trainer Gallery",
+      "number": "TG23",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Taira Akitsu"
     }
   ]
 }

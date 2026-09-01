@@ -1,6 +1,6 @@
 {
   "name": "Ryota Murayama",
-  "totalCards": 66,
+  "totalCards": 67,
   "cards": [
     {
       "id": "2023sv-14",
@@ -522,6 +522,19 @@
       "id": "swsh11.5tg-TG16",
       "name": "Pikachu V",
       "set": "swsh11.5tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG16",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
+      "id": "swsh11tg-TG16",
+      "name": "Pikachu V",
+      "set": "swsh11tg",
       "setName": "Lost Origin Trainer Gallery",
       "number": "TG16",
       "rarity": "Ultra Rare",

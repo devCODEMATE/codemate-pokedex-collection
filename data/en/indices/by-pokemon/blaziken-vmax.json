@@ -1,6 +1,6 @@
 {
   "name": "Blaziken VMAX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "swsh12.5tg-TG15",
@@ -27,6 +27,19 @@
         "Fire"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG15",
+      "name": "Blaziken VMAX",
+      "set": "swsh12tg",
+      "setName": "Silver Tempest Trainer Gallery",
+      "number": "TG15",
+      "rarity": "Holo Rare VMAX",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
     },
     {
       "id": "swsh6-200",

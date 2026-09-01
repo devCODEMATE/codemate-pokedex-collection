@@ -1,6 +1,6 @@
 {
   "name": "Orbeetle VMAX",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "swsh11.5tg-TG13",
@@ -27,6 +27,19 @@
         "Grass"
       ],
       "illustrator": null
+    },
+    {
+      "id": "swsh11tg-TG13",
+      "name": "Orbeetle VMAX",
+      "set": "swsh11tg",
+      "setName": "Lost Origin Trainer Gallery",
+      "number": "TG13",
+      "rarity": "Ultra Rare",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Teeziro"
     },
     {
       "id": "swsh4-186",

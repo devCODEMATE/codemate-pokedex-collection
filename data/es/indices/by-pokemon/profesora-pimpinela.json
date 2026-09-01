@@ -1,6 +1,6 @@
 {
   "name": "Profesora Pimpinela",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "swsh12.5tg-TG26",
@@ -23,6 +23,17 @@
       "image": "https://assets.tcgdex.net/es/swsh/swsh12/TG26",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "swsh12tg-TG26",
+      "name": "Profesora Pimpinela",
+      "set": "swsh12tg",
+      "setName": "Tempestad Plateada Galería de Entrenador",
+      "number": "TG26",
+      "rarity": "Entrenador de arte completo",
+      "image": null,
+      "types": null,
+      "illustrator": "kirisAki"
     },
     {
       "id": "swshp-SWSH167",

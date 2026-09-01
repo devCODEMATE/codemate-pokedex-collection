@@ -29,9 +29,9 @@
     },
     "releaseDate": "1999-01-09",
     "cardCount": {
-      "firstEd": 104,
+      "firstEd": 103,
       "holo": 64,
-      "normal": 346,
+      "normal": 351,
       "official": 102,
       "reverse": 0,
       "total": 102
@@ -200,7 +200,7 @@
     },
     "releaseDate": "2000-10-16",
     "cardCount": {
-      "firstEd": 132,
+      "firstEd": 130,
       "holo": 42,
       "normal": 226,
       "official": 132,
@@ -318,7 +318,7 @@
       "holo": 19,
       "normal": 94,
       "official": 110,
-      "reverse": 111,
+      "reverse": 115,
       "total": 110
     }
   },
@@ -354,9 +354,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 32,
-      "normal": 143,
+      "normal": 144,
       "official": 165,
-      "reverse": 165,
+      "reverse": 168,
       "total": 165
     }
   },
@@ -392,10 +392,10 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 35,
-      "normal": 156,
+      "normal": 157,
       "official": 147,
-      "reverse": 150,
-      "total": 185
+      "reverse": 156,
+      "total": 186
     }
   },
   {
@@ -410,7 +410,7 @@
     "releaseDate": "2003-05-12",
     "cardCount": {
       "firstEd": 0,
-      "holo": 38,
+      "holo": 42,
       "normal": 151,
       "official": 144,
       "reverse": 150,
@@ -429,8 +429,8 @@
     "releaseDate": "2003-07-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 28,
-      "normal": 141,
+      "holo": 30,
+      "normal": 156,
       "official": 109,
       "reverse": 103,
       "total": 109
@@ -448,8 +448,8 @@
     "releaseDate": "2003-09-18",
     "cardCount": {
       "firstEd": 0,
-      "holo": 24,
-      "normal": 109,
+      "holo": 26,
+      "normal": 111,
       "official": 100,
       "reverse": 93,
       "total": 100
@@ -467,10 +467,10 @@
     "releaseDate": "2003-10-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 25,
+      "normal": 46,
       "official": 40,
-      "reverse": 0,
+      "reverse": 3,
       "total": 40
     }
   },
@@ -486,10 +486,10 @@
     "releaseDate": "2003-11-24",
     "cardCount": {
       "firstEd": 0,
-      "holo": 27,
-      "normal": 1,
+      "holo": 31,
+      "normal": 81,
       "official": 97,
-      "reverse": 12,
+      "reverse": 88,
       "total": 100
     }
   },
@@ -506,7 +506,7 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 27,
-      "normal": 90,
+      "normal": 91,
       "official": 95,
       "reverse": 88,
       "total": 97
@@ -524,49 +524,11 @@
     "releaseDate": "2004-06-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 122,
-      "normal": 108,
+      "holo": 25,
+      "normal": 118,
       "official": 101,
-      "reverse": 1,
+      "reverse": 92,
       "total": 102
-    }
-  },
-  {
-    "id": "tk-ex-latia",
-    "name": "EX trainer Kit (Latias)",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latia/symbol",
-    "serie": {
-      "id": "tk",
-      "name": "Trainer kits"
-    },
-    "releaseDate": "2004-07-01",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 10,
-      "reverse": 0,
-      "total": 10
-    }
-  },
-  {
-    "id": "tk-ex-latio",
-    "name": "EX trainer Kit (Latios)",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latio/symbol",
-    "serie": {
-      "id": "tk",
-      "name": "Trainer kits"
-    },
-    "releaseDate": "2004-07-01",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 10,
-      "reverse": 0,
-      "total": 10
     }
   },
   {
@@ -589,22 +551,41 @@
     }
   },
   {
-    "id": "pop1",
-    "name": "POP Series 1",
-    "logo": "https://assets.tcgdex.net/en/pop/pop1/logo",
-    "symbol": "https://assets.tcgdex.net/univ/pop/pop1/symbol",
+    "id": "tk-ex-latia",
+    "name": "EX trainer Kit (Latias)",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latia/symbol",
     "serie": {
-      "id": "pop",
-      "name": "POP"
+      "id": "tk",
+      "name": "Trainer kits"
     },
-    "releaseDate": "2004-09-01",
+    "releaseDate": "2004-07-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 17,
+      "holo": 1,
+      "normal": 9,
+      "official": 10,
       "reverse": 0,
-      "total": 17
+      "total": 10
+    }
+  },
+  {
+    "id": "tk-ex-latio",
+    "name": "EX trainer Kit (Latios)",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latio/symbol",
+    "serie": {
+      "id": "tk",
+      "name": "Trainer kits"
+    },
+    "releaseDate": "2004-07-01",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 1,
+      "normal": 9,
+      "official": 10,
+      "reverse": 0,
+      "total": 10
     }
   },
   {
@@ -619,11 +600,30 @@
     "releaseDate": "2004-09-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 138,
+      "holo": 37,
       "normal": 113,
       "official": 112,
-      "reverse": 0,
+      "reverse": 102,
       "total": 116
+    }
+  },
+  {
+    "id": "pop1",
+    "name": "POP Series 1",
+    "logo": "https://assets.tcgdex.net/en/pop/pop1/logo",
+    "symbol": "https://assets.tcgdex.net/univ/pop/pop1/symbol",
+    "serie": {
+      "id": "pop",
+      "name": "POP"
+    },
+    "releaseDate": "2004-09-01",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 7,
+      "normal": 17,
+      "official": 17,
+      "reverse": 0,
+      "total": 17
     }
   },
   {
@@ -638,10 +638,10 @@
     "releaseDate": "2004-11-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 127,
+      "holo": 32,
       "normal": 111,
       "official": 109,
-      "reverse": 0,
+      "reverse": 95,
       "total": 111
     }
   },
@@ -657,10 +657,10 @@
     "releaseDate": "2005-02-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 128,
-      "normal": 108,
+      "holo": 33,
+      "normal": 109,
       "official": 107,
-      "reverse": 0,
+      "reverse": 95,
       "total": 108
     }
   },
@@ -676,10 +676,10 @@
     "releaseDate": "2005-05-09",
     "cardCount": {
       "firstEd": 0,
-      "holo": 124,
-      "normal": 104,
+      "holo": 36,
+      "normal": 103,
       "official": 106,
-      "reverse": 0,
+      "reverse": 89,
       "total": 107
     }
   },
@@ -695,8 +695,8 @@
     "releaseDate": "2005-08-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 6,
-      "normal": 8,
+      "holo": 7,
+      "normal": 17,
       "official": 17,
       "reverse": 0,
       "total": 17
@@ -714,10 +714,10 @@
     "releaseDate": "2005-08-22",
     "cardCount": {
       "firstEd": 0,
-      "holo": 62,
-      "normal": 182,
+      "holo": 43,
+      "normal": 101,
       "official": 115,
-      "reverse": 0,
+      "reverse": 100,
       "total": 117
     }
   },
@@ -790,8 +790,8 @@
     "releaseDate": "2006-03-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 11,
       "official": 12,
       "reverse": 0,
       "total": 12
@@ -809,8 +809,8 @@
     "releaseDate": "2006-03-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 11,
       "official": 12,
       "reverse": 0,
       "total": 12
@@ -828,8 +828,8 @@
     "releaseDate": "2006-04-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 6,
-      "normal": 4,
+      "holo": 7,
+      "normal": 17,
       "official": 17,
       "reverse": 0,
       "total": 17
@@ -866,8 +866,8 @@
     "releaseDate": "2006-08-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 6,
-      "normal": 8,
+      "holo": 7,
+      "normal": 17,
       "official": 17,
       "reverse": 0,
       "total": 17
@@ -942,8 +942,8 @@
     "releaseDate": "2007-03-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 5,
-      "normal": 11,
+      "holo": 7,
+      "normal": 17,
       "official": 17,
       "reverse": 0,
       "total": 17
@@ -1018,8 +1018,8 @@
     "releaseDate": "2007-09-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 10,
       "official": 11,
       "reverse": 0,
       "total": 11
@@ -1037,8 +1037,8 @@
     "releaseDate": "2007-09-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 11,
       "official": 12,
       "reverse": 0,
       "total": 12
@@ -1056,8 +1056,8 @@
     "releaseDate": "2007-09-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 7,
-      "normal": 7,
+      "holo": 8,
+      "normal": 18,
       "official": 17,
       "reverse": 0,
       "total": 17
@@ -1113,8 +1113,8 @@
     "releaseDate": "2008-03-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 6,
-      "normal": 16,
+      "holo": 7,
+      "normal": 21,
       "official": 17,
       "reverse": 0,
       "total": 17
@@ -1227,8 +1227,8 @@
     "releaseDate": "2009-03-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 3,
-      "normal": 14,
+      "holo": 4,
+      "normal": 18,
       "official": 17,
       "reverse": 1,
       "total": 17
@@ -1247,9 +1247,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 35,
-      "normal": 119,
+      "normal": 116,
       "official": 111,
-      "reverse": 119,
+      "reverse": 116,
       "total": 120
     }
   },
@@ -1265,10 +1265,10 @@
     "releaseDate": "2009-08-19",
     "cardCount": {
       "firstEd": 0,
-      "holo": 143,
-      "normal": 23,
+      "holo": 31,
+      "normal": 134,
       "official": 147,
-      "reverse": 153,
+      "reverse": 154,
       "total": 153
     }
   },
@@ -1322,10 +1322,10 @@
     "releaseDate": "2010-02-10",
     "cardCount": {
       "firstEd": 0,
-      "holo": 37,
-      "normal": 150,
+      "holo": 38,
+      "normal": 156,
       "official": 123,
-      "reverse": 115,
+      "reverse": 113,
       "total": 124
     }
   },
@@ -1360,8 +1360,8 @@
     "releaseDate": "2010-05-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 29,
       "official": 30,
       "reverse": 0,
       "total": 30
@@ -1379,8 +1379,8 @@
     "releaseDate": "2010-05-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 28,
       "official": 30,
       "reverse": 0,
       "total": 30
@@ -1398,8 +1398,8 @@
     "releaseDate": "2010-05-12",
     "cardCount": {
       "firstEd": 0,
-      "holo": 36,
-      "normal": 97,
+      "holo": 34,
+      "normal": 101,
       "official": 95,
       "reverse": 95,
       "total": 96
@@ -1417,10 +1417,10 @@
     "releaseDate": "2010-08-18",
     "cardCount": {
       "firstEd": 0,
-      "holo": 26,
-      "normal": 82,
+      "holo": 23,
+      "normal": 83,
       "official": 90,
-      "reverse": 83,
+      "reverse": 82,
       "total": 91
     }
   },
@@ -1436,10 +1436,10 @@
     "releaseDate": "2010-11-03",
     "cardCount": {
       "firstEd": 0,
-      "holo": 24,
-      "normal": 77,
+      "holo": 31,
+      "normal": 103,
       "official": 102,
-      "reverse": 81,
+      "reverse": 93,
       "total": 103
     }
   },
@@ -1455,10 +1455,10 @@
     "releaseDate": "2011-02-09",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 42,
+      "normal": 68,
       "official": 95,
-      "reverse": 0,
+      "reverse": 88,
       "total": 106
     }
   },
@@ -1539,25 +1539,6 @@
     }
   },
   {
-    "id": "tk-bw-z",
-    "name": "BW trainer Kit (Zoroark)",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "tk",
-      "name": "Trainer kits"
-    },
-    "releaseDate": "2011-09-01",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 30,
-      "reverse": 0,
-      "total": 30
-    }
-  },
-  {
     "id": "tk-bw-e",
     "name": "BW trainer Kit (Excadrill)",
     "logo": null,
@@ -1569,8 +1550,27 @@
     "releaseDate": "2011-09-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 29,
+      "official": 30,
+      "reverse": 0,
+      "total": 30
+    }
+  },
+  {
+    "id": "tk-bw-z",
+    "name": "BW trainer Kit (Zoroark)",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "tk",
+      "name": "Trainer kits"
+    },
+    "releaseDate": "2011-09-01",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 1,
+      "normal": 29,
       "official": 30,
       "reverse": 0,
       "total": 30
@@ -1786,25 +1786,6 @@
     }
   },
   {
-    "id": "rc",
-    "name": "Radiant Collection",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "bw",
-      "name": "Black & White"
-    },
-    "releaseDate": "2013-11-06",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 25,
-      "reverse": 0,
-      "total": 25
-    }
-  },
-  {
     "id": "bw11",
     "name": "Legendary Treasures",
     "logo": "https://assets.tcgdex.net/en/bw/bw11/logo",
@@ -1821,6 +1802,25 @@
       "official": 113,
       "reverse": 0,
       "total": 140
+    }
+  },
+  {
+    "id": "rc",
+    "name": "Radiant Collection",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "bw",
+      "name": "Black & White"
+    },
+    "releaseDate": "2013-11-06",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 25,
+      "reverse": 0,
+      "total": 25
     }
   },
   {
@@ -1843,25 +1843,6 @@
     }
   },
   {
-    "id": "xya",
-    "name": "Yellow A Alternate",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "xy",
-      "name": "XY"
-    },
-    "releaseDate": "2014-02-05",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 6,
-      "reverse": 0,
-      "total": 6
-    }
-  },
-  {
     "id": "xy1",
     "name": "XY",
     "logo": "https://assets.tcgdex.net/en/xy/xy1/logo",
@@ -1878,6 +1859,25 @@
       "official": 146,
       "reverse": 0,
       "total": 146
+    }
+  },
+  {
+    "id": "xya",
+    "name": "Yellow A Alternate",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "xy",
+      "name": "XY"
+    },
+    "releaseDate": "2014-02-05",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 6,
+      "reverse": 0,
+      "total": 6
     }
   },
   {
@@ -1976,10 +1976,10 @@
     }
   },
   {
-    "id": "tk-xy-b",
-    "name": "XY trainer Kit (Bisharp)",
+    "id": "tk-xy-w",
+    "name": "XY trainer Kit (Wigglytuff)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-b/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -1995,10 +1995,10 @@
     }
   },
   {
-    "id": "tk-xy-w",
-    "name": "XY trainer Kit (Wigglytuff)",
+    "id": "tk-xy-b",
+    "name": "XY trainer Kit (Bisharp)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-b/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -2348,8 +2348,8 @@
     "releaseDate": "2017-02-03",
     "cardCount": {
       "firstEd": 0,
-      "holo": 2,
-      "normal": 2,
+      "holo": 72,
+      "normal": 176,
       "official": 248,
       "reverse": 0,
       "total": 248
@@ -2375,25 +2375,6 @@
     }
   },
   {
-    "id": "tk-sm-r",
-    "name": "SM trainer Kit (Alolan Raichu)",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-r/symbol",
-    "serie": {
-      "id": "tk",
-      "name": "Trainer kits"
-    },
-    "releaseDate": "2017-04-21",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 30,
-      "reverse": 0,
-      "total": 30
-    }
-  },
-  {
     "id": "tk-sm-l",
     "name": "SM trainer Kit (Lycanroc)",
     "logo": null,
@@ -2405,8 +2386,27 @@
     "releaseDate": "2017-04-21",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 17,
+      "official": 30,
+      "reverse": 0,
+      "total": 30
+    }
+  },
+  {
+    "id": "tk-sm-r",
+    "name": "SM trainer Kit (Alolan Raichu)",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-r/symbol",
+    "serie": {
+      "id": "tk",
+      "name": "Trainer kits"
+    },
+    "releaseDate": "2017-04-21",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 1,
+      "normal": 29,
       "official": 30,
       "reverse": 0,
       "total": 30
@@ -2539,9 +2539,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
-      "normal": 0,
+      "normal": 1,
       "official": 131,
-      "reverse": 0,
+      "reverse": 1,
       "total": 146
     }
   },
@@ -2634,9 +2634,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
-      "normal": 0,
+      "normal": 1,
       "official": 181,
-      "reverse": 0,
+      "reverse": 1,
       "total": 196
     }
   },
@@ -2786,7 +2786,7 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 140,
-      "normal": 0,
+      "normal": 3,
       "official": 307,
       "reverse": 0,
       "total": 307
@@ -2926,25 +2926,6 @@
     }
   },
   {
-    "id": "swsh4.5sv",
-    "name": "Shining Fates Shiny Vault",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "swsh",
-      "name": "Sword & Shield"
-    },
-    "releaseDate": "2021-02-19",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 122,
-      "normal": 0,
-      "official": 122,
-      "reverse": 0,
-      "total": 122
-    }
-  },
-  {
     "id": "swsh4.5",
     "name": "Shining Fates",
     "logo": "https://assets.tcgdex.net/en/swsh/swsh4.5/logo",
@@ -2961,6 +2942,25 @@
       "official": 72,
       "reverse": 46,
       "total": 73
+    }
+  },
+  {
+    "id": "swsh4.5sv",
+    "name": "Shining Fates Shiny Vault",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "swsh",
+      "name": "Sword & Shield"
+    },
+    "releaseDate": "2021-02-19",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 122,
+      "normal": 0,
+      "official": 122,
+      "reverse": 0,
+      "total": 122
     }
   },
   {
@@ -3021,10 +3021,10 @@
     }
   },
   {
-    "id": "cel25cc",
-    "name": "Celebrations Classic Collection",
-    "logo": null,
-    "symbol": null,
+    "id": "cel25",
+    "name": "Celebrations",
+    "logo": "https://assets.tcgdex.net/en/swsh/cel25/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
     "serie": {
       "id": "swsh",
       "name": "Sword & Shield"
@@ -3040,10 +3040,10 @@
     }
   },
   {
-    "id": "cel25",
-    "name": "Celebrations",
-    "logo": "https://assets.tcgdex.net/en/swsh/cel25/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
+    "id": "cel25cc",
+    "name": "Celebrations Classic Collection",
+    "logo": null,
+    "symbol": null,
     "serie": {
       "id": "swsh",
       "name": "Sword & Shield"
@@ -3097,7 +3097,7 @@
     }
   },
   {
-    "id": "swsh9.5tg",
+    "id": "swsh9tg",
     "name": "Brilliant Stars Trainer Gallery",
     "logo": null,
     "symbol": null,
@@ -3112,25 +3112,6 @@
       "normal": 0,
       "official": 30,
       "reverse": 2,
-      "total": 30
-    }
-  },
-  {
-    "id": "swsh10.5tg",
-    "name": "Astral Radiance Trainer Gallery",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "swsh",
-      "name": "Sword & Shield"
-    },
-    "releaseDate": "2022-05-27",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 32,
-      "normal": 0,
-      "official": 30,
-      "reverse": 0,
       "total": 30
     }
   },
@@ -3154,6 +3135,25 @@
     }
   },
   {
+    "id": "swsh10tg",
+    "name": "Astral Radiance Trainer Gallery",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "swsh",
+      "name": "Sword & Shield"
+    },
+    "releaseDate": "2022-05-27",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 32,
+      "normal": 0,
+      "official": 30,
+      "reverse": 0,
+      "total": 30
+    }
+  },
+  {
     "id": "swsh10.5",
     "name": "Pokémon GO",
     "logo": "https://assets.tcgdex.net/en/swsh/swsh10.5/logo",
@@ -3165,10 +3165,10 @@
     "releaseDate": "2022-07-01",
     "cardCount": {
       "firstEd": 0,
-      "holo": 46,
-      "normal": 42,
+      "holo": 49,
+      "normal": 46,
       "official": 78,
-      "reverse": 57,
+      "reverse": 60,
       "total": 88
     }
   },
@@ -3211,7 +3211,7 @@
     }
   },
   {
-    "id": "swsh11.5tg",
+    "id": "swsh11tg",
     "name": "Lost Origin Trainer Gallery",
     "logo": null,
     "symbol": null,
@@ -3220,25 +3220,6 @@
       "name": "Sword & Shield"
     },
     "releaseDate": "2022-09-09",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 30,
-      "normal": 0,
-      "official": 30,
-      "reverse": 0,
-      "total": 30
-    }
-  },
-  {
-    "id": "swsh12.5tg",
-    "name": "Silver Tempest Trainer Gallery",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "swsh",
-      "name": "Sword & Shield"
-    },
-    "releaseDate": "2022-11-11",
     "cardCount": {
       "firstEd": 0,
       "holo": 30,
@@ -3268,22 +3249,22 @@
     }
   },
   {
-    "id": "swsh12.5",
-    "name": "Crown Zenith",
-    "logo": "https://assets.tcgdex.net/en/swsh/swsh12.5/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh12.5/symbol",
+    "id": "swsh12tg",
+    "name": "Silver Tempest Trainer Gallery",
+    "logo": null,
+    "symbol": null,
     "serie": {
       "id": "swsh",
       "name": "Sword & Shield"
     },
-    "releaseDate": "2023-01-20",
+    "releaseDate": "2022-11-11",
     "cardCount": {
       "firstEd": 0,
-      "holo": 69,
-      "normal": 93,
-      "official": 159,
-      "reverse": 112,
-      "total": 160
+      "holo": 30,
+      "normal": 0,
+      "official": 30,
+      "reverse": 0,
+      "total": 30
     }
   },
   {
@@ -3303,6 +3284,44 @@
       "official": 70,
       "reverse": 0,
       "total": 70
+    }
+  },
+  {
+    "id": "swsh12.5",
+    "name": "Crown Zenith",
+    "logo": "https://assets.tcgdex.net/en/swsh/swsh12.5/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh12.5/symbol",
+    "serie": {
+      "id": "swsh",
+      "name": "Sword & Shield"
+    },
+    "releaseDate": "2023-01-20",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 69,
+      "normal": 93,
+      "official": 159,
+      "reverse": 112,
+      "total": 160
+    }
+  },
+  {
+    "id": "sv01",
+    "name": "Scarlet & Violet",
+    "logo": "https://assets.tcgdex.net/en/sv/sv01/logo",
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv01/symbol",
+    "serie": {
+      "id": "sv",
+      "name": "Scarlet & Violet"
+    },
+    "releaseDate": "2023-03-31",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 93,
+      "normal": 165,
+      "official": 198,
+      "reverse": 186,
+      "total": 258
     }
   },
   {
@@ -3341,25 +3360,6 @@
       "official": 24,
       "reverse": 72,
       "total": 24
-    }
-  },
-  {
-    "id": "sv01",
-    "name": "Scarlet & Violet",
-    "logo": "https://assets.tcgdex.net/en/sv/sv01/logo",
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv01/symbol",
-    "serie": {
-      "id": "sv",
-      "name": "Scarlet & Violet"
-    },
-    "releaseDate": "2023-03-31",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 93,
-      "normal": 165,
-      "official": 198,
-      "reverse": 186,
-      "total": 258
     }
   },
   {
@@ -3412,8 +3412,8 @@
     "releaseDate": "2023-08-11",
     "cardCount": {
       "firstEd": 0,
-      "holo": 79,
-      "normal": 170,
+      "holo": 93,
+      "normal": 184,
       "official": 197,
       "reverse": 179,
       "total": 230
@@ -3572,25 +3572,6 @@
     }
   },
   {
-    "id": "P-A",
-    "name": "Promos-A",
-    "logo": "https://assets.tcgdex.net/en/tcgp/P-A/logo",
-    "symbol": null,
-    "serie": {
-      "id": "tcgp",
-      "name": "Pokémon TCG Pocket"
-    },
-    "releaseDate": "2024-10-30",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 0,
-      "reverse": 0,
-      "total": 100
-    }
-  },
-  {
     "id": "A1",
     "name": "Genetic Apex",
     "logo": "https://assets.tcgdex.net/en/tcgp/A1/logo",
@@ -3607,6 +3588,25 @@
       "official": 226,
       "reverse": 0,
       "total": 286
+    }
+  },
+  {
+    "id": "P-A",
+    "name": "Promos-A",
+    "logo": "https://assets.tcgdex.net/en/tcgp/P-A/logo",
+    "symbol": null,
+    "serie": {
+      "id": "tcgp",
+      "name": "Pokémon TCG Pocket"
+    },
+    "releaseDate": "2024-10-30",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 0,
+      "reverse": 0,
+      "total": 100
     }
   },
   {
@@ -3963,11 +3963,11 @@
     "releaseDate": "2025-09-26",
     "cardCount": {
       "firstEd": 0,
-      "holo": 88,
-      "normal": 0,
+      "holo": 113,
+      "normal": 1,
       "official": 0,
       "reverse": 0,
-      "total": 60
+      "total": 89
     }
   },
   {
@@ -4001,8 +4001,8 @@
     "releaseDate": "2025-11-14",
     "cardCount": {
       "firstEd": 0,
-      "holo": 60,
-      "normal": 79,
+      "holo": 68,
+      "normal": 78,
       "official": 94,
       "reverse": 84,
       "total": 130
@@ -4058,10 +4058,10 @@
     "releaseDate": "2026-01-30",
     "cardCount": {
       "firstEd": 0,
-      "holo": 142,
-      "normal": 153,
+      "holo": 154,
+      "normal": 156,
       "official": 217,
-      "reverse": 318,
+      "reverse": 319,
       "total": 295
     }
   },
@@ -4096,8 +4096,8 @@
     "releaseDate": "2026-03-27",
     "cardCount": {
       "firstEd": 0,
-      "holo": 64,
-      "normal": 88,
+      "holo": 71,
+      "normal": 87,
       "official": 88,
       "reverse": 79,
       "total": 124
@@ -4115,10 +4115,10 @@
     "releaseDate": "2026-05-22",
     "cardCount": {
       "firstEd": 0,
-      "holo": 58,
-      "normal": 68,
+      "holo": 62,
+      "normal": 69,
       "official": 86,
-      "reverse": 0,
+      "reverse": 76,
       "total": 122
     }
   },
@@ -4134,10 +4134,10 @@
     "releaseDate": "2026-07-17",
     "cardCount": {
       "firstEd": 0,
-      "holo": 53,
-      "normal": 67,
+      "holo": 58,
+      "normal": 68,
       "official": 84,
-      "reverse": 67,
+      "reverse": 74,
       "total": 120
     }
   }
