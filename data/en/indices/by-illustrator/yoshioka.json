@@ -1,7 +1,20 @@
 {
   "name": "Yoshioka",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-075",
+      "name": "Chandelure",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "075",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/075",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yoshioka"
+    },
     {
       "id": "A1a-006",
       "name": "Serperior",

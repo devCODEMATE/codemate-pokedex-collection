@@ -1,7 +1,20 @@
 {
   "name": "Susumu Maeya",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
+    {
+      "id": "30th-035",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "035",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/035",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Susumu Maeya"
+    },
     {
       "id": "A2b-070",
       "name": "Pokémon Center Lady",

@@ -1,7 +1,20 @@
 {
   "name": "Cresselia",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-074",
+      "name": "Cresselia",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "074",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/074",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
     {
       "id": "A2-079",
       "name": "Cresselia",

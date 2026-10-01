@@ -1,7 +1,33 @@
 {
   "name": "danciao",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
+    {
+      "id": "30th-024",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "024",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/024",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "30th-065",
+      "name": "Mew",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "065",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/065",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "danciao"
+    },
     {
       "id": "A1a-084",
       "name": "Aerodactyl ex",

@@ -1,7 +1,20 @@
 {
   "name": "Zorua",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
+    {
+      "id": "30th-095",
+      "name": "Zorua",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "095",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/095",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Atsuya Uki"
+    },
     {
       "id": "bw1-70",
       "name": "Zorua",

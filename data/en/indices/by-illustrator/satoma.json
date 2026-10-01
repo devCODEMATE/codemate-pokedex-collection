@@ -1,7 +1,20 @@
 {
   "name": "satoma",
-  "totalCards": 26,
+  "totalCards": 27,
   "cards": [
+    {
+      "id": "30th-025",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "025",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/025",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "satoma"
+    },
     {
       "id": "me01-020",
       "name": "Ninetales",

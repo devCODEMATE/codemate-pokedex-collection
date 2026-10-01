@@ -1,7 +1,20 @@
 {
   "name": "Zacian",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "30th-106",
+      "name": "Zacian",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "106",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/106",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
     {
       "id": "me02-045",
       "name": "Zacian",

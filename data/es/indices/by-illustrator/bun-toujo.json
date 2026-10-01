@@ -1,7 +1,33 @@
 {
   "name": "Bun Toujo",
-  "totalCards": 14,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-057",
+      "name": "Zeraora",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "057",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/057",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "id": "30th-080",
+      "name": "Lunala",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "080",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/080",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Bun Toujo"
+    },
     {
       "id": "me01-056",
       "name": "Alakazam",

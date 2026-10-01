@@ -1,7 +1,33 @@
 {
   "name": "Meowth de Alola",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-089",
+      "name": "Meowth de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "089",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/089",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Natsumi Yoshida"
+    },
+    {
+      "id": "30th-139",
+      "name": "Meowth de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "139",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/139",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "OKUBO"
+    },
     {
       "id": "sm12-128",
       "name": "Meowth de Alola",

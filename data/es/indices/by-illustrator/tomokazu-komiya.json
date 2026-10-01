@@ -1,6 +1,6 @@
 {
   "name": "Tomokazu Komiya",
-  "totalCards": 122,
+  "totalCards": 123,
   "cards": [
     {
       "id": "2022swsh-14",
@@ -12,6 +12,19 @@
       "image": null,
       "types": [
         "Incolora"
+      ],
+      "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "30th-032",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "032",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/032",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Tomokazu Komiya"
     },

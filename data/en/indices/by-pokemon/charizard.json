@@ -1,6 +1,6 @@
 {
   "name": "Charizard",
-  "totalCards": 35,
+  "totalCards": 36,
   "cards": [
     {
       "id": "2024sv-1",
@@ -14,6 +14,19 @@
         "Fire"
       ],
       "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "30th-c-001",
+      "name": "Charizard",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "001",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "A1-035",

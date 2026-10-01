@@ -1,7 +1,20 @@
 {
   "name": "Keisuke Azuma",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "30th-092",
+      "name": "Umbreon ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "092",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/092",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
     {
       "id": "me04-015",
       "name": "Mega-Pyroar ex",

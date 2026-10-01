@@ -1,6 +1,6 @@
 {
   "name": "Meowth",
-  "totalCards": 41,
+  "totalCards": 43,
   "cards": [
     {
       "id": "2016xy-11",
@@ -12,6 +12,32 @@
       "image": null,
       "types": null,
       "illustrator": "Kanako Eo"
+    },
+    {
+      "id": "30th-113",
+      "name": "Meowth",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "113",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/113",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "MINAMINAMI Take"
+    },
+    {
+      "id": "30th-144",
+      "name": "Meowth",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "144",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/144",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "OKUBO"
     },
     {
       "id": "A1-196",

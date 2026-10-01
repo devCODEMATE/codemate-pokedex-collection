@@ -1,7 +1,20 @@
 {
   "name": "Haru Akasaka",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
+    {
+      "id": "30th-059",
+      "name": "Toxtricity",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "059",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/059",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
     {
       "id": "A1-234",
       "name": "Lapras",

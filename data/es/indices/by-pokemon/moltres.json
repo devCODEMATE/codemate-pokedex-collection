@@ -1,7 +1,33 @@
 {
   "name": "Moltres",
-  "totalCards": 11,
+  "totalCards": 13,
   "cards": [
+    {
+      "id": "30th-011",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "011",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/011",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-130",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "130",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/130",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "mashu"
+    },
     {
       "id": "A1-046",
       "name": "Moltres",

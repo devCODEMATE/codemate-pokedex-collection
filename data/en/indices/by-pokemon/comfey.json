@@ -1,7 +1,20 @@
 {
   "name": "Comfey",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "30th-077",
+      "name": "Comfey",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "077",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/077",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "sui"
+    },
     {
       "id": "A3-080",
       "name": "Comfey",

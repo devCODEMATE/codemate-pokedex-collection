@@ -1,7 +1,20 @@
 {
   "name": "GIDORA",
-  "totalCards": 81,
+  "totalCards": 82,
   "cards": [
+    {
+      "id": "30th-148",
+      "name": "Greninja ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "148",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/148",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "GIDORA"
+    },
     {
       "id": "A1-230",
       "name": "Charmander",

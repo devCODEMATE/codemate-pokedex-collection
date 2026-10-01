@@ -1,7 +1,33 @@
 {
   "name": "Greninja ex",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-021",
+      "name": "Greninja ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "021",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/021",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-148",
+      "name": "Greninja ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "148",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/148",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "GIDORA"
+    },
     {
       "id": "sv06-106",
       "name": "Greninja ex",

@@ -1,6 +1,6 @@
 {
   "name": "0313",
-  "totalCards": 60,
+  "totalCards": 61,
   "cards": [
     {
       "id": "2024sv-13",
@@ -10,6 +10,19 @@
       "number": "13",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "0313"
+    },
+    {
+      "id": "30th-145",
+      "name": "Zorua de Hisui",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "145",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/145",
       "types": [
         "Incolora"
       ],

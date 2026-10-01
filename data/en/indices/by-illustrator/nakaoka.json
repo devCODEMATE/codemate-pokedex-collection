@@ -1,7 +1,20 @@
 {
   "name": "Nakaoka",
-  "totalCards": 46,
+  "totalCards": 47,
   "cards": [
+    {
+      "id": "30th-c-006",
+      "name": "Dark Tyranitar",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "006",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nakaoka"
+    },
     {
       "id": "dp1-1",
       "name": "Dialga",

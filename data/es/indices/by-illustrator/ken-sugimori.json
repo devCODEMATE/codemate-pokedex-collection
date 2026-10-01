@@ -1,7 +1,81 @@
 {
   "name": "Ken Sugimori",
-  "totalCards": 208,
+  "totalCards": 214,
   "cards": [
+    {
+      "id": "30th-c-005",
+      "name": "Misty",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "005",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-007",
+      "name": "Sneasel",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "007",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-010",
+      "name": "Uxie",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "010",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-015",
+      "name": "Jigglypuff de Erika",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "015",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-021",
+      "name": "N",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "021",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-023",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "023",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/023",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
     {
       "id": "A1-116",
       "name": "Kadabra",

@@ -1,7 +1,20 @@
 {
   "name": "aspara",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
+    {
+      "id": "30th-069",
+      "name": "Espeon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "069",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/069",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "aspara"
+    },
     {
       "id": "A1a-072",
       "name": "Vaporeon",

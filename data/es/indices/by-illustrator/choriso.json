@@ -1,7 +1,20 @@
 {
   "name": "CHORISO",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "30th-154",
+      "name": "Gengar ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "154",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/154",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "CHORISO"
+    },
     {
       "id": "me02.5-144",
       "name": "Mawile",

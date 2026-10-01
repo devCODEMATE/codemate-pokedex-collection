@@ -1,7 +1,20 @@
 {
   "name": "Pani Kobayashi",
-  "totalCards": 38,
+  "totalCards": 39,
   "cards": [
+    {
+      "id": "30th-114",
+      "name": "Kangaskhan",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "114",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/114",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Pani Kobayashi"
+    },
     {
       "id": "A1-174",
       "name": "Grimer",

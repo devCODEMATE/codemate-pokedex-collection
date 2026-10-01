@@ -1,7 +1,33 @@
 {
   "name": "Meowth de Galar",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "30th-101",
+      "name": "Meowth de Galar",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "101",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/101",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Mékayu"
+    },
+    {
+      "id": "30th-141",
+      "name": "Meowth de Galar",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "141",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/141",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "OKUBO"
+    },
     {
       "id": "swsh1-127",
       "name": "Meowth de Galar",

@@ -1,7 +1,33 @@
 {
   "name": "miki kudo",
-  "totalCards": 68,
+  "totalCards": 70,
   "cards": [
+    {
+      "id": "30th-009",
+      "name": "Vulpix",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "009",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/009",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "30th-110",
+      "name": "Jangmo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "110",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/110",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "miki kudo"
+    },
     {
       "id": "A1-009",
       "name": "Kakuna",

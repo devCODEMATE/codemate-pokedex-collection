@@ -1,7 +1,33 @@
 {
   "name": "Eske Yoshinob",
-  "totalCards": 128,
+  "totalCards": 130,
   "cards": [
+    {
+      "id": "30th-c-004",
+      "name": "Genesect EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "004",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "30th-c-016",
+      "name": "Rayquaza EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "016",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
     {
       "id": "bw6-22",
       "name": "Ho-Oh-EX",

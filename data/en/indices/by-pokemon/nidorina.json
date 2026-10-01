@@ -1,7 +1,20 @@
 {
   "name": "Nidorina",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-088",
+      "name": "Nidorina",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "088",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/088",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Miki Tanaka"
+    },
     {
       "id": "A1-167",
       "name": "Nidorina",

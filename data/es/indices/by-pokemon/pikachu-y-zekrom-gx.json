@@ -1,7 +1,20 @@
 {
   "name": "Pikachu y Zekrom GX",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-c-008",
+      "name": "Pikachu y Zekrom GX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "008",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
     {
       "id": "sm9-162",
       "name": "Pikachu y Zekrom GX",

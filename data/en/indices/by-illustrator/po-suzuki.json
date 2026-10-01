@@ -1,7 +1,20 @@
 {
   "name": "Po-Suzuki",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-104",
+      "name": "Ferrothorn",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "104",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/104",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Po-Suzuki"
+    },
     {
       "id": "me02.5-170",
       "name": "Larry's Staraptor",

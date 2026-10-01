@@ -1,7 +1,33 @@
 {
   "name": "Kazumasa Yasukuni",
-  "totalCards": 32,
+  "totalCards": 34,
   "cards": [
+    {
+      "id": "30th-062",
+      "name": "Miraidon",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "062",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/062",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "30th-134",
+      "name": "Toxtricity",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "134",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/134",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
     {
       "id": "A2a-013",
       "name": "Heatran",

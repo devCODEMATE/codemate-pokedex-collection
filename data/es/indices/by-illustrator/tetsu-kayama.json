@@ -1,7 +1,20 @@
 {
   "name": "Tetsu Kayama",
-  "totalCards": 30,
+  "totalCards": 31,
   "cards": [
+    {
+      "id": "30th-038",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "038",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/038",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Tetsu Kayama"
+    },
     {
       "id": "A2-179",
       "name": "Regigigas",

@@ -1,6 +1,6 @@
 {
   "name": "OKACHEKE",
-  "totalCards": 68,
+  "totalCards": 69,
   "cards": [
     {
       "id": "2023sv-6",
@@ -10,6 +10,19 @@
       "number": "6",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "id": "30th-036",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "036",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/036",
       "types": [
         "Rayo"
       ],

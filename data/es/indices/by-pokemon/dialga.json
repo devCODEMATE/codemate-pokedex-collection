@@ -1,7 +1,20 @@
 {
   "name": "Dialga",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-103",
+      "name": "Dialga",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "103",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/103",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "toriyufu"
+    },
     {
       "id": "cel25-20",
       "name": "Dialga",

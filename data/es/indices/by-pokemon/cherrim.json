@@ -1,7 +1,20 @@
 {
   "name": "Cherrim",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-007",
+      "name": "Cherrim",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "007",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/007",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "takashi shiraishi"
+    },
     {
       "id": "A2a-007",
       "name": "Cherrim",

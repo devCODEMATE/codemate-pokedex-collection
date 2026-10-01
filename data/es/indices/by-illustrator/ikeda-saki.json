@@ -1,7 +1,20 @@
 {
   "name": "IKEDA Saki",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
+    {
+      "id": "30th-098",
+      "name": "Zweilous",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "098",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/098",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "IKEDA Saki"
+    },
     {
       "id": "A2a-078",
       "name": "Unown",

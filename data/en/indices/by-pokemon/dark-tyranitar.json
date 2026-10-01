@@ -1,7 +1,20 @@
 {
   "name": "Dark Tyranitar",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "30th-c-006",
+      "name": "Dark Tyranitar",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "006",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nakaoka"
+    },
     {
       "id": "ex7-19",
       "name": "Dark Tyranitar",

@@ -1,6 +1,6 @@
 {
   "name": "Scraggy",
-  "totalCards": 19,
+  "totalCards": 21,
   "cards": [
     {
       "id": "2012bw-10",
@@ -25,6 +25,32 @@
       "image": null,
       "types": null,
       "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "30th-094",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "094",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/094",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "30th-140",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "140",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/140",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "B2-106",

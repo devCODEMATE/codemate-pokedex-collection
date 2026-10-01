@@ -1,7 +1,20 @@
 {
   "name": "Mékayu",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-101",
+      "name": "Meowth de Galar",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "101",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/101",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Mékayu"
+    },
     {
       "id": "me01-109",
       "name": "Yungoos",

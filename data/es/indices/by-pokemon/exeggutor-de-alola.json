@@ -1,7 +1,33 @@
 {
   "name": "Exeggutor de Alola",
-  "totalCards": 4,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-002",
+      "name": "Exeggutor de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/002",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "30th-129",
+      "name": "Exeggutor de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "129",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/129",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "AYUMI ODASHIMA"
+    },
     {
       "id": "sm5-95",
       "name": "Exeggutor de Alola",

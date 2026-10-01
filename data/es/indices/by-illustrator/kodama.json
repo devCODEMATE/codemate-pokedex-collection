@@ -1,7 +1,33 @@
 {
   "name": "kodama",
-  "totalCards": 108,
+  "totalCards": 110,
   "cards": [
+    {
+      "id": "30th-010",
+      "name": "Ninetales",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/010",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "30th-076",
+      "name": "Xerneas",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "076",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/076",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kodama"
+    },
     {
       "id": "A1-040",
       "name": "Arcanine",

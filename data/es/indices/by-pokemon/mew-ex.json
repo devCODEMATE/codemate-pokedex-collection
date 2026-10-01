@@ -1,7 +1,46 @@
 {
   "name": "Mew ex",
-  "totalCards": 12,
+  "totalCards": 15,
   "cards": [
+    {
+      "id": "30th-066",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "066",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/066",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "30th-152",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "152",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/152",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kuroimori"
+    },
+    {
+      "id": "30th-158",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "158",
+      "rarity": "Futuristic Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/158",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "YOSHIROTTEN"
+    },
     {
       "id": "A1a-032",
       "name": "Mew ex",

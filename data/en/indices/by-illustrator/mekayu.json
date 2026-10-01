@@ -1,7 +1,20 @@
 {
   "name": "Mékayu",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
+    {
+      "id": "30th-101",
+      "name": "Galarian Meowth",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "101",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/101",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Mékayu"
+    },
     {
       "id": "A3b-091",
       "name": "Snorlax ex",

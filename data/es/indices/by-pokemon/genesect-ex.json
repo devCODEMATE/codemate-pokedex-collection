@@ -1,7 +1,20 @@
 {
-  "name": "Genesect ex",
-  "totalCards": 5,
+  "name": "Genesect EX",
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-c-004",
+      "name": "Genesect EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "004",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
     {
       "id": "sv10.5b-067",
       "name": "Genesect ex",

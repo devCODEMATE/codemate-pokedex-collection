@@ -1,7 +1,20 @@
 {
   "name": "Solgaleo",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-105",
+      "name": "Solgaleo",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "105",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/105",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Nurikabe"
+    },
     {
       "id": "cel25-21",
       "name": "Solgaleo",

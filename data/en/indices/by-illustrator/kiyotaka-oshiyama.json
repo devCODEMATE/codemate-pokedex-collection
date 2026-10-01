@@ -1,7 +1,20 @@
 {
   "name": "KIYOTAKA OSHIYAMA",
-  "totalCards": 28,
+  "totalCards": 29,
   "cards": [
+    {
+      "id": "30th-048",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "048",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/048",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
     {
       "id": "B1-057",
       "name": "Wailord",

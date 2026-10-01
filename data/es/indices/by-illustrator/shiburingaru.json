@@ -1,7 +1,20 @@
 {
   "name": "Shiburingaru",
-  "totalCards": 35,
+  "totalCards": 36,
   "cards": [
+    {
+      "id": "30th-096",
+      "name": "Zoroark",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "096",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/096",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shiburingaru"
+    },
     {
       "id": "A1-191",
       "name": "Spearow",

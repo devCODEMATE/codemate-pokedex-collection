@@ -1,7 +1,20 @@
 {
   "name": "Mina Nakai",
-  "totalCards": 85,
+  "totalCards": 86,
   "cards": [
+    {
+      "id": "30th-078",
+      "name": "Cosmog",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "078",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/078",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mina Nakai"
+    },
     {
       "id": "A1-017",
       "name": "Venomoth",

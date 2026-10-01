@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 191,
+  "totalCards": 193,
   "cards": [
     {
       "id": "2023sv-11",
@@ -12,6 +12,32 @@
       "image": null,
       "types": [
         "Fighting"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "30th-051",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "051",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/051",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "30th-063",
+      "name": "Mewtwo",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "063",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/063",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "nagimiso"
     },

@@ -1,7 +1,20 @@
 {
   "name": "Murkrow",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-093",
+      "name": "Murkrow",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "093",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/093",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
     {
       "id": "A2-096",
       "name": "Murkrow",

@@ -1,7 +1,20 @@
 {
   "name": "PLANETA",
-  "totalCards": 39,
+  "totalCards": 40,
   "cards": [
+    {
+      "id": "30th-c-017",
+      "name": "Solgaleo GX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "017",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "PLANETA"
+    },
     {
       "id": "sm1-66",
       "name": "Lunala GX",

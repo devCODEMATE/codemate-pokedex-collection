@@ -1,7 +1,20 @@
 {
   "name": "Sneasel",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
+    {
+      "id": "30th-c-007",
+      "name": "Sneasel",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "007",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
     {
       "id": "A2-098",
       "name": "Sneasel",

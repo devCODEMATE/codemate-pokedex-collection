@@ -1,7 +1,20 @@
 {
   "name": "Arceus VSTAR",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-c-027",
+      "name": "Arceus VSTAR",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "027",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "swsh12.5-GG70",
       "name": "Arceus VSTAR",

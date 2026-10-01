@@ -1,7 +1,20 @@
 {
   "name": "mingo",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
+    {
+      "id": "30th-072",
+      "name": "Unown",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "072",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/072",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "mingo"
+    },
     {
       "id": "me01-087",
       "name": "Spiritomb",

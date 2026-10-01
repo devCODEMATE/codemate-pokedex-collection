@@ -1,7 +1,33 @@
 {
   "name": "Morpeko",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
+    {
+      "id": "30th-061",
+      "name": "Morpeko",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "061",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/061",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "30th-135",
+      "name": "Morpeko",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "135",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/135",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yoshimi Miyoshi"
+    },
     {
       "id": "sv04-121",
       "name": "Morpeko",

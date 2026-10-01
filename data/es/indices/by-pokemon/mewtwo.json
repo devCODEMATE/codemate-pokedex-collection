@@ -1,7 +1,20 @@
 {
   "name": "Mewtwo",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
+    {
+      "id": "30th-063",
+      "name": "Mewtwo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "063",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/063",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "nagimiso"
+    },
     {
       "id": "A1-128",
       "name": "Mewtwo",

@@ -1,7 +1,20 @@
 {
   "name": "Minior",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-124",
+      "name": "Minior",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "124",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/124",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "ryoma uratsuka"
+    },
     {
       "id": "A3-105",
       "name": "Minior",

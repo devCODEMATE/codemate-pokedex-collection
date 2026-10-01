@@ -1,7 +1,33 @@
 {
   "name": "Atsuko Nishida",
-  "totalCards": 100,
+  "totalCards": 102,
   "cards": [
+    {
+      "id": "30th-c-002",
+      "name": "Delcatty",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "002",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "30th-047",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "047",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/047",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsuko Nishida"
+    },
     {
       "id": "A1-028",
       "name": "Whimsicott",

@@ -532,25 +532,6 @@
     }
   },
   {
-    "id": "ex5.5",
-    "name": "Poké Card Creator Pack",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "ex",
-      "name": "EX"
-    },
-    "releaseDate": "2004-07-01",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 5,
-      "official": 5,
-      "reverse": 0,
-      "total": 5
-    }
-  },
-  {
     "id": "tk-ex-latia",
     "name": "EX trainer Kit (Latias)",
     "logo": null,
@@ -586,6 +567,25 @@
       "official": 10,
       "reverse": 0,
       "total": 10
+    }
+  },
+  {
+    "id": "ex5.5",
+    "name": "Poké Card Creator Pack",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "ex",
+      "name": "EX"
+    },
+    "releaseDate": "2004-07-01",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 5,
+      "official": 5,
+      "reverse": 0,
+      "total": 5
     }
   },
   {
@@ -1589,9 +1589,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
-      "normal": 0,
+      "normal": 2,
       "official": 101,
-      "reverse": 0,
+      "reverse": 2,
       "total": 102
     }
   },
@@ -1626,7 +1626,7 @@
     "releaseDate": "2012-05-09",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
+      "holo": 15,
       "normal": 0,
       "official": 108,
       "reverse": 0,
@@ -1759,10 +1759,10 @@
     "releaseDate": "2013-08-14",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 1,
+      "normal": 2,
       "official": 101,
-      "reverse": 0,
+      "reverse": 3,
       "total": 105
     }
   },
@@ -1786,25 +1786,6 @@
     }
   },
   {
-    "id": "bw11",
-    "name": "Legendary Treasures",
-    "logo": "https://assets.tcgdex.net/en/bw/bw11/logo",
-    "symbol": "https://assets.tcgdex.net/univ/bw/bw11/symbol",
-    "serie": {
-      "id": "bw",
-      "name": "Black & White"
-    },
-    "releaseDate": "2013-11-06",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 113,
-      "reverse": 0,
-      "total": 140
-    }
-  },
-  {
     "id": "rc",
     "name": "Radiant Collection",
     "logo": null,
@@ -1821,6 +1802,25 @@
       "official": 25,
       "reverse": 0,
       "total": 25
+    }
+  },
+  {
+    "id": "bw11",
+    "name": "Legendary Treasures",
+    "logo": "https://assets.tcgdex.net/en/bw/bw11/logo",
+    "symbol": "https://assets.tcgdex.net/univ/bw/bw11/symbol",
+    "serie": {
+      "id": "bw",
+      "name": "Black & White"
+    },
+    "releaseDate": "2013-11-06",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 113,
+      "reverse": 0,
+      "total": 140
     }
   },
   {
@@ -1881,10 +1881,10 @@
     }
   },
   {
-    "id": "tk-xy-sy",
-    "name": "XY trainer Kit (Sylveon)",
+    "id": "tk-xy-n",
+    "name": "XY trainer Kit (Noivern)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-n/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -1900,10 +1900,10 @@
     }
   },
   {
-    "id": "tk-xy-n",
-    "name": "XY trainer Kit (Noivern)",
+    "id": "tk-xy-sy",
+    "name": "XY trainer Kit (Sylveon)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-n/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -1976,10 +1976,10 @@
     }
   },
   {
-    "id": "tk-xy-w",
-    "name": "XY trainer Kit (Wigglytuff)",
+    "id": "tk-xy-b",
+    "name": "XY trainer Kit (Bisharp)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-b/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -1995,10 +1995,10 @@
     }
   },
   {
-    "id": "tk-xy-b",
-    "name": "XY trainer Kit (Bisharp)",
+    "id": "tk-xy-w",
+    "name": "XY trainer Kit (Wigglytuff)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-b/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -2071,10 +2071,10 @@
     }
   },
   {
-    "id": "tk-xy-latia",
-    "name": "XY trainer Kit (Latias)",
+    "id": "tk-xy-latio",
+    "name": "XY trainer Kit (Latios)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latia/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latio/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -2090,10 +2090,10 @@
     }
   },
   {
-    "id": "tk-xy-latio",
-    "name": "XY trainer Kit (Latios)",
+    "id": "tk-xy-latia",
+    "name": "XY trainer Kit (Latias)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latio/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latia/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -2223,10 +2223,10 @@
     }
   },
   {
-    "id": "tk-xy-su",
-    "name": "XY trainer Kit (Suicune)",
+    "id": "tk-xy-p",
+    "name": "XY trainer Kit (Pikachu Libre)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -2242,10 +2242,10 @@
     }
   },
   {
-    "id": "tk-xy-p",
-    "name": "XY trainer Kit (Pikachu Libre)",
+    "id": "tk-xy-su",
+    "name": "XY trainer Kit (Suicune)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
     "serie": {
       "id": "tk",
       "name": "Trainer kits"
@@ -2337,25 +2337,6 @@
     }
   },
   {
-    "id": "smp",
-    "name": "SM Black Star Promos",
-    "logo": "https://assets.tcgdex.net/en/sm/smp/logo",
-    "symbol": "https://assets.tcgdex.net/univ/sm/smp/symbol",
-    "serie": {
-      "id": "sm",
-      "name": "Sun & Moon"
-    },
-    "releaseDate": "2017-02-03",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 72,
-      "normal": 176,
-      "official": 248,
-      "reverse": 0,
-      "total": 248
-    }
-  },
-  {
     "id": "sm1",
     "name": "Sun & Moon",
     "logo": "https://assets.tcgdex.net/en/sm/sm1/logo",
@@ -2375,22 +2356,22 @@
     }
   },
   {
-    "id": "tk-sm-l",
-    "name": "SM trainer Kit (Lycanroc)",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-l/symbol",
+    "id": "smp",
+    "name": "SM Black Star Promos",
+    "logo": "https://assets.tcgdex.net/en/sm/smp/logo",
+    "symbol": "https://assets.tcgdex.net/univ/sm/smp/symbol",
     "serie": {
-      "id": "tk",
-      "name": "Trainer kits"
+      "id": "sm",
+      "name": "Sun & Moon"
     },
-    "releaseDate": "2017-04-21",
+    "releaseDate": "2017-02-03",
     "cardCount": {
       "firstEd": 0,
-      "holo": 1,
-      "normal": 17,
-      "official": 30,
+      "holo": 72,
+      "normal": 176,
+      "official": 248,
       "reverse": 0,
-      "total": 30
+      "total": 248
     }
   },
   {
@@ -2407,6 +2388,25 @@
       "firstEd": 0,
       "holo": 1,
       "normal": 29,
+      "official": 30,
+      "reverse": 0,
+      "total": 30
+    }
+  },
+  {
+    "id": "tk-sm-l",
+    "name": "SM trainer Kit (Lycanroc)",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-l/symbol",
+    "serie": {
+      "id": "tk",
+      "name": "Trainer kits"
+    },
+    "releaseDate": "2017-04-21",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 1,
+      "normal": 17,
       "official": 30,
       "reverse": 0,
       "total": 30
@@ -2672,9 +2672,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
-      "normal": 0,
+      "normal": 1,
       "official": 214,
-      "reverse": 0,
+      "reverse": 1,
       "total": 234
     }
   },
@@ -2691,9 +2691,9 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
-      "normal": 0,
+      "normal": 2,
       "official": 236,
-      "reverse": 0,
+      "reverse": 2,
       "total": 258
     }
   },
@@ -2785,8 +2785,8 @@
     "releaseDate": "2019-11-15",
     "cardCount": {
       "firstEd": 0,
-      "holo": 140,
-      "normal": 3,
+      "holo": 436,
+      "normal": 19,
       "official": 307,
       "reverse": 0,
       "total": 307
@@ -2900,7 +2900,7 @@
     "cardCount": {
       "firstEd": 0,
       "holo": 85,
-      "normal": 124,
+      "normal": 125,
       "official": 185,
       "reverse": 142,
       "total": 203
@@ -3013,18 +3013,18 @@
     "releaseDate": "2021-08-27",
     "cardCount": {
       "firstEd": 0,
-      "holo": 130,
-      "normal": 112,
+      "holo": 133,
+      "normal": 114,
       "official": 203,
       "reverse": 132,
       "total": 237
     }
   },
   {
-    "id": "cel25",
-    "name": "Celebrations",
-    "logo": "https://assets.tcgdex.net/en/swsh/cel25/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
+    "id": "cel25cc",
+    "name": "Celebrations Classic Collection",
+    "logo": null,
+    "symbol": null,
     "serie": {
       "id": "swsh",
       "name": "Sword & Shield"
@@ -3040,10 +3040,10 @@
     }
   },
   {
-    "id": "cel25cc",
-    "name": "Celebrations Classic Collection",
-    "logo": null,
-    "symbol": null,
+    "id": "cel25",
+    "name": "Celebrations",
+    "logo": "https://assets.tcgdex.net/en/swsh/cel25/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
     "serie": {
       "id": "swsh",
       "name": "Sword & Shield"
@@ -3078,25 +3078,6 @@
     }
   },
   {
-    "id": "swsh9",
-    "name": "Brilliant Stars",
-    "logo": "https://assets.tcgdex.net/en/swsh/swsh9/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh9/symbol",
-    "serie": {
-      "id": "swsh",
-      "name": "Sword & Shield"
-    },
-    "releaseDate": "2022-02-25",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 79,
-      "normal": 114,
-      "official": 172,
-      "reverse": 125,
-      "total": 186
-    }
-  },
-  {
     "id": "swsh9tg",
     "name": "Brilliant Stars Trainer Gallery",
     "logo": null,
@@ -3113,6 +3094,25 @@
       "official": 30,
       "reverse": 2,
       "total": 30
+    }
+  },
+  {
+    "id": "swsh9",
+    "name": "Brilliant Stars",
+    "logo": "https://assets.tcgdex.net/en/swsh/swsh9/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh9/symbol",
+    "serie": {
+      "id": "swsh",
+      "name": "Sword & Shield"
+    },
+    "releaseDate": "2022-02-25",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 79,
+      "normal": 114,
+      "official": 172,
+      "reverse": 125,
+      "total": 186
     }
   },
   {
@@ -3268,25 +3268,6 @@
     }
   },
   {
-    "id": "swsh12.5gg",
-    "name": "Crown Zenith Galarian Gallery",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "swsh",
-      "name": "Sword & Shield"
-    },
-    "releaseDate": "2023-01-20",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 70,
-      "normal": 0,
-      "official": 70,
-      "reverse": 0,
-      "total": 70
-    }
-  },
-  {
     "id": "swsh12.5",
     "name": "Crown Zenith",
     "logo": "https://assets.tcgdex.net/en/swsh/swsh12.5/logo",
@@ -3303,6 +3284,25 @@
       "official": 159,
       "reverse": 112,
       "total": 160
+    }
+  },
+  {
+    "id": "swsh12.5gg",
+    "name": "Crown Zenith Galarian Gallery",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "swsh",
+      "name": "Sword & Shield"
+    },
+    "releaseDate": "2023-01-20",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 70,
+      "normal": 0,
+      "official": 70,
+      "reverse": 0,
+      "total": 70
     }
   },
   {
@@ -3325,25 +3325,6 @@
     }
   },
   {
-    "id": "svp",
-    "name": "SVP Black Star Promos",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "sv",
-      "name": "Scarlet & Violet"
-    },
-    "releaseDate": "2023-03-31",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 280,
-      "normal": 48,
-      "official": 225,
-      "reverse": 1,
-      "total": 226
-    }
-  },
-  {
     "id": "sve",
     "name": "Scarlet & Violet Energy",
     "logo": null,
@@ -3363,6 +3344,25 @@
     }
   },
   {
+    "id": "svp",
+    "name": "SVP Black Star Promos",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "sv",
+      "name": "Scarlet & Violet"
+    },
+    "releaseDate": "2023-03-31",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 280,
+      "normal": 48,
+      "official": 225,
+      "reverse": 1,
+      "total": 226
+    }
+  },
+  {
     "id": "sv02",
     "name": "Paldea Evolved",
     "logo": "https://assets.tcgdex.net/en/sv/sv02/logo",
@@ -3374,7 +3374,7 @@
     "releaseDate": "2023-06-09",
     "cardCount": {
       "firstEd": 0,
-      "holo": 153,
+      "holo": 154,
       "normal": 154,
       "official": 193,
       "reverse": 176,
@@ -3572,25 +3572,6 @@
     }
   },
   {
-    "id": "A1",
-    "name": "Genetic Apex",
-    "logo": "https://assets.tcgdex.net/en/tcgp/A1/logo",
-    "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
-    "serie": {
-      "id": "tcgp",
-      "name": "Pokémon TCG Pocket"
-    },
-    "releaseDate": "2024-10-30",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 226,
-      "reverse": 0,
-      "total": 286
-    }
-  },
-  {
     "id": "P-A",
     "name": "Promos-A",
     "logo": "https://assets.tcgdex.net/en/tcgp/P-A/logo",
@@ -3607,6 +3588,25 @@
       "official": 0,
       "reverse": 0,
       "total": 100
+    }
+  },
+  {
+    "id": "A1",
+    "name": "Genetic Apex",
+    "logo": "https://assets.tcgdex.net/en/tcgp/A1/logo",
+    "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
+    "serie": {
+      "id": "tcgp",
+      "name": "Pokémon TCG Pocket"
+    },
+    "releaseDate": "2024-10-30",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 226,
+      "reverse": 0,
+      "total": 286
     }
   },
   {
@@ -3838,25 +3838,6 @@
     }
   },
   {
-    "id": "sv10.5w",
-    "name": "White Flare",
-    "logo": "https://assets.tcgdex.net/en/sv/sv10.5w/logo",
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
-    "serie": {
-      "id": "sv",
-      "name": "Scarlet & Violet"
-    },
-    "releaseDate": "2025-07-17",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 107,
-      "normal": 71,
-      "official": 86,
-      "reverse": 226,
-      "total": 173
-    }
-  },
-  {
     "id": "sv10.5b",
     "name": "Black Bolt",
     "logo": "https://assets.tcgdex.net/en/sv/sv10.5b/logo",
@@ -3868,11 +3849,30 @@
     "releaseDate": "2025-07-17",
     "cardCount": {
       "firstEd": 0,
-      "holo": 102,
-      "normal": 72,
+      "holo": 116,
+      "normal": 77,
+      "official": 86,
+      "reverse": 233,
+      "total": 172
+    }
+  },
+  {
+    "id": "sv10.5w",
+    "name": "White Flare",
+    "logo": "https://assets.tcgdex.net/en/sv/sv10.5w/logo",
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
+    "serie": {
+      "id": "sv",
+      "name": "Scarlet & Violet"
+    },
+    "releaseDate": "2025-07-17",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 108,
+      "normal": 70,
       "official": 86,
       "reverse": 232,
-      "total": 172
+      "total": 173
     }
   },
   {
@@ -4058,10 +4058,10 @@
     "releaseDate": "2026-01-30",
     "cardCount": {
       "firstEd": 0,
-      "holo": 154,
-      "normal": 156,
+      "holo": 153,
+      "normal": 158,
       "official": 217,
-      "reverse": 319,
+      "reverse": 318,
       "total": 295
     }
   },
@@ -4139,6 +4139,44 @@
       "official": 84,
       "reverse": 74,
       "total": 120
+    }
+  },
+  {
+    "id": "30th",
+    "name": "30th Celebration",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "me",
+      "name": "Mega Evolution"
+    },
+    "releaseDate": "2026-09-16",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 128,
+      "reverse": 0,
+      "total": 158
+    }
+  },
+  {
+    "id": "30th-c",
+    "name": "30th Classic Collection",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "me",
+      "name": "Mega Evolution"
+    },
+    "releaseDate": "2026-09-16",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 0,
+      "reverse": 0,
+      "total": 30
     }
   }
 ]

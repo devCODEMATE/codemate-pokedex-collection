@@ -1,7 +1,20 @@
 {
   "name": "KIYOTAKA OSHIYAMA",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
+    {
+      "id": "30th-048",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "048",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/048",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
     {
       "id": "B2a-068",
       "name": "Mabosstiff",

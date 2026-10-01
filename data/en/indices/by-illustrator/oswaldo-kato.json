@@ -1,7 +1,20 @@
 {
   "name": "Oswaldo KATO",
-  "totalCards": 95,
+  "totalCards": 96,
   "cards": [
+    {
+      "id": "30th-002",
+      "name": "Alolan Exeggutor",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
     {
       "id": "A1-127",
       "name": "Jynx",

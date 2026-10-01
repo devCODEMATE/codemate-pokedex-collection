@@ -1,7 +1,20 @@
 {
   "name": "Kuroimori",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
+    {
+      "id": "30th-152",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "152",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/152",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Kuroimori"
+    },
     {
       "id": "A2-199",
       "name": "Mismagius ex",

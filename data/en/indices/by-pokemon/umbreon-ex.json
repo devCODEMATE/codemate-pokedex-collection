@@ -1,7 +1,20 @@
 {
   "name": "Umbreon ex",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-092",
+      "name": "Umbreon ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "092",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/092",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
     {
       "id": "A4-112",
       "name": "Umbreon ex",

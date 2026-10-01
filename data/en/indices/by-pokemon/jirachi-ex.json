@@ -1,7 +1,33 @@
 {
-  "name": "Jirachi-EX",
-  "totalCards": 3,
+  "name": "Jirachi ex",
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "30th-102",
+      "name": "Jirachi ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "102",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/102",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-155",
+      "name": "Jirachi ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "155",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/155",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
     {
       "id": "bw10-60",
       "name": "Jirachi-EX",

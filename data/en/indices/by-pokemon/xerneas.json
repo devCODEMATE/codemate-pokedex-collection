@@ -1,7 +1,20 @@
 {
   "name": "Xerneas",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-076",
+      "name": "Xerneas",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "076",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/076",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "kodama"
+    },
     {
       "id": "B1a-037",
       "name": "Xerneas",

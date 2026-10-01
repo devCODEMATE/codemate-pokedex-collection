@@ -1,6 +1,6 @@
 {
   "name": "Victini",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -14,6 +14,19 @@
         "Fuego"
       ],
       "illustrator": "Teeziro"
+    },
+    {
+      "id": "30th-013",
+      "name": "Victini",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "013",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/013",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "bw3-14",

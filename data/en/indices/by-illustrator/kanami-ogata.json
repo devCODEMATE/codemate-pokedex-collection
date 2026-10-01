@@ -1,7 +1,20 @@
 {
   "name": "Kanami Ogata",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-120",
+      "name": "Igglybuff",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "120",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/120",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kanami Ogata"
+    },
     {
       "id": "A3-045",
       "name": "Popplio",

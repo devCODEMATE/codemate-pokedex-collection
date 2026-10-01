@@ -1,7 +1,33 @@
 {
   "name": "Chandelure",
-  "totalCards": 18,
+  "totalCards": 20,
   "cards": [
+    {
+      "id": "30th-075",
+      "name": "Chandelure",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "075",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/075",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Yoshioka"
+    },
+    {
+      "id": "30th-137",
+      "name": "Chandelure",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "137",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/137",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "YASHIRO Nanaco"
+    },
     {
       "id": "bw3-60",
       "name": "Chandelure",

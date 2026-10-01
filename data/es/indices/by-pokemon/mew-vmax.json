@@ -1,7 +1,20 @@
 {
   "name": "Mew VMAX",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-c-026",
+      "name": "Mew VMAX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "026",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "swsh11.5tg-TG30",
       "name": "Mew VMAX",

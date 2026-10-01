@@ -1,6 +1,6 @@
 {
   "name": "0313",
-  "totalCards": 69,
+  "totalCards": 70,
   "cards": [
     {
       "id": "2024sv-13",
@@ -10,6 +10,19 @@
       "number": "13",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "0313"
+    },
+    {
+      "id": "30th-145",
+      "name": "Hisuian Zorua",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "145",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/145",
       "types": [
         "Colorless"
       ],

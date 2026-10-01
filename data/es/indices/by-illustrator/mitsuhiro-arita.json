@@ -1,7 +1,72 @@
 {
   "name": "Mitsuhiro Arita",
-  "totalCards": 239,
+  "totalCards": 244,
   "cards": [
+    {
+      "id": "30th-c-001",
+      "name": "Charizard",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "001",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-008",
+      "name": "Pikachu y Zekrom GX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "008",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-014",
+      "name": "Pikachu",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "014",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-025",
+      "name": "Scizor ex",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "025",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-086",
+      "name": "Koraidon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "086",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/086",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
     {
       "id": "A1-078",
       "name": "Gyarados",

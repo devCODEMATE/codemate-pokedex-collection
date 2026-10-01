@@ -1,7 +1,20 @@
 {
   "name": "Kariya",
-  "totalCards": 22,
+  "totalCards": 23,
   "cards": [
+    {
+      "id": "30th-125",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "125",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/125",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kariya"
+    },
     {
       "id": "A4-066",
       "name": "Pichu",

@@ -1,7 +1,20 @@
 {
   "name": "Deino",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-097",
+      "name": "Deino",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "097",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/097",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Gapao"
+    },
     {
       "id": "B1-155",
       "name": "Deino",

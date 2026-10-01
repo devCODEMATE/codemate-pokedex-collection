@@ -1,7 +1,20 @@
 {
   "name": "ryoma uratsuka",
-  "totalCards": 50,
+  "totalCards": 51,
   "cards": [
+    {
+      "id": "30th-124",
+      "name": "Minior",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "124",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/124",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "ryoma uratsuka"
+    },
     {
       "id": "A1-092",
       "name": "Snom",

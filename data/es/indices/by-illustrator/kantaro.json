@@ -1,6 +1,6 @@
 {
   "name": "kantaro",
-  "totalCards": 52,
+  "totalCards": 54,
   "cards": [
     {
       "id": "2023sv-7",
@@ -10,6 +10,32 @@
       "number": "7",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kantaro"
+    },
+    {
+      "id": "30th-149",
+      "name": "Pikachu ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "149",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/149",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kantaro"
+    },
+    {
+      "id": "30th-150",
+      "name": "Pikachu ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "150",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/150",
       "types": [
         "Rayo"
       ],

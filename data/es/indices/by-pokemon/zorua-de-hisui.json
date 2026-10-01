@@ -1,7 +1,33 @@
 {
   "name": "Zorua de Hisui",
-  "totalCards": 1,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "30th-122",
+      "name": "Zorua de Hisui",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "122",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/122",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Megumi Mizutani"
+    },
+    {
+      "id": "30th-145",
+      "name": "Zorua de Hisui",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "145",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/145",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "0313"
+    },
     {
       "id": "swsh11-075",
       "name": "Zorua de Hisui",

@@ -1,7 +1,20 @@
 {
   "name": "Kariya",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
+    {
+      "id": "30th-125",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "125",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/125",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kariya"
+    },
     {
       "id": "me02.5-008",
       "name": "Chikorita",

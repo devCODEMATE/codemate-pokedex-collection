@@ -1,6 +1,6 @@
 {
   "name": "Sanosuke Sakuma",
-  "totalCards": 202,
+  "totalCards": 203,
   "cards": [
     {
       "id": "2021swsh-25",
@@ -25,6 +25,19 @@
       "image": null,
       "types": [
         "Dragon"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "30th-108",
+      "name": "Gholdengo",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "108",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/108",
+      "types": [
+        "Metal"
       ],
       "illustrator": "Sanosuke Sakuma"
     },

@@ -1,7 +1,20 @@
 {
   "name": "Uxie",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "30th-c-010",
+      "name": "Uxie",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "010",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
     {
       "id": "A2-075",
       "name": "Uxie",

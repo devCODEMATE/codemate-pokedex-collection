@@ -1,7 +1,2441 @@
 {
   "name": "Megaevolución",
-  "totalCards": 1039,
+  "totalCards": 1227,
   "cards": [
+    {
+      "id": "30th-c-001",
+      "name": "Charizard",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "001",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-002",
+      "name": "Delcatty",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "002",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "30th-c-003",
+      "name": "Metagross",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "003",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "30th-c-004",
+      "name": "Genesect EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "004",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "30th-c-005",
+      "name": "Misty",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "005",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-006",
+      "name": "Tyranitar Oscuro",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "006",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Nakaoka"
+    },
+    {
+      "id": "30th-c-007",
+      "name": "Sneasel",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "007",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-008",
+      "name": "Pikachu y Zekrom GX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "008",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-009",
+      "name": "Greninja TURBO",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "009",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-c-010",
+      "name": "Uxie",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "010",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-011",
+      "name": "Crobat G",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "011",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Makoto Imai"
+    },
+    {
+      "id": "30th-c-012",
+      "name": "Raikou",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "012",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "30th-c-013",
+      "name": "Buzzwole GX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "013",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-c-014",
+      "name": "Pikachu",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "014",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-015",
+      "name": "Jigglypuff de Erika",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "015",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-016",
+      "name": "Rayquaza EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "016",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "30th-c-017",
+      "name": "Solgaleo GX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "017",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "PLANETA"
+    },
+    {
+      "id": "30th-c-018",
+      "name": "Gengar",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "018",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Takashi Yamaguchi"
+    },
+    {
+      "id": "30th-c-019",
+      "name": "Darkrai & Cresselia LEYENDA",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "019",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shinji Higuchi + Noriko Takaya 樋口 真嗣 + 高屋 法子"
+    },
+    {
+      "id": "30th-c-020",
+      "name": "Darkrai & Cresselia LEYENDA",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "020",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shinji Higuchi"
+    },
+    {
+      "id": "30th-c-021",
+      "name": "N",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "021",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-c-022",
+      "name": "Palkia",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "022",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "30th-c-023",
+      "name": "M Gardevoir EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "023",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Hada"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-c-024",
+      "name": "Celebi Luminoso",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "024",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Hironobu Yoshida"
+    },
+    {
+      "id": "30th-c-025",
+      "name": "Scizor ex",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "025",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-026",
+      "name": "Mew VMAX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "026",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-c-027",
+      "name": "Arceus V-ASTRO",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "027",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-c-028",
+      "name": "Zacian V",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "028",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-c-029",
+      "name": "Lugia",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "029",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "30th-c-030",
+      "name": "Magikarp",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "030",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shinji Kanda"
+    },
+    {
+      "id": "30th-001",
+      "name": "Exeggcute",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "001",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/001",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Nelnal"
+    },
+    {
+      "id": "30th-002",
+      "name": "Exeggutor de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/002",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
+    {
+      "id": "30th-003",
+      "name": "Volbeat",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "003",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
+    {
+      "id": "30th-004",
+      "name": "Illumise",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "004",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/004",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Shibuzoh."
+    },
+    {
+      "id": "30th-005",
+      "name": "Tropius",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "005",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/005",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Minahamu"
+    },
+    {
+      "id": "30th-006",
+      "name": "Cherubi",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "006",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/006",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "30th-007",
+      "name": "Cherrim",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "007",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/007",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "takashi shiraishi"
+    },
+    {
+      "id": "30th-008",
+      "name": "Vivillon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "008",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/008",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "30th-009",
+      "name": "Vulpix",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "009",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/009",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "30th-010",
+      "name": "Ninetales",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/010",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "30th-011",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "011",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/011",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-012",
+      "name": "Ho-Oh",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "012",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/012",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "30th-013",
+      "name": "Victini",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "013",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/013",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "30th-014",
+      "name": "Reshiram",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "014",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/014",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "30th-015",
+      "name": "Fuecoco ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "015",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/015",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-016",
+      "name": "Slowpoke",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "016",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/016",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Uninori"
+    },
+    {
+      "id": "30th-017",
+      "name": "Lapras",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "017",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/017",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Masa"
+    },
+    {
+      "id": "30th-018",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "018",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/018",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-019",
+      "name": "Kyogre",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "019",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/019",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Tonji Matsuno"
+    },
+    {
+      "id": "30th-020",
+      "name": "Palkia",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "020",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/020",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "30th-021",
+      "name": "Greninja ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "021",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/021",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-022",
+      "name": "Wishiwashi",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "022",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/022",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Narano"
+    },
+    {
+      "id": "30th-023",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "023",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/023",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "30th-024",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "024",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/024",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "30th-025",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "025",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/025",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "30th-026",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "026",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/026",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "id": "30th-027",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "027",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/027",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Asako Ito"
+    },
+    {
+      "id": "30th-028",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "028",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/028",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "30th-029",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "029",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/029",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "James Turner"
+    },
+    {
+      "id": "30th-030",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "030",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/030",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "DOM"
+    },
+    {
+      "id": "30th-031",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "031",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/031",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "30th-032",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "032",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/032",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "30th-033",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "033",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/033",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Narumi Sato"
+    },
+    {
+      "id": "30th-034",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "034",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/034",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "USGMEN"
+    },
+    {
+      "id": "30th-035",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "035",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/035",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Susumu Maeya"
+    },
+    {
+      "id": "30th-036",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "036",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/036",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "id": "30th-037",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "037",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/037",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yuu Nishida"
+    },
+    {
+      "id": "30th-038",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "038",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/038",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Tetsu Kayama"
+    },
+    {
+      "id": "30th-039",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "039",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/039",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "30th-040",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "040",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/040",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shinji Kanda"
+    },
+    {
+      "id": "30th-041",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "041",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/041",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Rianti Hidayat"
+    },
+    {
+      "id": "30th-042",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "042",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/042",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "30th-043",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "043",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/043",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "OOYAMA"
+    },
+    {
+      "id": "30th-044",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "044",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/044",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "akagi"
+    },
+    {
+      "id": "30th-045",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "045",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/045",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "30th-046",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "046",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/046",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "svlt"
+    },
+    {
+      "id": "30th-047",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "047",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/047",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsuko Nishida"
+    },
+    {
+      "id": "30th-048",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "048",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/048",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "KIYOTAKA OSHIYAMA"
+    },
+    {
+      "id": "30th-049",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "049",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/049",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "30th-050",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "050",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/050",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "30th-051",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "051",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/051",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "30th-052",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "052",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/052",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
+    {
+      "id": "30th-053",
+      "name": "Pikachu ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "053",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/053",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-054",
+      "name": "Pikachu ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "054",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/054",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "takuyoa"
+    },
+    {
+      "id": "30th-055",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "055",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/055",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-056",
+      "name": "Zekrom",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "056",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/056",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "akagi"
+    },
+    {
+      "id": "30th-057",
+      "name": "Zeraora",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "057",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/057",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "id": "30th-058",
+      "name": "Toxel",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "058",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/058",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "30th-059",
+      "name": "Toxtricity",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "059",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/059",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Haru Akasaka"
+    },
+    {
+      "id": "30th-060",
+      "name": "Toxtricity",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "060",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/060",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
+    {
+      "id": "30th-061",
+      "name": "Morpeko",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "061",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/061",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "30th-062",
+      "name": "Miraidon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "062",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/062",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "30th-063",
+      "name": "Mewtwo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "063",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/063",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "30th-064",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "064",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/064",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-065",
+      "name": "Mew",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "065",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/065",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "30th-066",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "066",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/066",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "30th-067",
+      "name": "Marill",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "067",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/067",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "30th-068",
+      "name": "Azumarill",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "068",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/068",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "30th-069",
+      "name": "Espeon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "069",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/069",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "aspara"
+    },
+    {
+      "id": "30th-070",
+      "name": "Espeon ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "070",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/070",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-071",
+      "name": "Sylveon ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "071",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/071",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-072",
+      "name": "Unown",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "072",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/072",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "mingo"
+    },
+    {
+      "id": "30th-073",
+      "name": "Drifloon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "073",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/073",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
+    {
+      "id": "30th-074",
+      "name": "Cresselia",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "074",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/074",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "KEIICHIRO ITO"
+    },
+    {
+      "id": "30th-075",
+      "name": "Chandelure",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "075",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/075",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Yoshioka"
+    },
+    {
+      "id": "30th-076",
+      "name": "Xerneas",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "076",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/076",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "30th-077",
+      "name": "Comfey",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "077",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/077",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "30th-078",
+      "name": "Cosmog",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "078",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/078",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "30th-079",
+      "name": "Cosmoem",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "079",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/079",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Masako Tomii"
+    },
+    {
+      "id": "30th-080",
+      "name": "Lunala",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "080",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/080",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Bun Toujo"
+    },
+    {
+      "id": "30th-081",
+      "name": "Gimmighoul",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "081",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/081",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Fujimoto Gold"
+    },
+    {
+      "id": "30th-082",
+      "name": "Groudon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "082",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/082",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Takumi Wada"
+    },
+    {
+      "id": "30th-083",
+      "name": "Lucario",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "083",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/083",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "30th-084",
+      "name": "Seismitoad",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "084",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/084",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "30th-085",
+      "name": "Lycanroc",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "085",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/085",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "matazo"
+    },
+    {
+      "id": "30th-086",
+      "name": "Koraidon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "086",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/086",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-087",
+      "name": "Nidoran♀",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "087",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/087",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "30th-088",
+      "name": "Nidorina",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "088",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/088",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Miki Tanaka"
+    },
+    {
+      "id": "30th-089",
+      "name": "Meowth de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "089",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/089",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Natsumi Yoshida"
+    },
+    {
+      "id": "30th-090",
+      "name": "Gengar ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "090",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/090",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-091",
+      "name": "Umbreon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "091",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/091",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Iori Suzuki"
+    },
+    {
+      "id": "30th-092",
+      "name": "Umbreon ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "092",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/092",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
+      "id": "30th-093",
+      "name": "Murkrow",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "093",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/093",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "30th-094",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "094",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/094",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "30th-095",
+      "name": "Zorua",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "095",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/095",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Atsuya Uki"
+    },
+    {
+      "id": "30th-096",
+      "name": "Zoroark",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "096",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/096",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "30th-097",
+      "name": "Deino",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "097",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/097",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Gapao"
+    },
+    {
+      "id": "30th-098",
+      "name": "Zweilous",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "098",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/098",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "IKEDA Saki"
+    },
+    {
+      "id": "30th-099",
+      "name": "Hydreigon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "099",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/099",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "30th-100",
+      "name": "Yveltal",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "100",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/100",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "30th-101",
+      "name": "Meowth de Galar",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "101",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/101",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Mékayu"
+    },
+    {
+      "id": "30th-102",
+      "name": "Jirachi ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "102",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/102",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-103",
+      "name": "Dialga",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "103",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/103",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "toriyufu"
+    },
+    {
+      "id": "30th-104",
+      "name": "Ferrothorn",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "104",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/104",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Po-Suzuki"
+    },
+    {
+      "id": "30th-105",
+      "name": "Solgaleo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "105",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/105",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "30th-106",
+      "name": "Zacian",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "106",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/106",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "30th-107",
+      "name": "Zamazenta",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "107",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/107",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Tsuyoshi Nagano"
+    },
+    {
+      "id": "30th-108",
+      "name": "Gholdengo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "108",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/108",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "30th-109",
+      "name": "Salamence ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "109",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/109",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-110",
+      "name": "Jangmo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "110",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/110",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "miki kudo"
+    },
+    {
+      "id": "30th-111",
+      "name": "Hakamo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "111",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/111",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "30th-112",
+      "name": "Kommo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "112",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/112",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "MARINA Chikazawa"
+    },
+    {
+      "id": "30th-113",
+      "name": "Meowth",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "113",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/113",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "MINAMINAMI Take"
+    },
+    {
+      "id": "30th-114",
+      "name": "Kangaskhan",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "114",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/114",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Pani Kobayashi"
+    },
+    {
+      "id": "30th-115",
+      "name": "Ditto",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "115",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/115",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Toshinao Aoki"
+    },
+    {
+      "id": "30th-116",
+      "name": "Eevee",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "116",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/116",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Wintr Wandr"
+    },
+    {
+      "id": "30th-117",
+      "name": "Eevee",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "117",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/117",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "En Morikura"
+    },
+    {
+      "id": "30th-118",
+      "name": "Eevee",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "118",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/118",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "30th-119",
+      "name": "Snorlax",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "119",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/119",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Aya Kusube"
+    },
+    {
+      "id": "30th-120",
+      "name": "Igglybuff",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "120",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/120",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kanami Ogata"
+    },
+    {
+      "id": "30th-121",
+      "name": "Lugia",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "121",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/121",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
+    {
+      "id": "30th-122",
+      "name": "Zorua de Hisui",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "122",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/122",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Megumi Mizutani"
+    },
+    {
+      "id": "30th-123",
+      "name": "Zoroark de Hisui",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "123",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/123",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kamome Shirahama"
+    },
+    {
+      "id": "30th-124",
+      "name": "Minior",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "124",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/124",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "ryoma uratsuka"
+    },
+    {
+      "id": "30th-125",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "125",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/125",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kariya"
+    },
+    {
+      "id": "30th-126",
+      "name": "Pokétableta",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "126",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/126",
+      "types": null,
+      "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "30th-127",
+      "name": "Cambio",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "127",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/127",
+      "types": null,
+      "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "30th-128",
+      "name": "Ultra Ball",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "128",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/128",
+      "types": null,
+      "illustrator": "Yuka Morii"
+    },
+    {
+      "id": "30th-129",
+      "name": "Exeggutor de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "129",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/129",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "id": "30th-130",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "130",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/130",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "30th-131",
+      "name": "Lapras",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "131",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/131",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Amelicart"
+    },
+    {
+      "id": "30th-132",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "132",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/132",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "30th-133",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "133",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/133",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "30th-134",
+      "name": "Toxtricity",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "134",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/134",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "30th-135",
+      "name": "Morpeko",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "135",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/135",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yoshimi Miyoshi"
+    },
+    {
+      "id": "30th-136",
+      "name": "Drifloon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "136",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/136",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Whisker"
+    },
+    {
+      "id": "30th-137",
+      "name": "Chandelure",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "137",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/137",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "YASHIRO Nanaco"
+    },
+    {
+      "id": "30th-138",
+      "name": "Lycanroc",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "138",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/138",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Raita Kazama"
+    },
+    {
+      "id": "30th-139",
+      "name": "Meowth de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "139",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/139",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "30th-140",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "140",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/140",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "30th-141",
+      "name": "Meowth de Galar",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "141",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/141",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "30th-142",
+      "name": "Gholdengo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "142",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/142",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "toriyufu"
+    },
+    {
+      "id": "30th-143",
+      "name": "Kommo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "143",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/143",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
+      "id": "30th-144",
+      "name": "Meowth",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "144",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/144",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "30th-145",
+      "name": "Zorua de Hisui",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "145",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/145",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "0313"
+    },
+    {
+      "id": "30th-146",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "146",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/146",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "osare"
+    },
+    {
+      "id": "30th-147",
+      "name": "Fuecoco ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "147",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/147",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "30th-148",
+      "name": "Greninja ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "148",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/148",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "30th-149",
+      "name": "Pikachu ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "149",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/149",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kantaro"
+    },
+    {
+      "id": "30th-150",
+      "name": "Pikachu ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "150",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/150",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kantaro"
+    },
+    {
+      "id": "30th-151",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "151",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/151",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Yano Keiji"
+    },
+    {
+      "id": "30th-152",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "152",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/152",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kuroimori"
+    },
+    {
+      "id": "30th-153",
+      "name": "Sylveon ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "153",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/153",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "You Iribi"
+    },
+    {
+      "id": "30th-154",
+      "name": "Gengar ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "154",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/154",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "CHORISO"
+    },
+    {
+      "id": "30th-155",
+      "name": "Jirachi ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "155",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/155",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "30th-156",
+      "name": "Salamence ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "156",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/156",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
+      "id": "30th-157",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "157",
+      "rarity": "Futuristic Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/157",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "YOSHIROTTEN"
+    },
+    {
+      "id": "30th-158",
+      "name": "Mew ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "158",
+      "rarity": "Futuristic Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/158",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "YOSHIROTTEN"
+    },
     {
       "id": "me01-001",
       "name": "Bulbasaur",

@@ -1,7 +1,33 @@
 {
   "name": "Lugia",
-  "totalCards": 17,
+  "totalCards": 19,
   "cards": [
+    {
+      "id": "30th-c-029",
+      "name": "Lugia",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "029",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "30th-121",
+      "name": "Lugia",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "121",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/121",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
     {
       "id": "B2-131",
       "name": "Lugia",

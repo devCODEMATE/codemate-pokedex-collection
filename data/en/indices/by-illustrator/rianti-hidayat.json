@@ -1,7 +1,20 @@
 {
   "name": "Rianti Hidayat",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "30th-041",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "041",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/041",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Rianti Hidayat"
+    },
     {
       "id": "B1-163",
       "name": "Impidimp",

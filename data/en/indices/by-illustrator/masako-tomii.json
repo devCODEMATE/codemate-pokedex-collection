@@ -1,7 +1,20 @@
 {
   "name": "Masako Tomii",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
+    {
+      "id": "30th-079",
+      "name": "Cosmoem",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "079",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/079",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Masako Tomii"
+    },
     {
       "id": "A1a-062",
       "name": "Chatot",

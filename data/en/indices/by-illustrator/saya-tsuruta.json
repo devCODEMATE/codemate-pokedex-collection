@@ -1,6 +1,6 @@
 {
   "name": "Saya Tsuruta",
-  "totalCards": 143,
+  "totalCards": 144,
   "cards": [
     {
       "id": "2018sm-3",
@@ -49,6 +49,19 @@
       "number": "4",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "30th-067",
+      "name": "Marill",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "067",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/067",
       "types": [
         "Psychic"
       ],

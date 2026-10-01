@@ -1,7 +1,20 @@
 {
   "name": "osare",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
+    {
+      "id": "30th-146",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "146",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/146",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "osare"
+    },
     {
       "id": "B1-229",
       "name": "Rillaboom",

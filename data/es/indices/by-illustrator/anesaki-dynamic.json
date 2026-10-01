@@ -1,6 +1,6 @@
 {
   "name": "Anesaki Dynamic",
-  "totalCards": 153,
+  "totalCards": 154,
   "cards": [
     {
       "id": "2023sv-5",
@@ -12,6 +12,19 @@
       "image": null,
       "types": [
         "Agua"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "30th-012",
+      "name": "Ho-Oh",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "012",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/012",
+      "types": [
+        "Fuego"
       ],
       "illustrator": "Anesaki Dynamic"
     },

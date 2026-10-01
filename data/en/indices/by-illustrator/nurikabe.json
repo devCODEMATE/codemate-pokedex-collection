@@ -1,7 +1,33 @@
 {
   "name": "Nurikabe",
-  "totalCards": 30,
+  "totalCards": 32,
   "cards": [
+    {
+      "id": "30th-049",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "049",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/049",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "30th-105",
+      "name": "Solgaleo",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "105",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/105",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Nurikabe"
+    },
     {
       "id": "A1-055",
       "name": "Blastoise",

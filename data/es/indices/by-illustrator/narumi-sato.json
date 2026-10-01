@@ -1,6 +1,6 @@
 {
   "name": "Narumi Sato",
-  "totalCards": 43,
+  "totalCards": 44,
   "cards": [
     {
       "id": "2022swsh-4",
@@ -12,6 +12,19 @@
       "image": null,
       "types": [
         "Fuego"
+      ],
+      "illustrator": "Narumi Sato"
+    },
+    {
+      "id": "30th-033",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "033",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/033",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Narumi Sato"
     },

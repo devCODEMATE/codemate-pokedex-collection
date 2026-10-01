@@ -1,7 +1,20 @@
 {
   "name": "Ferrothorn",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
+    {
+      "id": "30th-104",
+      "name": "Ferrothorn",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "104",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/104",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Po-Suzuki"
+    },
     {
       "id": "bw2-72",
       "name": "Ferrothorn",

@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 50,
+  "totalCards": 52,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -12,6 +12,32 @@
       "image": null,
       "types": [
         "Agua"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "30th-031",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "031",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/031",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "30th-147",
+      "name": "Fuecoco ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "147",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/147",
+      "types": [
+        "Fuego"
       ],
       "illustrator": "Atsushi Furusawa"
     },

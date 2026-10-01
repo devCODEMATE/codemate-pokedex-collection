@@ -1,7 +1,20 @@
 {
   "name": "svlt",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-046",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "046",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/046",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "svlt"
+    },
     {
       "id": "me01-026",
       "name": "Scorbunny",

@@ -1,7 +1,20 @@
 {
   "name": "Metagross",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-c-003",
+      "name": "Metagross",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "003",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
     {
       "id": "bw9-52",
       "name": "Metagross",

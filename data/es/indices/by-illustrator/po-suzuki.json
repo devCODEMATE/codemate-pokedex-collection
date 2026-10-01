@@ -1,7 +1,20 @@
 {
   "name": "Po-Suzuki",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-104",
+      "name": "Ferrothorn",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "104",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/104",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Po-Suzuki"
+    },
     {
       "id": "me02.5-170",
       "name": "Staraptor de Laureano",

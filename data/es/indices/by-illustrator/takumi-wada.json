@@ -1,7 +1,20 @@
 {
   "name": "Takumi Wada",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
+    {
+      "id": "30th-082",
+      "name": "Groudon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "082",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/082",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Takumi Wada"
+    },
     {
       "id": "A2-200",
       "name": "Gallade ex",

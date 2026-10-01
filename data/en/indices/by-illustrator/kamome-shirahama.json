@@ -1,7 +1,20 @@
 {
   "name": "Kamome Shirahama",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "30th-123",
+      "name": "Hisuian Zoroark",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "123",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/123",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kamome Shirahama"
+    },
     {
       "id": "me03-057",
       "name": "Doublade",

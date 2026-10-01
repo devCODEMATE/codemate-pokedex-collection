@@ -1,6 +1,6 @@
 {
   "name": "Vulpix",
-  "totalCards": 39,
+  "totalCards": 40,
   "cards": [
     {
       "id": "2016xy-1",
@@ -12,6 +12,19 @@
       "image": null,
       "types": null,
       "illustrator": "kirisAki"
+    },
+    {
+      "id": "30th-009",
+      "name": "Vulpix",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "009",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/009",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "miki kudo"
     },
     {
       "id": "A1-037",

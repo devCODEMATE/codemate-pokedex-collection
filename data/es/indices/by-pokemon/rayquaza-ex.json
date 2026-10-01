@@ -1,7 +1,20 @@
 {
-  "name": "Rayquaza ex",
-  "totalCards": 7,
+  "name": "Rayquaza EX",
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-c-016",
+      "name": "Rayquaza EX",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "016",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
     {
       "id": "bw6-123",
       "name": "Rayquaza-EX",

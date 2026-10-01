@@ -1,7 +1,20 @@
 {
   "name": "Wishiwashi",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "30th-022",
+      "name": "Wishiwashi",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "022",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/022",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Narano"
+    },
     {
       "id": "A3-050",
       "name": "Wishiwashi",

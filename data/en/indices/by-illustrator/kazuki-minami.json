@@ -1,7 +1,33 @@
 {
   "name": "Kazuki Minami",
-  "totalCards": 1,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "30th-052",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "052",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/052",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
+    {
+      "id": "30th-121",
+      "name": "Lugia",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "121",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/121",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
     {
       "id": "svp-214",
       "name": "Pikachu",

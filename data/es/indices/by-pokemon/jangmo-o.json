@@ -1,7 +1,20 @@
 {
   "name": "Jangmo-o",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-110",
+      "name": "Jangmo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "110",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/110",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "miki kudo"
+    },
     {
       "id": "A3-125",
       "name": "Jangmo-o",

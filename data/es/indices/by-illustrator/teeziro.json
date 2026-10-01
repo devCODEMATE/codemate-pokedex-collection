@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 95,
+  "totalCards": 96,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -38,6 +38,19 @@
       "image": null,
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "30th-039",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "039",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/039",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Teeziro"
     },

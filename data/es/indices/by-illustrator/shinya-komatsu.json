@@ -1,7 +1,20 @@
 {
   "name": "Shinya Komatsu",
-  "totalCards": 25,
+  "totalCards": 26,
   "cards": [
+    {
+      "id": "30th-073",
+      "name": "Drifloon",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "073",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/073",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
     {
       "id": "A1-062",
       "name": "Tentacool",

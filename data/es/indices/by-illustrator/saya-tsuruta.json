@@ -1,6 +1,6 @@
 {
   "name": "Saya Tsuruta",
-  "totalCards": 109,
+  "totalCards": 110,
   "cards": [
     {
       "id": "2023sv-1",
@@ -23,6 +23,19 @@
       "number": "4",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
+    {
+      "id": "30th-067",
+      "name": "Marill",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "067",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/067",
       "types": [
         "Psíquico"
       ],

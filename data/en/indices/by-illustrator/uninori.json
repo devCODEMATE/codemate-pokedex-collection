@@ -1,7 +1,20 @@
 {
   "name": "Uninori",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
+    {
+      "id": "30th-016",
+      "name": "Slowpoke",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "016",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/016",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Uninori"
+    },
     {
       "id": "A4-182",
       "name": "Hoothoot",

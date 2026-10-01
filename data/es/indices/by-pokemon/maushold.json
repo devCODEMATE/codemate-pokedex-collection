@@ -1,7 +1,33 @@
 {
   "name": "Maushold",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "30th-125",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "125",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/125",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kariya"
+    },
+    {
+      "id": "30th-146",
+      "name": "Maushold",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "146",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/146",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "osare"
+    },
     {
       "id": "B2a-082",
       "name": "Maushold",

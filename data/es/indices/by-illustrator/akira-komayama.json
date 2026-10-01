@@ -1,6 +1,6 @@
 {
   "name": "Akira Komayama",
-  "totalCards": 232,
+  "totalCards": 233,
   "cards": [
     {
       "id": "2023sv-2",
@@ -25,6 +25,19 @@
       "image": null,
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "30th-042",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "042",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/042",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Akira Komayama"
     },

@@ -1,7 +1,20 @@
 {
   "name": "Zekrom",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
+    {
+      "id": "30th-056",
+      "name": "Zekrom",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "056",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/056",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "akagi"
+    },
     {
       "id": "bw1-114",
       "name": "Zekrom",

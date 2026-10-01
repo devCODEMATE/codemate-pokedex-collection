@@ -1,7 +1,20 @@
 {
   "name": "Exeggcute",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
+    {
+      "id": "30th-001",
+      "name": "Exeggcute",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "001",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/001",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Nelnal"
+    },
     {
       "id": "A1-021",
       "name": "Exeggcute",

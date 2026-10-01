@@ -1,6 +1,6 @@
 {
   "name": "Mina Nakai",
-  "totalCards": 102,
+  "totalCards": 103,
   "cards": [
     {
       "id": "2018sm-5",
@@ -10,6 +10,19 @@
       "number": "5",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Mina Nakai"
+    },
+    {
+      "id": "30th-078",
+      "name": "Cosmog",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "078",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/078",
       "types": [
         "Psychic"
       ],

@@ -1,7 +1,33 @@
 {
   "name": "AKIRA EGAWA",
-  "totalCards": 110,
+  "totalCards": 112,
   "cards": [
+    {
+      "id": "30th-106",
+      "name": "Zacian",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "106",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/106",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "30th-155",
+      "name": "Jirachi ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "155",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/155",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
     {
       "id": "A1-095",
       "name": "Raichu",

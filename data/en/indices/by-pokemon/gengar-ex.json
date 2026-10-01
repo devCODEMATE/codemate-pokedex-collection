@@ -1,7 +1,33 @@
 {
   "name": "Gengar ex",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-090",
+      "name": "Gengar ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "090",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/090",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-154",
+      "name": "Gengar ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "154",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/154",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "CHORISO"
+    },
     {
       "id": "A1-123",
       "name": "Gengar ex",

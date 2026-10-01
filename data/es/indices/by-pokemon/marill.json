@@ -1,7 +1,20 @@
 {
   "name": "Marill",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-067",
+      "name": "Marill",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "067",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/067",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Saya Tsuruta"
+    },
     {
       "id": "A2a-014",
       "name": "Marill",

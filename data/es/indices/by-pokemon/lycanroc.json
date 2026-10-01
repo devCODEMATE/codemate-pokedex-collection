@@ -1,7 +1,33 @@
 {
   "name": "Lycanroc",
-  "totalCards": 19,
+  "totalCards": 21,
   "cards": [
+    {
+      "id": "30th-085",
+      "name": "Lycanroc",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "085",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/085",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "matazo"
+    },
+    {
+      "id": "30th-138",
+      "name": "Lycanroc",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "138",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/138",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Raita Kazama"
+    },
     {
       "id": "A3-100",
       "name": "Lycanroc",

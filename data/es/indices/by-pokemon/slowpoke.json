@@ -1,7 +1,20 @@
 {
   "name": "Slowpoke",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-016",
+      "name": "Slowpoke",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "016",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/016",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Uninori"
+    },
     {
       "id": "A1-118",
       "name": "Slowpoke",

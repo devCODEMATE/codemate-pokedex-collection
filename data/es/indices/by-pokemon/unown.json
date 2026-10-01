@@ -1,7 +1,20 @@
 {
   "name": "Unown",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-072",
+      "name": "Unown",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "072",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/072",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "mingo"
+    },
     {
       "id": "A2a-034",
       "name": "Unown",

@@ -1,7 +1,20 @@
 {
   "name": "Zamazenta",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
+    {
+      "id": "30th-107",
+      "name": "Zamazenta",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "107",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/107",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Tsuyoshi Nagano"
+    },
     {
       "id": "sv10-146",
       "name": "Zamazenta",

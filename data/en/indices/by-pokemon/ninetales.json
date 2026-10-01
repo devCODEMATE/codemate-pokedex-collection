@@ -1,7 +1,20 @@
 {
   "name": "Ninetales",
-  "totalCards": 37,
+  "totalCards": 38,
   "cards": [
+    {
+      "id": "30th-010",
+      "name": "Ninetales",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "010",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/010",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "kodama"
+    },
     {
       "id": "A1-038",
       "name": "Ninetales",

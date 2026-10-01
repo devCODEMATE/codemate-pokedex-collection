@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 109,
+  "totalCards": 110,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -38,6 +38,19 @@
       "image": null,
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "30th-039",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "039",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/039",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "Teeziro"
     },

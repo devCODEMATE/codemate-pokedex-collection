@@ -1,7 +1,33 @@
 {
   "name": "akagi",
-  "totalCards": 39,
+  "totalCards": 41,
   "cards": [
+    {
+      "id": "30th-044",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "044",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/044",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "akagi"
+    },
+    {
+      "id": "30th-056",
+      "name": "Zekrom",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "056",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/056",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "akagi"
+    },
     {
       "id": "A2-150",
       "name": "Cyrus",

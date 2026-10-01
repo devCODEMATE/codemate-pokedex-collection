@@ -1,7 +1,20 @@
 {
   "name": "James Turner",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-029",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "029",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/029",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "James Turner"
+    },
     {
       "id": "bw4-15",
       "name": "Pansear",

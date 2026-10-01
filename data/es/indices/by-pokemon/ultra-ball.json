@@ -1,7 +1,18 @@
 {
   "name": "Ultra Ball",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
+    {
+      "id": "30th-128",
+      "name": "Ultra Ball",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "128",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/128",
+      "types": null,
+      "illustrator": "Yuka Morii"
+    },
     {
       "id": "me01-131",
       "name": "Ultra Ball",

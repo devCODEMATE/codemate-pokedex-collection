@@ -1,7 +1,20 @@
 {
   "name": "Illumise",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "30th-004",
+      "name": "Illumise",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "004",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Shibuzoh."
+    },
     {
       "id": "dp4-71",
       "name": "Illumise",

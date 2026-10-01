@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 225,
+  "totalCards": 226,
   "cards": [
     {
       "id": "2011bw-5",
@@ -88,6 +88,19 @@
       "image": null,
       "types": [
         "Lightning"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "30th-077",
+      "name": "Comfey",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "077",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/077",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "sui"
     },

@@ -1,7 +1,20 @@
 {
   "name": "Gimmighoul",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-081",
+      "name": "Gimmighoul",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "081",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/081",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Fujimoto Gold"
+    },
     {
       "id": "A2b-036",
       "name": "Gimmighoul",

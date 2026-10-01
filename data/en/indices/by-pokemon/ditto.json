@@ -1,7 +1,20 @@
 {
   "name": "Ditto",
-  "totalCards": 30,
+  "totalCards": 31,
   "cards": [
+    {
+      "id": "30th-115",
+      "name": "Ditto",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "115",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/115",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Toshinao Aoki"
+    },
     {
       "id": "A1-205",
       "name": "Ditto",

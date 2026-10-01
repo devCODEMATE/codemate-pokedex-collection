@@ -1,7 +1,20 @@
 {
   "name": "Yano Keiji",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-151",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "151",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/30th/151",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Yano Keiji"
+    },
     {
       "id": "me01-147",
       "name": "Garganacl",

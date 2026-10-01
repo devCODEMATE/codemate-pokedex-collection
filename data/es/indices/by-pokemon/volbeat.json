@@ -1,7 +1,20 @@
 {
   "name": "Volbeat",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "30th-003",
+      "name": "Volbeat",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "003",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
     {
       "id": "sm7-17",
       "name": "Volbeat",

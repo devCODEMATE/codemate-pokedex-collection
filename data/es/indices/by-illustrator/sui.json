@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 160,
+  "totalCards": 161,
   "cards": [
     {
       "id": "2022swsh-9",
@@ -12,6 +12,19 @@
       "image": null,
       "types": [
         "Rayo"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "30th-077",
+      "name": "Comfey",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "077",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/077",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "sui"
     },

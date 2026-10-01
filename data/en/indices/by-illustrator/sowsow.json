@@ -1,6 +1,6 @@
 {
   "name": "sowsow",
-  "totalCards": 122,
+  "totalCards": 123,
   "cards": [
     {
       "id": "2021swsh-2",
@@ -36,6 +36,19 @@
       "number": "8",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "30th-028",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "028",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/028",
       "types": [
         "Lightning"
       ],

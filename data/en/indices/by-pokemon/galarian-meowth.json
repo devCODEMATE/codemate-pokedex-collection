@@ -1,7 +1,33 @@
 {
   "name": "Galarian Meowth",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "30th-101",
+      "name": "Galarian Meowth",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "101",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/101",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Mékayu"
+    },
+    {
+      "id": "30th-141",
+      "name": "Galarian Meowth",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "141",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/141",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "OKUBO"
+    },
     {
       "id": "B2-110",
       "name": "Galarian Meowth",

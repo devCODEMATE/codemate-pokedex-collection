@@ -1,6 +1,6 @@
 {
   "name": "Mitsuhiro Arita",
-  "totalCards": 725,
+  "totalCards": 730,
   "cards": [
     {
       "id": "2019sm-9",
@@ -10,6 +10,71 @@
       "number": "9",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-001",
+      "name": "Charizard",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "001",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-008",
+      "name": "Pikachu & Zekrom GX",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "008",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-014",
+      "name": "Pikachu",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "014",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-c-025",
+      "name": "Scizor ex",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "025",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "30th-086",
+      "name": "Koraidon",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "086",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/086",
       "types": [
         "Fighting"
       ],

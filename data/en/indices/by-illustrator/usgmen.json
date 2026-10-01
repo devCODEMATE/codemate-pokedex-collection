@@ -1,7 +1,20 @@
 {
   "name": "USGMEN",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "30th-034",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "034",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/034",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "USGMEN"
+    },
     {
       "id": "A2b-095",
       "name": "Bibarel ex",

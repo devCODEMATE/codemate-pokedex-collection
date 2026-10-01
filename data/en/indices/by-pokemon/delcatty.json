@@ -1,7 +1,20 @@
 {
   "name": "Delcatty",
-  "totalCards": 22,
+  "totalCards": 23,
   "cards": [
+    {
+      "id": "30th-c-002",
+      "name": "Delcatty",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "002",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Atsuko Nishida"
+    },
     {
       "id": "A3-130",
       "name": "Delcatty",

@@ -1,7 +1,33 @@
 {
   "name": "toriyufu",
-  "totalCards": 19,
+  "totalCards": 21,
   "cards": [
+    {
+      "id": "30th-103",
+      "name": "Dialga",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "103",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/103",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "toriyufu"
+    },
+    {
+      "id": "30th-142",
+      "name": "Gholdengo",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "142",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/142",
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "toriyufu"
+    },
     {
       "id": "A2a-023",
       "name": "Origin Forme Palkia",

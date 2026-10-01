@@ -1,7 +1,20 @@
 {
   "name": "Deino",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
+    {
+      "id": "30th-097",
+      "name": "Deino",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "097",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/097",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Gapao"
+    },
     {
       "id": "bw3-77",
       "name": "Deino",

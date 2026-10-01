@@ -1,7 +1,33 @@
 {
   "name": "Zapdos",
-  "totalCards": 11,
+  "totalCards": 13,
   "cards": [
+    {
+      "id": "30th-055",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "055",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/055",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-133",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "133",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/133",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "mashu"
+    },
     {
       "id": "A1-103",
       "name": "Zapdos",

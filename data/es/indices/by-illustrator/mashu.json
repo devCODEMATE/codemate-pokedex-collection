@@ -1,7 +1,46 @@
 {
   "name": "mashu",
-  "totalCards": 17,
+  "totalCards": 20,
   "cards": [
+    {
+      "id": "30th-130",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "130",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/130",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "30th-132",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "132",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/132",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "mashu"
+    },
+    {
+      "id": "30th-133",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "133",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/133",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "mashu"
+    },
     {
       "id": "A2b-005",
       "name": "Sprigatito",

@@ -1,7 +1,33 @@
 {
   "name": "Jiro Sasumo",
-  "totalCards": 30,
+  "totalCards": 32,
   "cards": [
+    {
+      "id": "30th-013",
+      "name": "Victini",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "013",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/013",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "30th-111",
+      "name": "Hakamo-o",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "111",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/111",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
     {
       "id": "A3a-085",
       "name": "Lycanroc ex",

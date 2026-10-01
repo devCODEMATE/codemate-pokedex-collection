@@ -1,7 +1,33 @@
 {
   "name": "Jiro Sasumo",
-  "totalCards": 28,
+  "totalCards": 30,
   "cards": [
+    {
+      "id": "30th-013",
+      "name": "Victini",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "013",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/013",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "30th-111",
+      "name": "Hakamo-o",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "111",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/111",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
     {
       "id": "me01-186",
       "name": "Compasión de Blasco",

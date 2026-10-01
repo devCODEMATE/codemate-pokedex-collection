@@ -1,6 +1,6 @@
 {
   "name": "kawayoo",
-  "totalCards": 169,
+  "totalCards": 170,
   "cards": [
     {
       "id": "2023sv-15",
@@ -12,6 +12,19 @@
       "image": null,
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "30th-020",
+      "name": "Palkia",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "020",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/020",
+      "types": [
+        "Agua"
       ],
       "illustrator": "kawayoo"
     },

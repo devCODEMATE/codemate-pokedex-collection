@@ -1,7 +1,20 @@
 {
   "name": "Espeon ex",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-070",
+      "name": "Espeon ex",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "070",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/30th/070",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "sv08.5-034",
       "name": "Espeon ex",

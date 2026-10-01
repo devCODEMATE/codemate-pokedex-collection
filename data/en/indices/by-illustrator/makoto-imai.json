@@ -1,7 +1,20 @@
 {
   "name": "Makoto Imai",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
+    {
+      "id": "30th-c-011",
+      "name": "Crobat G",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "011",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Makoto Imai"
+    },
     {
       "id": "dpp-DP42",
       "name": "Carnivine G",

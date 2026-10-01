@@ -1,7 +1,20 @@
 {
   "name": "matazo",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
+    {
+      "id": "30th-085",
+      "name": "Lycanroc",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "085",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/085",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "matazo"
+    },
     {
       "id": "A2-178",
       "name": "Glameow",

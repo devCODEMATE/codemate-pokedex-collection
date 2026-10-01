@@ -1,7 +1,33 @@
 {
   "name": "Drifloon",
-  "totalCards": 23,
+  "totalCards": 25,
   "cards": [
+    {
+      "id": "30th-073",
+      "name": "Drifloon",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "073",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/073",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Shinya Komatsu"
+    },
+    {
+      "id": "30th-136",
+      "name": "Drifloon",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "136",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/136",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Whisker"
+    },
     {
       "id": "A2-073",
       "name": "Drifloon",

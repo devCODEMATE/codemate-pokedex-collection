@@ -1,7 +1,20 @@
 {
   "name": "MINAMINAMI Take",
-  "totalCards": 25,
+  "totalCards": 26,
   "cards": [
+    {
+      "id": "30th-113",
+      "name": "Meowth",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "113",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/113",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "MINAMINAMI Take"
+    },
     {
       "id": "A1a-028",
       "name": "Joltik",

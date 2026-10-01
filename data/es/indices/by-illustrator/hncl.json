@@ -1,6 +1,6 @@
 {
   "name": "hncl",
-  "totalCards": 44,
+  "totalCards": 45,
   "cards": [
     {
       "id": "2024sv-11",
@@ -10,6 +10,19 @@
       "number": "11",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "30th-100",
+      "name": "Yveltal",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "100",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/100",
       "types": [
         "Oscura"
       ],

@@ -1,7 +1,20 @@
 {
   "name": "Yoriyuki Ikegami",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
+    {
+      "id": "30th-003",
+      "name": "Volbeat",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "003",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Yoriyuki Ikegami"
+    },
     {
       "id": "A1-214",
       "name": "Wooloo",

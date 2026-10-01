@@ -1,7 +1,20 @@
 {
   "name": "DOM",
-  "totalCards": 45,
+  "totalCards": 46,
   "cards": [
+    {
+      "id": "30th-030",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "030",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/030",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "DOM"
+    },
     {
       "id": "A1-235",
       "name": "Electrode",

@@ -1,7 +1,20 @@
 {
   "name": "Gengar",
-  "totalCards": 31,
+  "totalCards": 32,
   "cards": [
+    {
+      "id": "30th-c-018",
+      "name": "Gengar",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "018",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Takashi Yamaguchi"
+    },
     {
       "id": "A1-122",
       "name": "Gengar",

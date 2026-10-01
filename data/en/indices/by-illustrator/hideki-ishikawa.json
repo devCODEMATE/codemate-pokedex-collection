@@ -1,7 +1,33 @@
 {
   "name": "Hideki Ishikawa",
-  "totalCards": 119,
+  "totalCards": 121,
   "cards": [
+    {
+      "id": "30th-c-012",
+      "name": "Raikou",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "012",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "30th-083",
+      "name": "Lucario",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "083",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/083",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
     {
       "id": "A1-223",
       "name": "Giovanni",

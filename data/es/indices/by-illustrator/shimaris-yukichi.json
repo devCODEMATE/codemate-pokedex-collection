@@ -1,7 +1,33 @@
 {
   "name": "Shimaris Yukichi",
-  "totalCards": 25,
+  "totalCards": 27,
   "cards": [
+    {
+      "id": "30th-050",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "050",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/050",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "30th-058",
+      "name": "Toxel",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "058",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/058",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shimaris Yukichi"
+    },
     {
       "id": "A2-164",
       "name": "Rotom",

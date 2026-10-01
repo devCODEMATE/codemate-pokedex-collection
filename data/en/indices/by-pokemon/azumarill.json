@@ -1,7 +1,20 @@
 {
   "name": "Azumarill",
-  "totalCards": 22,
+  "totalCards": 23,
   "cards": [
+    {
+      "id": "30th-068",
+      "name": "Azumarill",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "068",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/068",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
     {
       "id": "A2a-015",
       "name": "Azumarill",

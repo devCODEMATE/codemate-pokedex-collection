@@ -1,7 +1,33 @@
 {
   "name": "Scraggy",
-  "totalCards": 15,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-094",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "094",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/094",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "30th-140",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "140",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/140",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
     {
       "id": "bw1-68",
       "name": "Scraggy",

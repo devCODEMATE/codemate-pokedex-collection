@@ -1,7 +1,33 @@
 {
   "name": "Hisuian Zorua",
-  "totalCards": 1,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "30th-122",
+      "name": "Hisuian Zorua",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "122",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/122",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Megumi Mizutani"
+    },
+    {
+      "id": "30th-145",
+      "name": "Hisuian Zorua",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "145",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/145",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "0313"
+    },
     {
       "id": "swsh11-075",
       "name": "Hisuian Zorua",

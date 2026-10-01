@@ -1,6 +1,6 @@
 {
   "name": "Naoki Saito",
-  "totalCards": 304,
+  "totalCards": 305,
   "cards": [
     {
       "id": "2014xy-8",
@@ -37,6 +37,19 @@
       "rarity": "None",
       "image": null,
       "types": null,
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "30th-061",
+      "name": "Morpeko",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "061",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/061",
+      "types": [
+        "Lightning"
+      ],
       "illustrator": "Naoki Saito"
     },
     {

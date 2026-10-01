@@ -1,6 +1,6 @@
 {
   "name": "Souichirou Gunjima",
-  "totalCards": 148,
+  "totalCards": 149,
   "cards": [
     {
       "id": "2024sv-9",
@@ -10,6 +10,19 @@
       "number": "9",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "30th-094",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "094",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/094",
       "types": [
         "Darkness"
       ],

@@ -1,7 +1,33 @@
 {
   "name": "Palkia",
-  "totalCards": 4,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "30th-c-022",
+      "name": "Palkia",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "022",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "30th-020",
+      "name": "Palkia",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "020",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/020",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
     {
       "id": "cel25-4",
       "name": "Palkia",

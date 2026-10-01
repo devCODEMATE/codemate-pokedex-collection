@@ -1,7 +1,20 @@
 {
   "name": "Oswaldo KATO",
-  "totalCards": 91,
+  "totalCards": 92,
   "cards": [
+    {
+      "id": "30th-002",
+      "name": "Exeggutor de Alola",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/002",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Oswaldo KATO"
+    },
     {
       "id": "A1-127",
       "name": "Jynx",

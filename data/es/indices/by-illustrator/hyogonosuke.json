@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 90,
+  "totalCards": 93,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -25,6 +25,45 @@
       "image": null,
       "types": [
         "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-011",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "011",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/011",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-018",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "018",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/018",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-055",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "055",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/055",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "HYOGONOSUKE"
     },

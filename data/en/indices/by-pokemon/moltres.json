@@ -1,7 +1,33 @@
 {
   "name": "Moltres",
-  "totalCards": 23,
+  "totalCards": 25,
   "cards": [
+    {
+      "id": "30th-011",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "011",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/011",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-130",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "130",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/130",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "mashu"
+    },
     {
       "id": "A1-046",
       "name": "Moltres",

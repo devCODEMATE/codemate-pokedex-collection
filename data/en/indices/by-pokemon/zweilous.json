@@ -1,7 +1,20 @@
 {
   "name": "Zweilous",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-098",
+      "name": "Zweilous",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "098",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/098",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "IKEDA Saki"
+    },
     {
       "id": "B1-156",
       "name": "Zweilous",

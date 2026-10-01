@@ -1,7 +1,20 @@
 {
   "name": "mingo",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
+    {
+      "id": "30th-072",
+      "name": "Unown",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "072",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/072",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "mingo"
+    },
     {
       "id": "B2-063",
       "name": "Ralts",

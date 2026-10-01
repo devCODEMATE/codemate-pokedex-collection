@@ -1,7 +1,20 @@
 {
   "name": "Scizor ex",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "30th-c-025",
+      "name": "Scizor ex",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "025",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
     {
       "id": "sv05-111",
       "name": "Scizor ex",

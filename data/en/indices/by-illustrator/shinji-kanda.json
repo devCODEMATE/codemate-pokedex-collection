@@ -1,7 +1,33 @@
 {
   "name": "Shinji Kanda",
-  "totalCards": 27,
+  "totalCards": 29,
   "cards": [
+    {
+      "id": "30th-c-030",
+      "name": "Magikarp",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "030",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shinji Kanda"
+    },
+    {
+      "id": "30th-040",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "040",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/040",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Shinji Kanda"
+    },
     {
       "id": "A2-172",
       "name": "Spiritomb",

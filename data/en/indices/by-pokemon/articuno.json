@@ -1,7 +1,33 @@
 {
   "name": "Articuno",
-  "totalCards": 24,
+  "totalCards": 26,
   "cards": [
+    {
+      "id": "30th-018",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "018",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/018",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-132",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "132",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/132",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "mashu"
+    },
     {
       "id": "A1-083",
       "name": "Articuno",

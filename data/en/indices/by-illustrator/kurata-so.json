@@ -1,7 +1,33 @@
 {
   "name": "Kurata So",
-  "totalCards": 30,
+  "totalCards": 32,
   "cards": [
+    {
+      "id": "30th-006",
+      "name": "Cherubi",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/006",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kurata So"
+    },
+    {
+      "id": "30th-084",
+      "name": "Seismitoad",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "084",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/084",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kurata So"
+    },
     {
       "id": "A1-002",
       "name": "Ivysaur",

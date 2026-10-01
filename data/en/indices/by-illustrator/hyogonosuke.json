@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 100,
+  "totalCards": 103,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -25,6 +25,45 @@
       "image": null,
       "types": [
         "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-011",
+      "name": "Moltres",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "011",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/011",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-018",
+      "name": "Articuno",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "018",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/018",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "30th-055",
+      "name": "Zapdos",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "055",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/055",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "HYOGONOSUKE"
     },

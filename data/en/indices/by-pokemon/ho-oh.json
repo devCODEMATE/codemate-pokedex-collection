@@ -1,7 +1,20 @@
 {
   "name": "Ho-Oh",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-012",
+      "name": "Ho-Oh",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "012",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/012",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
     {
       "id": "B1-032",
       "name": "Ho-Oh",

@@ -1,6 +1,6 @@
 {
   "name": "Toshinao Aoki",
-  "totalCards": 66,
+  "totalCards": 67,
   "cards": [
     {
       "id": "2024sv-15",
@@ -10,6 +10,19 @@
       "number": "15",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Toshinao Aoki"
+    },
+    {
+      "id": "30th-115",
+      "name": "Ditto",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "115",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/115",
       "types": [
         "Colorless"
       ],

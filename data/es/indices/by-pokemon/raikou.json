@@ -1,7 +1,20 @@
 {
   "name": "Raikou",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "30th-c-012",
+      "name": "Raikou",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "012",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
     {
       "id": "B2a-128",
       "name": "Raikou",

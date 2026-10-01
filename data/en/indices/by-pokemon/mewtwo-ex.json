@@ -1,7 +1,46 @@
 {
   "name": "Mewtwo ex",
-  "totalCards": 24,
+  "totalCards": 27,
   "cards": [
+    {
+      "id": "30th-064",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "064",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/064",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "30th-151",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "151",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/151",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yano Keiji"
+    },
+    {
+      "id": "30th-157",
+      "name": "Mewtwo ex",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "157",
+      "rarity": "Futuristic Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/157",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "YOSHIROTTEN"
+    },
     {
       "id": "A1-129",
       "name": "Mewtwo ex",

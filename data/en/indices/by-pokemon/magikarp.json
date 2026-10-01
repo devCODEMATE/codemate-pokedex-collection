@@ -1,6 +1,6 @@
 {
   "name": "Magikarp",
-  "totalCards": 42,
+  "totalCards": 43,
   "cards": [
     {
       "id": "2016xy-4",
@@ -12,6 +12,19 @@
       "image": null,
       "types": null,
       "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "30th-c-030",
+      "name": "Magikarp",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "030",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Shinji Kanda"
     },
     {
       "id": "A1-077",

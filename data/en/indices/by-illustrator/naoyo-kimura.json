@@ -1,6 +1,6 @@
 {
   "name": "Naoyo Kimura",
-  "totalCards": 292,
+  "totalCards": 294,
   "cards": [
     {
       "id": "2022swsh-1",
@@ -23,6 +23,32 @@
       "number": "2",
       "rarity": "None",
       "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "30th-c-029",
+      "name": "Lugia",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "029",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "30th-045",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "045",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/045",
       "types": [
         "Lightning"
       ],

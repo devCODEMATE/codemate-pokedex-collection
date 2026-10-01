@@ -1,7 +1,20 @@
 {
   "name": "Tsuyoshi Nagano",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "30th-107",
+      "name": "Zamazenta",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "107",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/107",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Tsuyoshi Nagano"
+    },
     {
       "id": "me04-096",
       "name": "Tauros",

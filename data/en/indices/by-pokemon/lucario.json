@@ -1,7 +1,20 @@
 {
   "name": "Lucario",
-  "totalCards": 33,
+  "totalCards": 34,
   "cards": [
+    {
+      "id": "30th-083",
+      "name": "Lucario",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "083",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/083",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
     {
       "id": "A2-092",
       "name": "Lucario",

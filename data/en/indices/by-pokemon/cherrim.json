@@ -1,7 +1,20 @@
 {
   "name": "Cherrim",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
+    {
+      "id": "30th-007",
+      "name": "Cherrim",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "007",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/007",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "takashi shiraishi"
+    },
     {
       "id": "A2a-007",
       "name": "Cherrim",

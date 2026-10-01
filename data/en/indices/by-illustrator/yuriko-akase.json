@@ -1,7 +1,20 @@
 {
   "name": "Yuriko Akase",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-060",
+      "name": "Toxtricity",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "060",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/30th/060",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Yuriko Akase"
+    },
     {
       "id": "A2a-079",
       "name": "Sudowoodo",

@@ -1,7 +1,20 @@
 {
   "name": "Raikou",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-c-012",
+      "name": "Raikou",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "012",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
     {
       "id": "A4-071",
       "name": "Raikou",

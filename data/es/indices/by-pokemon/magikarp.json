@@ -1,7 +1,20 @@
 {
   "name": "Magikarp",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
+    {
+      "id": "30th-c-030",
+      "name": "Magikarp",
+      "set": "30th-c",
+      "setName": "Colección Clásica del 30.º Aniversario",
+      "number": "030",
+      "rarity": "Ninguno",
+      "image": null,
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shinji Kanda"
+    },
     {
       "id": "A1-077",
       "name": "Magikarp",

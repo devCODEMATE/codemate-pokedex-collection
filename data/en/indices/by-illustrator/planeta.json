@@ -1,7 +1,20 @@
 {
   "name": "PLANETA",
-  "totalCards": 48,
+  "totalCards": 49,
   "cards": [
+    {
+      "id": "30th-c-017",
+      "name": "Solgaleo GX",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "017",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Metal"
+      ],
+      "illustrator": "PLANETA"
+    },
     {
       "id": "g1-42",
       "name": "Machamp",

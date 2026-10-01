@@ -1,6 +1,6 @@
 {
   "name": "sowsow",
-  "totalCards": 113,
+  "totalCards": 114,
   "cards": [
     {
       "id": "2022swsh-10",
@@ -23,6 +23,19 @@
       "number": "8",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "sowsow"
+    },
+    {
+      "id": "30th-028",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "028",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/es/me/30th/028",
       "types": [
         "Rayo"
       ],

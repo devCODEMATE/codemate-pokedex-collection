@@ -1,7 +1,33 @@
 {
   "name": "Gholdengo",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "30th-108",
+      "name": "Gholdengo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "108",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/30th/108",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "30th-142",
+      "name": "Gholdengo",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "142",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/142",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "toriyufu"
+    },
     {
       "id": "A2b-057",
       "name": "Gholdengo",

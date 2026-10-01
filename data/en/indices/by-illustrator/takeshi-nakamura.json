@@ -1,7 +1,20 @@
 {
   "name": "Takeshi Nakamura",
-  "totalCards": 32,
+  "totalCards": 33,
   "cards": [
+    {
+      "id": "30th-026",
+      "name": "Pikachu",
+      "set": "30th",
+      "setName": "30th Celebration",
+      "number": "026",
+      "rarity": "Pikachu Rare",
+      "image": "https://assets.tcgdex.net/en/me/30th/026",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Takeshi Nakamura"
+    },
     {
       "id": "A3-103",
       "name": "Mudsdale",

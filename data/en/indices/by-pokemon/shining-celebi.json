@@ -1,7 +1,20 @@
 {
   "name": "Shining Celebi",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "30th-c-024",
+      "name": "Shining Celebi",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "024",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Hironobu Yoshida"
+    },
     {
       "id": "neo4-106",
       "name": "Shining Celebi",

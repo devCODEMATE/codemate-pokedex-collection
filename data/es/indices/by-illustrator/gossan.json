@@ -1,7 +1,20 @@
 {
   "name": "GOSSAN",
-  "totalCards": 79,
+  "totalCards": 80,
   "cards": [
+    {
+      "id": "30th-140",
+      "name": "Scraggy",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "140",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/30th/140",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
+    },
     {
       "id": "A1-052",
       "name": "Centiskorch",

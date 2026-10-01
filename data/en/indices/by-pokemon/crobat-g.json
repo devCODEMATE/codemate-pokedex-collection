@@ -1,7 +1,20 @@
 {
   "name": "Crobat G",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
+    {
+      "id": "30th-c-011",
+      "name": "Crobat G",
+      "set": "30th-c",
+      "setName": "30th Classic Collection",
+      "number": "011",
+      "rarity": "None",
+      "image": null,
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Makoto Imai"
+    },
     {
       "id": "pl1-47",
       "name": "Crobat G",

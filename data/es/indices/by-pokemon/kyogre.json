@@ -1,7 +1,20 @@
 {
   "name": "Kyogre",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "30th-019",
+      "name": "Kyogre",
+      "set": "30th",
+      "setName": "Celebración 30.º Aniversario",
+      "number": "019",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/30th/019",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Tonji Matsuno"
+    },
     {
       "id": "cel25-3",
       "name": "Kyogre",
