@@ -1,6 +1,6 @@
 {
   "name": "nisimono",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1a-023",
@@ -62,6 +62,19 @@
       "number": "003",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me05/003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
+      "id": "me06-006",
+      "name": "Combee",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "006",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/006",
       "types": [
         "Planta"
       ],

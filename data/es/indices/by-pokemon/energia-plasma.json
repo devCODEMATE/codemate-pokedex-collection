@@ -1,7 +1,18 @@
 {
   "name": "Energía Plasma",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "bw10-91",
+      "name": "Energía Plasma",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "91",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/91",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "bw8-127",
       "name": "Energía Plasma",

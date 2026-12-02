@@ -1,6 +1,6 @@
 {
   "name": "Dolliv",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "B2a-008",
@@ -14,6 +14,19 @@
         "Grass"
       ],
       "illustrator": "Mizue"
+    },
+    {
+      "id": "me06-016",
+      "name": "Dolliv",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "016",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/016",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Eri Kamei"
     },
     {
       "id": "sv01-022",

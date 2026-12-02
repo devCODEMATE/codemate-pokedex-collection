@@ -1,6 +1,6 @@
 {
   "name": "Thundurus",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "bw11-50",
@@ -53,6 +53,19 @@
         "Lightning"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-035",
+      "name": "Thundurus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "035",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/035",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Takumi Wada"
     },
     {
       "id": "sm11-68",

@@ -1,7 +1,29 @@
 {
   "name": "Carameloraro",
-  "totalCards": 1,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "bw10-105",
+      "name": "Carameloraro",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "105",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/105",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-85",
+      "name": "Carameloraro",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "85",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/85",
+      "types": null,
+      "illustrator": "Ryo Ueda"
+    },
     {
       "id": "bw5-100",
       "name": "Carameloraro",

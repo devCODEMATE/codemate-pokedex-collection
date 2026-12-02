@@ -1,6 +1,6 @@
 {
   "name": "Miraidon",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "2024sv-3",
@@ -53,6 +53,19 @@
         "Lightning"
       ],
       "illustrator": "mashu"
+    },
+    {
+      "id": "me06-042",
+      "name": "Miraidon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "042",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/042",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
     },
     {
       "id": "sv01-080",

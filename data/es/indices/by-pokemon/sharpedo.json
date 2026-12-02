@@ -1,6 +1,6 @@
 {
   "name": "Sharpedo",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "bw8-33",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-062",
+      "name": "Sharpedo",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "062",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/062",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
     },
     {
       "id": "sm10-111",

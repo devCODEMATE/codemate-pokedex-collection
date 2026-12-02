@@ -1,6 +1,6 @@
 {
   "name": "Kazumasa Yasukuni",
-  "totalCards": 31,
+  "totalCards": 33,
   "cards": [
     {
       "id": "30th-062",
@@ -194,6 +194,32 @@
       "image": "https://assets.tcgdex.net/es/me/me04/118",
       "types": [
         "Dragón"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-003",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "003",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-062",
+      "name": "Sharpedo",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "062",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/062",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Kazumasa Yasukuni"
     },

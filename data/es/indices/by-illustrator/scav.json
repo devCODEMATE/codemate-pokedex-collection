@@ -1,6 +1,6 @@
 {
   "name": "Scav",
-  "totalCards": 38,
+  "totalCards": 39,
   "cards": [
     {
       "id": "A1-186",
@@ -103,6 +103,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/176",
       "types": [
         "Incolora"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "me06-074",
+      "name": "Hakamo-o",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "074",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/074",
+      "types": [
+        "Dragón"
       ],
       "illustrator": "Scav"
     },

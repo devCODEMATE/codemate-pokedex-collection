@@ -1,6 +1,6 @@
 {
   "name": "Electivire",
-  "totalCards": 17,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A2-057",
@@ -27,6 +27,32 @@
         "Rayo"
       ],
       "illustrator": "BERUBURI"
+    },
+    {
+      "id": "me06-031",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "031",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/031",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-108",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "108",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/108",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Rianti Hidayat"
     },
     {
       "id": "P-A-036",

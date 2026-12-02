@@ -1,6 +1,6 @@
 {
   "name": "Nisota Niso",
-  "totalCards": 51,
+  "totalCards": 53,
   "cards": [
     {
       "id": "A1-121",
@@ -192,6 +192,32 @@
       "number": "050",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me05/050",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-053",
+      "name": "Groudon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "053",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/053",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-071",
+      "name": "Zarude",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "071",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/071",
       "types": [
         "Darkness"
       ],

@@ -1,6 +1,6 @@
 {
   "name": "Pokémon Catcher",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "bw10-83",
@@ -43,6 +43,17 @@
       "number": "082",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me03/082",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me06-129",
+      "name": "Pokémon Catcher",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "129",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/129",
       "types": null,
       "illustrator": "Studio Bora Inc."
     },

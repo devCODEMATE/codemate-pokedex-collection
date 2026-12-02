@@ -1,6 +1,6 @@
 {
   "name": "Raikou-EX",
-  "totalCards": 2,
+  "totalCards": 5,
   "cards": [
     {
       "id": "bw5-105",
@@ -27,6 +27,45 @@
         "Rayo"
       ],
       "illustrator": "Shizurow"
+    },
+    {
+      "id": "me06-033",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "033",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/033",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me06-121",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "121",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/121",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me06-136",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "136",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me06/136",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Oku"
     }
   ]
 }

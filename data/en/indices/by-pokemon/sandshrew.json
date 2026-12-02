@@ -1,6 +1,6 @@
 {
   "name": "Sandshrew",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A1-137",
@@ -209,6 +209,19 @@
         "Fighting"
       ],
       "illustrator": "Shinji Kanda"
+    },
+    {
+      "id": "me06-049",
+      "name": "Sandshrew",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "049",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/049",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Izucch"
     },
     {
       "id": "pl3-124",

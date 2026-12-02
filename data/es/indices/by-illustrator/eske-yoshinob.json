@@ -1,6 +1,6 @@
 {
   "name": "Eske Yoshinob",
-  "totalCards": 130,
+  "totalCards": 134,
   "cards": [
     {
       "id": "30th-c-004",
@@ -23,6 +23,58 @@
       "number": "016",
       "rarity": "Ninguno",
       "image": null,
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-11",
+      "name": "Genesect-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "11",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/11",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-30",
+      "name": "Kyurem-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "30",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/30",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-65",
+      "name": "Dialga-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "65",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/65",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-66",
+      "name": "Palkia-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "66",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/66",
       "types": [
         "Dragón"
       ],

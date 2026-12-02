@@ -1,6 +1,6 @@
 {
   "name": "DOM",
-  "totalCards": 54,
+  "totalCards": 56,
   "cards": [
     {
       "id": "30th-030",
@@ -290,6 +290,28 @@
       "number": "118",
       "rarity": "Special illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me05/118",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me06-092",
+      "name": "Emcee's Hype",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "092",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/092",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me06-128",
+      "name": "Emcee's Hype",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "128",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/128",
       "types": null,
       "illustrator": "DOM"
     },

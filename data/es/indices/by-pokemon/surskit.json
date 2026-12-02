@@ -1,6 +1,6 @@
 {
   "name": "Surskit",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A3-003",
@@ -14,6 +14,32 @@
         "Planta"
       ],
       "illustrator": "Miki Tanaka"
+    },
+    {
+      "id": "bw10-1",
+      "name": "Surskit",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "1",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/1",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "me06-002",
+      "name": "Surskit",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/002",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Gemi"
     },
     {
       "id": "sm1-7",

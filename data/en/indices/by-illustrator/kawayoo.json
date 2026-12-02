@@ -1,6 +1,6 @@
 {
   "name": "kawayoo",
-  "totalCards": 238,
+  "totalCards": 239,
   "cards": [
     {
       "id": "2023sv-15",
@@ -1128,6 +1128,19 @@
       "number": "058",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me05/058",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me06-068",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "068",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/068",
       "types": [
         "Darkness"
       ],

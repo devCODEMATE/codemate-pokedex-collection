@@ -1,6 +1,6 @@
 {
   "name": "Jerky",
-  "totalCards": 54,
+  "totalCards": 55,
   "cards": [
     {
       "id": "30th-008",
@@ -272,6 +272,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/092",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "me06-010",
+      "name": "Wimpod",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/010",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Jerky"
     },

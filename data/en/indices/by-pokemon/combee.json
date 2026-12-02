@@ -1,6 +1,6 @@
 {
   "name": "Combee",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A2-017",
@@ -105,6 +105,19 @@
         "Grass"
       ],
       "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "me06-006",
+      "name": "Combee",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/006",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nisimono"
     },
     {
       "id": "pl1-71",

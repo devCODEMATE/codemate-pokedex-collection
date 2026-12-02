@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 52,
+  "totalCards": 54,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -204,6 +204,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/046",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-042",
+      "name": "Miraidon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "042",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/042",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-082",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "082",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/082",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Atsushi Furusawa"
     },

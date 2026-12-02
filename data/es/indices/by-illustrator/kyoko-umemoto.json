@@ -1,6 +1,6 @@
 {
   "name": "Kyoko Umemoto",
-  "totalCards": 100,
+  "totalCards": 102,
   "cards": [
     {
       "id": "A1-013",
@@ -168,6 +168,32 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/092",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "bw10-21",
+      "name": "Snorunt",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "21",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/21",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "bw10-34",
+      "name": "Drifloon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "34",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/34",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "Kyoko Umemoto"
     },

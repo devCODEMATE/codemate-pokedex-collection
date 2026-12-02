@@ -1,6 +1,6 @@
 {
   "name": "Sprigatito",
-  "totalCards": 12,
+  "totalCards": 14,
   "cards": [
     {
       "id": "2023sv-1",
@@ -53,6 +53,32 @@
         "Planta"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-012",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "012",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/012",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Makura Tami"
+    },
+    {
+      "id": "me06-105",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "105",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/105",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "P-A-052",

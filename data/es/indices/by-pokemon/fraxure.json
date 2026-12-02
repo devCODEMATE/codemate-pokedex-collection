@@ -1,7 +1,20 @@
 {
   "name": "Fraxure",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "bw10-68",
+      "name": "Fraxure",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "68",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/68",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
     {
       "id": "bw3-87",
       "name": "Fraxure",

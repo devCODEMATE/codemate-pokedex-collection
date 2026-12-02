@@ -1,6 +1,6 @@
 {
   "name": "Jolteon",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A1-102",
@@ -40,6 +40,19 @@
         "Rayo"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-032",
+      "name": "Jolteon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "032",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/032",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "hncl"
     },
     {
       "id": "P-A-086",

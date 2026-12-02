@@ -1,6 +1,6 @@
 {
   "name": "Jellicent",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A4a-039",
@@ -92,6 +92,19 @@
         "Water"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-028",
+      "name": "Jellicent",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "028",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/028",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Nurikabe"
     },
     {
       "id": "swsh5-42",

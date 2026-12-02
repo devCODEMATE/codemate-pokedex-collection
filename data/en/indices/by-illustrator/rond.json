@@ -1,6 +1,6 @@
 {
   "name": "Rond",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A2-167",
@@ -38,6 +38,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/232",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Rond"
+    },
+    {
+      "id": "me06-113",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "113",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/113",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Rond"
     },

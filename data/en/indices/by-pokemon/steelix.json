@@ -1,6 +1,6 @@
 {
   "name": "Steelix",
-  "totalCards": 25,
+  "totalCards": 26,
   "cards": [
     {
       "id": "A4-122",
@@ -183,6 +183,19 @@
         "Metal"
       ],
       "illustrator": "Tonji Matsuno"
+    },
+    {
+      "id": "me06-052",
+      "name": "Steelix",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "052",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/052",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shin Nagasawa"
     },
     {
       "id": "neo1-15",

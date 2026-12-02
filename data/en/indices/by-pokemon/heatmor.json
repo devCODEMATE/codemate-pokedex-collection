@@ -1,6 +1,6 @@
 {
   "name": "Heatmor",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A1-048",
@@ -79,6 +79,19 @@
         "Fire"
       ],
       "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "me06-024",
+      "name": "Heatmor",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "024",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/024",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Takeshi Nakamura"
     },
     {
       "id": "sm3-24",

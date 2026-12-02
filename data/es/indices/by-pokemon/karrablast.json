@@ -1,6 +1,6 @@
 {
   "name": "Karrablast",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A3-006",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "OOYAMA"
+    },
+    {
+      "id": "bw10-6",
+      "name": "Karrablast",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "6",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/6",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "match"
     },
     {
       "id": "bw3-8",

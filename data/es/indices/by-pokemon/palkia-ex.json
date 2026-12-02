@@ -1,6 +1,6 @@
 {
   "name": "Palkia ex",
-  "totalCards": 5,
+  "totalCards": 7,
   "cards": [
     {
       "id": "A2-049",
@@ -53,6 +53,32 @@
         "Agua"
       ],
       "illustrator": "PLANETA CG Works"
+    },
+    {
+      "id": "bw10-100",
+      "name": "Palkia-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "100",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/100",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-66",
+      "name": "Palkia-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "66",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/66",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
     },
     {
       "id": "xy9-31",

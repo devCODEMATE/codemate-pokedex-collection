@@ -1,7 +1,20 @@
 {
   "name": "Octillery",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
+    {
+      "id": "bw10-19",
+      "name": "Octillery",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "19",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/19",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "me04-017",
       "name": "Octillery",

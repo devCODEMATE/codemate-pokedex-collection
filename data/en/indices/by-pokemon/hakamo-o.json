@@ -1,6 +1,6 @@
 {
   "name": "Hakamo-o",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "30th-111",
@@ -27,6 +27,19 @@
         "Dragon"
       ],
       "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me06-074",
+      "name": "Hakamo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "074",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/074",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Scav"
     },
     {
       "id": "sm12-162",

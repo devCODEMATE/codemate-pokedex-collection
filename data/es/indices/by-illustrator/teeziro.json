@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 96,
+  "totalCards": 98,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -323,6 +323,30 @@
       "number": "112",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me05/112",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-018",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "018",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/018",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-140",
+      "name": "Confianza de Tristana",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "140",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me06/140",
       "types": null,
       "illustrator": "Teeziro"
     },

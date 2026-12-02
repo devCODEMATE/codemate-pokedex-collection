@@ -1,6 +1,6 @@
 {
   "name": "Shin Nagasawa",
-  "totalCards": 271,
+  "totalCards": 273,
   "cards": [
     {
       "id": "A1-007",
@@ -322,6 +322,19 @@
       "number": "065",
       "rarity": "Dos Diamantes",
       "image": null,
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "bw10-56",
+      "name": "Houndoom",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "56",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/56",
       "types": [
         "Oscura"
       ],
@@ -896,6 +909,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02/060",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "me06-052",
+      "name": "Steelix",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "052",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/052",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Shin Nagasawa"
     },

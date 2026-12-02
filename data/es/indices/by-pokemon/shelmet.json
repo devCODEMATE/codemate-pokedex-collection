@@ -1,7 +1,20 @@
 {
   "name": "Shelmet",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "bw10-7",
+      "name": "Shelmet",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "7",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/7",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
     {
       "id": "bw3-11",
       "name": "Shelmet",

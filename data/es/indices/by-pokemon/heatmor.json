@@ -1,6 +1,6 @@
 {
   "name": "Heatmor",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-048",
@@ -53,6 +53,19 @@
         "Fuego"
       ],
       "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "me06-024",
+      "name": "Heatmor",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "024",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/024",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Takeshi Nakamura"
     },
     {
       "id": "sm3-24",

@@ -1,6 +1,6 @@
 {
   "name": "Sumiyoshi Kizuki",
-  "totalCards": 80,
+  "totalCards": 83,
   "cards": [
     {
       "id": "A1-020",
@@ -129,6 +129,45 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/129",
       "types": [
         "Incolora"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw10-36",
+      "name": "Uxie",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "36",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/36",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw10-55",
+      "name": "Houndour",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "55",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/55",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw10-7",
+      "name": "Shelmet",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "7",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/7",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Sumiyoshi Kizuki"
     },

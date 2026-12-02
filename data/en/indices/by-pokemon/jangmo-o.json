@@ -1,6 +1,6 @@
 {
   "name": "Jangmo-o",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "30th-110",
@@ -27,6 +27,19 @@
         "Dragon"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me06-073",
+      "name": "Jangmo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "073",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/073",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "June"
     },
     {
       "id": "sm12-160",

@@ -1,6 +1,6 @@
 {
   "name": "aoki",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A1-093",
@@ -36,6 +36,19 @@
       "number": "041",
       "rarity": "Rare",
       "image": "https://assets.tcgdex.net/en/me/me03/041",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "me06-050",
+      "name": "Sandslash",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "050",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/050",
       "types": [
         "Fighting"
       ],

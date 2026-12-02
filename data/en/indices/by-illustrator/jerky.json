@@ -1,6 +1,6 @@
 {
   "name": "Jerky",
-  "totalCards": 58,
+  "totalCards": 59,
   "cards": [
     {
       "id": "30th-008",
@@ -311,6 +311,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/092",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "me06-010",
+      "name": "Wimpod",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "010",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/010",
+      "types": [
+        "Grass"
       ],
       "illustrator": "Jerky"
     },

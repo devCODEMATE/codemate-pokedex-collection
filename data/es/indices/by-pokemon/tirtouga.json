@@ -1,7 +1,20 @@
 {
   "name": "Tirtouga",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "bw10-27",
+      "name": "Tirtouga",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "27",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/27",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Midori Harada"
+    },
     {
       "id": "bw3-25",
       "name": "Tirtouga",

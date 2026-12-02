@@ -1,7 +1,33 @@
 {
   "name": "Azurill",
-  "totalCards": 1,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "me06-080",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "080",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/080",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "TOMATO MARKET"
+    },
+    {
+      "id": "me06-115",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "115",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/115",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Narumi Sato"
+    },
     {
       "id": "sm12-146",
       "name": "Azurill",

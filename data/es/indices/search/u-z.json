@@ -1,5 +1,5 @@
 {
-  "totalCards": 1359,
+  "totalCards": 1377,
   "cards": [
     {
       "id": "sm7.5-58",
@@ -291,6 +291,17 @@
         "Dragón"
       ],
       "illustrator": "PLANETA Otani"
+    },
+    {
+      "id": "bw10-90",
+      "name": "Ultraball",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "90",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/90",
+      "types": null,
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw5-102",
@@ -1263,6 +1274,19 @@
       "illustrator": null
     },
     {
+      "id": "bw10-76",
+      "name": "Ursaring",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "76",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/76",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
       "id": "sm12-172",
       "name": "Ursaring",
       "set": "sm12",
@@ -1794,6 +1818,19 @@
         "Psíquico"
       ],
       "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "bw10-36",
+      "name": "Uxie",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "36",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/36",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
     },
     {
       "id": "sm11-83",
@@ -3850,6 +3887,19 @@
       "illustrator": "Hajime Kusajima"
     },
     {
+      "id": "me06-007",
+      "name": "Vespiquen",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "007",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/007",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Masako Tomii"
+    },
+    {
       "id": "sm8-32",
       "name": "Vespiquen",
       "set": "sm8",
@@ -5531,6 +5581,19 @@
       "illustrator": "GIDORA"
     },
     {
+      "id": "bw10-103",
+      "name": "Virizion",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "103",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/103",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ayaka Yoshida"
+    },
+    {
       "id": "bw2-17",
       "name": "Virizion",
       "set": "bw2",
@@ -5568,6 +5631,19 @@
         "Planta"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-009",
+      "name": "Virizion",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "009",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/009",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "sm3.5-8",
@@ -5724,6 +5800,32 @@
         "Planta"
       ],
       "illustrator": null
+    },
+    {
+      "id": "bw10-9",
+      "name": "Virizion-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "9",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/9",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-96",
+      "name": "Virizion-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "96",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/96",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "swsh4-160",
@@ -6279,6 +6381,19 @@
         "Fuego"
       ],
       "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "bw10-13",
+      "name": "Volcarona",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "13",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/13",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw3-21",
@@ -7852,6 +7967,19 @@
       "illustrator": "Nisota Niso"
     },
     {
+      "id": "bw10-15",
+      "name": "Wartortle",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "15",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/15",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
       "id": "bw7-30",
       "name": "Wartortle",
       "set": "bw7",
@@ -8097,6 +8225,19 @@
         "Rayo"
       ],
       "illustrator": "sowsow"
+    },
+    {
+      "id": "me06-040",
+      "name": "Wattrel",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "040",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/040",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yukihiro Tada"
     },
     {
       "id": "sv01-077",
@@ -10179,6 +10320,19 @@
       "illustrator": "0313"
     },
     {
+      "id": "me06-010",
+      "name": "Wimpod",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/010",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
       "id": "sm11-50",
       "name": "Wimpod",
       "set": "sm11",
@@ -10528,6 +10682,32 @@
         "Agua"
       ],
       "illustrator": "Nurikabe"
+    },
+    {
+      "id": "me06-029",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "029",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/029",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-120",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "120",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/120",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "sm12-63",
@@ -14786,6 +14966,19 @@
       "illustrator": "matazo"
     },
     {
+      "id": "me06-071",
+      "name": "Zarude",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "071",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/071",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
       "id": "sv08-011",
       "name": "Zarude",
       "set": "sv08",
@@ -16312,6 +16505,19 @@
       "illustrator": null
     },
     {
+      "id": "me06-067",
+      "name": "Zoroark ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "067",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/067",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
       "id": "me02.5-137",
       "name": "Zoroark ex de N",
       "set": "me02.5",
@@ -16505,6 +16711,32 @@
         "Oscura"
       ],
       "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-066",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "066",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/066",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-112",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "112",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/112",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "sm3.5-52",

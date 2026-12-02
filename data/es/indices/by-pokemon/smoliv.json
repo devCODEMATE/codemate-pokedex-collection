@@ -1,6 +1,6 @@
 {
   "name": "Smoliv",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "B2a-007",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "yuu"
+    },
+    {
+      "id": "me06-015",
+      "name": "Smoliv",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "015",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/015",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kanami Ogata"
     },
     {
       "id": "sv01-020",

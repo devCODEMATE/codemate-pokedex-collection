@@ -1,6 +1,6 @@
 {
   "name": "Izucch",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "me02.5-052",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/052",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Izucch"
+    },
+    {
+      "id": "me06-049",
+      "name": "Sandshrew",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "049",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/049",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Izucch"
     },

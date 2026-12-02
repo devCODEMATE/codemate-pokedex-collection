@@ -1,6 +1,6 @@
 {
   "name": "Cyclizar",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "2023sv-14",
@@ -40,6 +40,19 @@
         "Incolora"
       ],
       "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me06-076",
+      "name": "Cyclizar",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "076",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/076",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Saboteri"
     },
     {
       "id": "P-A-051",

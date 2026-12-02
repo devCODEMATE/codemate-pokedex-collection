@@ -1,6 +1,6 @@
 {
   "name": "kawayoo",
-  "totalCards": 170,
+  "totalCards": 174,
   "cards": [
     {
       "id": "2023sv-15",
@@ -207,6 +207,45 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/123",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-20",
+      "name": "Suicune",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "20",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/20",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-26",
+      "name": "Abomasnow",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "26",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/26",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-4",
+      "name": "Cradily",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "4",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/4",
+      "types": [
+        "Planta"
       ],
       "illustrator": "kawayoo"
     },
@@ -543,6 +582,19 @@
       "number": "058",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me05/058",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me06-068",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "068",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/068",
       "types": [
         "Oscura"
       ],

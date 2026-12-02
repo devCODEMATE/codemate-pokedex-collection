@@ -1,7 +1,20 @@
 {
   "name": "Archeops",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-54",
+      "name": "Archeops",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "54",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/54",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
     {
       "id": "bw3-67",
       "name": "Archeops",

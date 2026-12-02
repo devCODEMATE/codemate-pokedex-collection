@@ -1,7 +1,20 @@
 {
   "name": "Teddiursa",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "bw10-75",
+      "name": "Teddiursa",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "75",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/75",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
     {
       "id": "sm12-171",
       "name": "Teddiursa",

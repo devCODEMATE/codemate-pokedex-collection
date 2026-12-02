@@ -1,6 +1,6 @@
 {
   "name": "Eelektrik",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-108",
@@ -14,6 +14,19 @@
         "Rayo"
       ],
       "illustrator": "Midori Harada"
+    },
+    {
+      "id": "bw10-32",
+      "name": "Eelektrik",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "32",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/32",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Suwama Chiaki"
     },
     {
       "id": "bw3-40",

@@ -1,6 +1,6 @@
 {
   "name": "Souichirou Gunjima",
-  "totalCards": 112,
+  "totalCards": 115,
   "cards": [
     {
       "id": "2024sv-9",
@@ -366,6 +366,43 @@
       "number": "110",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me04/110",
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-065",
+      "name": "Liepard",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "065",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/065",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-087",
+      "name": "Fletchinder",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "087",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/087",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-093",
+      "name": "Grisel",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "093",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/093",
       "types": null,
       "illustrator": "Souichirou Gunjima"
     },

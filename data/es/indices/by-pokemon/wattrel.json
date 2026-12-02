@@ -1,6 +1,6 @@
 {
   "name": "Wattrel",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "B2a-043",
@@ -14,6 +14,19 @@
         "Rayo"
       ],
       "illustrator": "sowsow"
+    },
+    {
+      "id": "me06-040",
+      "name": "Wattrel",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "040",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/040",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yukihiro Tada"
     },
     {
       "id": "sv01-077",

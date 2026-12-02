@@ -1,6 +1,6 @@
 {
   "name": "Kazuki Minami",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "30th-052",
@@ -23,6 +23,19 @@
       "number": "121",
       "rarity": "Rara",
       "image": "https://assets.tcgdex.net/es/me/30th/121",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
+    {
+      "id": "me06-138",
+      "name": "Mega-Rayquaza ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "138",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me06/138",
       "types": [
         "Incolora"
       ],

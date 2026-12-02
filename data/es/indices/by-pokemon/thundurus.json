@@ -1,6 +1,6 @@
 {
   "name": "Thundurus",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "bw2-35",
@@ -27,6 +27,19 @@
         "Rayo"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-035",
+      "name": "Thundurus",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "035",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/035",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Takumi Wada"
     },
     {
       "id": "sm11-68",

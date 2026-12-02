@@ -1,6 +1,6 @@
 {
   "name": "Saboteri",
-  "totalCards": 51,
+  "totalCards": 52,
   "cards": [
     {
       "id": "A2-047",
@@ -233,6 +233,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/063",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Saboteri"
+    },
+    {
+      "id": "me06-076",
+      "name": "Cyclizar",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "076",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/076",
+      "types": [
+        "Dragón"
       ],
       "illustrator": "Saboteri"
     },

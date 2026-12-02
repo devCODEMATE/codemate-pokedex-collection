@@ -1,6 +1,6 @@
 {
   "name": "toriyufu",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "30th-103",
@@ -155,6 +155,19 @@
       "image": "https://assets.tcgdex.net/en/me/me04/003",
       "types": [
         "Grass"
+      ],
+      "illustrator": "toriyufu"
+    },
+    {
+      "id": "me06-045",
+      "name": "Giratina",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "045",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/045",
+      "types": [
+        "Psychic"
       ],
       "illustrator": "toriyufu"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Sprigatito",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "2023sv-1",
@@ -53,6 +53,32 @@
         "Grass"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-012",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "012",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/012",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Makura Tami"
+    },
+    {
+      "id": "me06-105",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "105",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/105",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
     },
     {
       "id": "P-A-052",

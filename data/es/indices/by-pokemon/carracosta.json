@@ -1,7 +1,20 @@
 {
   "name": "Carracosta",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "bw10-28",
+      "name": "Carracosta",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "28",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/28",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
     {
       "id": "bw3-26",
       "name": "Carracosta",

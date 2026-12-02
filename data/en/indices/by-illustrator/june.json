@@ -1,6 +1,6 @@
 {
   "name": "June",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "A4-168",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/en/tcgp/A4/168",
       "types": [
         "Water"
+      ],
+      "illustrator": "June"
+    },
+    {
+      "id": "me06-073",
+      "name": "Jangmo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "073",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/073",
+      "types": [
+        "Dragon"
       ],
       "illustrator": "June"
     }

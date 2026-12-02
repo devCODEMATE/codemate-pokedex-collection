@@ -1,6 +1,6 @@
 {
   "name": "Arcanine",
-  "totalCards": 33,
+  "totalCards": 34,
   "cards": [
     {
       "id": "A1-040",
@@ -248,6 +248,19 @@
         "Fire"
       ],
       "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "me06-019",
+      "name": "Arcanine",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "019",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/019",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Felicia Chen"
     },
     {
       "id": "mfb-14",

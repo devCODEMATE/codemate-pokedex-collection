@@ -1,6 +1,6 @@
 {
   "name": "Combee",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A2-017",
@@ -53,6 +53,19 @@
         "Planta"
       ],
       "illustrator": "Yukiko Baba"
+    },
+    {
+      "id": "me06-006",
+      "name": "Combee",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "006",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/006",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "nisimono"
     },
     {
       "id": "sm8-31",

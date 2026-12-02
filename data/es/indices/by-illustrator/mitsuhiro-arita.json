@@ -1,6 +1,6 @@
 {
   "name": "Mitsuhiro Arita",
-  "totalCards": 244,
+  "totalCards": 247,
   "cards": [
     {
       "id": "30th-c-001",
@@ -142,6 +142,32 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A1a/029",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "bw10-28",
+      "name": "Carracosta",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "28",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/28",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "bw10-72",
+      "name": "Porygon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "72",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/72",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Mitsuhiro Arita"
     },
@@ -714,6 +740,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/019",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-075",
+      "name": "Kommo-o",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "075",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/075",
+      "types": [
+        "Dragón"
       ],
       "illustrator": "Mitsuhiro Arita"
     },

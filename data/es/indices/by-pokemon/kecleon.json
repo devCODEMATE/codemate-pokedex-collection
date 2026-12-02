@@ -1,6 +1,6 @@
 {
   "name": "Kecleon",
-  "totalCards": 8,
+  "totalCards": 10,
   "cards": [
     {
       "id": "bw9-94",
@@ -14,6 +14,32 @@
         "Incolora"
       ],
       "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me06-083",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "083",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/083",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-117",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "117",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/117",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Tomokazu Komiya"
     },
     {
       "id": "sm7-122",

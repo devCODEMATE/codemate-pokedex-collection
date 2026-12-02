@@ -1,7 +1,33 @@
 {
   "name": "Enamorus",
-  "totalCards": 3,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "me06-048",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "048",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/048",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me06-110",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "110",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/110",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
     {
       "id": "sv06-093",
       "name": "Enamorus",

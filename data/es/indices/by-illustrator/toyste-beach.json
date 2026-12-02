@@ -1,6 +1,6 @@
 {
   "name": "Toyste Beach",
-  "totalCards": 301,
+  "totalCards": 303,
   "cards": [
     {
       "id": "A1-216",
@@ -688,6 +688,28 @@
       "number": "106",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me05/106",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me06-091",
+      "name": "Chaleco a Medida",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "091",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/091",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me06-127",
+      "name": "Chaleco a Medida",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "127",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/127",
       "types": null,
       "illustrator": "Toyste Beach"
     },

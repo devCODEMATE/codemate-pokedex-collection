@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 103,
+  "totalCards": 105,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -428,6 +428,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/036",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-008",
+      "name": "Shaymin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "008",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/008",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-066",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "066",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/066",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "HYOGONOSUKE"
     },

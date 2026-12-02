@@ -1,6 +1,6 @@
 {
   "name": "kurumitsu",
-  "totalCards": 35,
+  "totalCards": 37,
   "cards": [
     {
       "id": "A1-163",
@@ -155,6 +155,32 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/069",
       "types": [
         "Lightning"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "me06-030",
+      "name": "Electabuzz",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "030",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/030",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "me06-070",
+      "name": "Morpeko",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "070",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/070",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "kurumitsu"
     },

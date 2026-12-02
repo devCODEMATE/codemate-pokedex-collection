@@ -1,6 +1,6 @@
 {
   "name": "Sanosuke Sakuma",
-  "totalCards": 203,
+  "totalCards": 206,
   "cards": [
     {
       "id": "2021swsh-25",
@@ -612,6 +612,41 @@
       "number": "254",
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me02.5/254",
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-013",
+      "name": "Floragato",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "013",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/013",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-089",
+      "name": "Aarune",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "089",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/089",
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-125",
+      "name": "Aarune",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "125",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/125",
       "types": null,
       "illustrator": "Sanosuke Sakuma"
     },

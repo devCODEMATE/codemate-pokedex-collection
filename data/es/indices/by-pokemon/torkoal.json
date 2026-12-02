@@ -1,6 +1,6 @@
 {
   "name": "Torkoal",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "bw5-18",
@@ -14,6 +14,19 @@
         "Fuego"
       ],
       "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "me06-022",
+      "name": "Torkoal",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "022",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/022",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Tonji Matsuno"
     },
     {
       "id": "sm12-237",

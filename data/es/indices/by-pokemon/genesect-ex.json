@@ -1,6 +1,6 @@
 {
   "name": "Genesect EX",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
     {
       "id": "30th-c-004",
@@ -14,6 +14,32 @@
         "Planta"
       ],
       "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-11",
+      "name": "Genesect-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "11",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/11",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-97",
+      "name": "Genesect-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "97",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/97",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "sv10.5b-067",

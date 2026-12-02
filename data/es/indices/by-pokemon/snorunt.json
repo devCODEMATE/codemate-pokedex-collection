@@ -1,6 +1,6 @@
 {
   "name": "Snorunt",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A2a-018",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "sowsow"
+    },
+    {
+      "id": "bw10-21",
+      "name": "Snorunt",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "21",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/21",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Kyoko Umemoto"
     },
     {
       "id": "me02.5-046",

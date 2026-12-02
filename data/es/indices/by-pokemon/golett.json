@@ -1,6 +1,6 @@
 {
   "name": "Golett",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A1-135",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "bw10-45",
+      "name": "Golett",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "45",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/45",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Midori Harada"
     },
     {
       "id": "bw3-71",
@@ -40,6 +53,19 @@
         "Psíquico"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-046",
+      "name": "Golett",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "046",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/046",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Hideki Ishikawa"
     },
     {
       "id": "sm12-89",

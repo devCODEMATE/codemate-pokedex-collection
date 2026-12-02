@@ -1,6 +1,6 @@
 {
   "name": "UKUMO uiti",
-  "totalCards": 1,
+  "totalCards": 3,
   "cards": [
     {
       "id": "me04-027",
@@ -12,6 +12,32 @@
       "image": "https://assets.tcgdex.net/es/me/me04/027",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "UKUMO uiti"
+    },
+    {
+      "id": "me06-059",
+      "name": "Ariados",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "059",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/059",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "UKUMO uiti"
+    },
+    {
+      "id": "me06-078",
+      "name": "Eevee",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "078",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/078",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "UKUMO uiti"
     }

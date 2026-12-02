@@ -1,6 +1,6 @@
 {
   "name": "Steelix",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "bw9-79",
@@ -40,6 +40,19 @@
         "Metálica"
       ],
       "illustrator": "Tonji Matsuno"
+    },
+    {
+      "id": "me06-052",
+      "name": "Steelix",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "052",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/052",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Shin Nagasawa"
     },
     {
       "id": "sm11-104",

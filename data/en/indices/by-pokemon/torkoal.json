@@ -1,6 +1,6 @@
 {
   "name": "Torkoal",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A3b-010",
@@ -92,6 +92,19 @@
         "Fire"
       ],
       "illustrator": "Hideaki Hakozaki"
+    },
+    {
+      "id": "me06-022",
+      "name": "Torkoal",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "022",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/022",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Tonji Matsuno"
     },
     {
       "id": "pl1-100",

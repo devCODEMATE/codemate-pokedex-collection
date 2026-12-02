@@ -1,7 +1,20 @@
 {
   "name": "Munna",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "bw10-39",
+      "name": "Munna",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "39",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/39",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
     {
       "id": "bw1-48",
       "name": "Munna",

@@ -1,6 +1,6 @@
 {
   "name": "REND",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
     {
       "id": "A2-133",
@@ -153,6 +153,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/115",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "REND"
+    },
+    {
+      "id": "me06-104",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "104",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/104",
+      "types": [
+        "Planta"
       ],
       "illustrator": "REND"
     },

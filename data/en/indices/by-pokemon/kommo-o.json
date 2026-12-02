@@ -1,6 +1,6 @@
 {
   "name": "Kommo-o",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "30th-112",
@@ -40,6 +40,19 @@
         "Dragon"
       ],
       "illustrator": "hatachu"
+    },
+    {
+      "id": "me06-075",
+      "name": "Kommo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "075",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/075",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "sm12-163",

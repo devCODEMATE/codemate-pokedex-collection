@@ -1,6 +1,6 @@
 {
   "name": "Mega Evolution",
-  "totalCards": 1227,
+  "totalCards": 1368,
   "cards": [
     {
       "id": "30th-c-001",
@@ -14780,6 +14780,1791 @@
         "Darkness"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-001",
+      "name": "Heracross",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "001",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/001",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Satoshi Ito"
+    },
+    {
+      "id": "me06-002",
+      "name": "Surskit",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
+      "id": "me06-003",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "003",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/003",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-004",
+      "name": "Cacnea",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "004",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Minato"
+    },
+    {
+      "id": "me06-005",
+      "name": "Cacturne",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "005",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/005",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "okayamatakatoshi"
+    },
+    {
+      "id": "me06-006",
+      "name": "Combee",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "006",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/006",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nisimono"
+    },
+    {
+      "id": "me06-007",
+      "name": "Vespiquen",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "007",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/007",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Masako Tomii"
+    },
+    {
+      "id": "me06-008",
+      "name": "Shaymin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "008",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/008",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-009",
+      "name": "Virizion",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "009",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/009",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me06-010",
+      "name": "Wimpod",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "010",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/010",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
+      "id": "me06-011",
+      "name": "Mega Golisopod ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "011",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/011",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-012",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "012",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/012",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Makura Tami"
+    },
+    {
+      "id": "me06-013",
+      "name": "Floragato",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "013",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/013",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-014",
+      "name": "Meowscarada ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "014",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/014",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-015",
+      "name": "Smoliv",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "015",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/015",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kanami Ogata"
+    },
+    {
+      "id": "me06-016",
+      "name": "Dolliv",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "016",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/016",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Eri Kamei"
+    },
+    {
+      "id": "me06-017",
+      "name": "Arboliva",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "017",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/017",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Aliya Chen"
+    },
+    {
+      "id": "me06-018",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "018",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/018",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-019",
+      "name": "Arcanine",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "019",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/019",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Felicia Chen"
+    },
+    {
+      "id": "me06-020",
+      "name": "Magmar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "020",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/020",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me06-021",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "021",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/021",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me06-022",
+      "name": "Torkoal",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "022",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/022",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Tonji Matsuno"
+    },
+    {
+      "id": "me06-023",
+      "name": "Heat Rotom ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "023",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/023",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-024",
+      "name": "Heatmor",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "024",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/024",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "id": "me06-025",
+      "name": "Mantine",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "025",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/025",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me06-026",
+      "name": "Kyogre",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "026",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/026",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Anderson"
+    },
+    {
+      "id": "me06-027",
+      "name": "Frillish",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "027",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/027",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Mousho"
+    },
+    {
+      "id": "me06-028",
+      "name": "Jellicent",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "028",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/028",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "me06-029",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "029",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/029",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-030",
+      "name": "Electabuzz",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "030",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/030",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "me06-031",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "031",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/031",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-032",
+      "name": "Jolteon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "032",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/032",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-033",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "033",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/033",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me06-034",
+      "name": "Rotom",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "034",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/034",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Yukiko Baba"
+    },
+    {
+      "id": "me06-035",
+      "name": "Thundurus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "035",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/035",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Takumi Wada"
+    },
+    {
+      "id": "me06-036",
+      "name": "Pincurchin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "036",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/036",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me06-037",
+      "name": "Pawmi",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "037",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/037",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "TOMATO MARKET"
+    },
+    {
+      "id": "me06-038",
+      "name": "Pawmo",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "038",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/038",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Susumu Maeya"
+    },
+    {
+      "id": "me06-039",
+      "name": "Pawmot",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/039",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "me06-040",
+      "name": "Wattrel",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "040",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/040",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Yukihiro Tada"
+    },
+    {
+      "id": "me06-041",
+      "name": "Kilowattrel",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/041",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "id": "me06-042",
+      "name": "Miraidon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "042",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/042",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-043",
+      "name": "Drowzee",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "043",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/043",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Hachinana"
+    },
+    {
+      "id": "me06-044",
+      "name": "Hypno",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "044",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/044",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yuta Kawazu"
+    },
+    {
+      "id": "me06-045",
+      "name": "Giratina",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "045",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/045",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "toriyufu"
+    },
+    {
+      "id": "me06-046",
+      "name": "Golett",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "046",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/046",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "me06-047",
+      "name": "Mega Golurk ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "047",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/047",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-048",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "048",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/048",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me06-049",
+      "name": "Sandshrew",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "049",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/049",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Izucch"
+    },
+    {
+      "id": "me06-050",
+      "name": "Sandslash",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "050",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/050",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "me06-051",
+      "name": "Onix",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "051",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/051",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Kedamahadaitai Yawarakai"
+    },
+    {
+      "id": "me06-052",
+      "name": "Steelix",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "052",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/052",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "me06-053",
+      "name": "Groudon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "053",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/053",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-054",
+      "name": "Landorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/054",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me06-055",
+      "name": "Nidoran♀",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "055",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/055",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "tayu"
+    },
+    {
+      "id": "me06-056",
+      "name": "Nidorina",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "056",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/056",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me06-057",
+      "name": "Nidoqueen",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "057",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/057",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Aliya Chen"
+    },
+    {
+      "id": "me06-058",
+      "name": "Spinarak",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "058",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/058",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Apios"
+    },
+    {
+      "id": "me06-059",
+      "name": "Ariados",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "059",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/059",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "UKUMO uiti"
+    },
+    {
+      "id": "me06-060",
+      "name": "Sableye",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "060",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/060",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shinji Kanda"
+    },
+    {
+      "id": "me06-061",
+      "name": "Carvanha",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "061",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/061",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Julie Hang"
+    },
+    {
+      "id": "me06-062",
+      "name": "Sharpedo",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "062",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/062",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-063",
+      "name": "Darkrai",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "063",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/063",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me06-064",
+      "name": "Purrloin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "064",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/064",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Hachinana"
+    },
+    {
+      "id": "me06-065",
+      "name": "Liepard",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "065",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/065",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-066",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "066",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/066",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-067",
+      "name": "Zoroark ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "067",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/067",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
+      "id": "me06-068",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "068",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/068",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me06-069",
+      "name": "Mega Malamar ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "069",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/069",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-070",
+      "name": "Morpeko",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "070",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/070",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "me06-071",
+      "name": "Zarude",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "071",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/071",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-072",
+      "name": "Druddigon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "072",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/072",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me06-073",
+      "name": "Jangmo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "073",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/073",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "June"
+    },
+    {
+      "id": "me06-074",
+      "name": "Hakamo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "074",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/074",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "me06-075",
+      "name": "Kommo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "075",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/075",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-076",
+      "name": "Cyclizar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "076",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/076",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Saboteri"
+    },
+    {
+      "id": "me06-077",
+      "name": "Tauros",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "077",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/077",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me06-078",
+      "name": "Eevee",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "078",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/078",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "UKUMO uiti"
+    },
+    {
+      "id": "me06-079",
+      "name": "Delibird",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/079",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "me06-080",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "080",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/080",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "TOMATO MARKET"
+    },
+    {
+      "id": "me06-081",
+      "name": "Swablu",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "081",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/081",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "me06-082",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "082",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/082",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-083",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "083",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/083",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-084",
+      "name": "Mega Rayquaza ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "084",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/084",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "takuyoa"
+    },
+    {
+      "id": "me06-085",
+      "name": "Tornadus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "085",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/085",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me06-086",
+      "name": "Fletchling",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "086",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/086",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "takashi shiraishi"
+    },
+    {
+      "id": "me06-087",
+      "name": "Fletchinder",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "087",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/087",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-088",
+      "name": "Talonflame ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "088",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/088",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-089",
+      "name": "Aarune",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "089",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/089",
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-090",
+      "name": "Adventure Lantern",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "090",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/090",
+      "types": null,
+      "illustrator": "inose yukie"
+    },
+    {
+      "id": "me06-091",
+      "name": "Custom Vest",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "091",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/091",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me06-092",
+      "name": "Emcee's Hype",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "092",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/092",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me06-093",
+      "name": "Grisham",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "093",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/093",
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-094",
+      "name": "Legendary Pyroduct",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "094",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/094",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me06-095",
+      "name": "Legendary Pyroduct",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "095",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/095",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me06-096",
+      "name": "Legendary Summit",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "096",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/096",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-097",
+      "name": "Legendary Summit",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "097",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/097",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-098",
+      "name": "Legendary Trench",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "098",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/098",
+      "types": null,
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me06-099",
+      "name": "Legendary Trench",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "099",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/099",
+      "types": null,
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me06-100",
+      "name": "Mega Rayquaza Cap",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "100",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/100",
+      "types": null,
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "id": "me06-101",
+      "name": "Tasty Rice Ball",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "101",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/101",
+      "types": null,
+      "illustrator": "AYUMI ODASHIMA"
+    },
+    {
+      "id": "me06-102",
+      "name": "Tate & Liza's Training",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "102",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/102",
+      "types": null,
+      "illustrator": "Yuu Nishida"
+    },
+    {
+      "id": "me06-103",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "103",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/103",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me06-104",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "104",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/104",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "REND"
+    },
+    {
+      "id": "me06-105",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "105",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/105",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me06-106",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "106",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/106",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
+    },
+    {
+      "id": "me06-107",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "107",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/107",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Taiga Kasai"
+    },
+    {
+      "id": "me06-108",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "108",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/108",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Rianti Hidayat"
+    },
+    {
+      "id": "me06-109",
+      "name": "Pincurchin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "109",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/109",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Tetsu Kayama"
+    },
+    {
+      "id": "me06-110",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "110",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/110",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
+    {
+      "id": "me06-111",
+      "name": "Groudon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "111",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/111",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Ryota Murayama"
+    },
+    {
+      "id": "me06-112",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "112",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/112",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me06-113",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "113",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/113",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Rond"
+    },
+    {
+      "id": "me06-114",
+      "name": "Eevee",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "114",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/114",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Hideki Ishikawa"
+    },
+    {
+      "id": "me06-115",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "115",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/115",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Narumi Sato"
+    },
+    {
+      "id": "me06-116",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "116",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/116",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me06-117",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "117",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/117",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "me06-118",
+      "name": "Mega Golisopod ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "118",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/118",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-119",
+      "name": "Heat Rotom ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "119",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/119",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-120",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "120",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/120",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-121",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "121",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/121",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me06-122",
+      "name": "Mega Golurk ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "122",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/122",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-123",
+      "name": "Mega Malamar ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "123",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/123",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-124",
+      "name": "Talonflame ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "124",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/124",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-125",
+      "name": "Aarune",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "125",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/125",
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-126",
+      "name": "Adventure Lantern",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "126",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/126",
+      "types": null,
+      "illustrator": "inose yukie"
+    },
+    {
+      "id": "me06-127",
+      "name": "Custom Vest",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "127",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/127",
+      "types": null,
+      "illustrator": "Toyste Beach"
+    },
+    {
+      "id": "me06-128",
+      "name": "Emcee's Hype",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "128",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/128",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me06-129",
+      "name": "Pokémon Catcher",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "129",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/129",
+      "types": null,
+      "illustrator": "Studio Bora Inc."
+    },
+    {
+      "id": "me06-130",
+      "name": "Tate & Liza's Training",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "130",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/130",
+      "types": null,
+      "illustrator": "Yuu Nishida"
+    },
+    {
+      "id": "me06-131",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "131",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/131",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me06-132",
+      "name": "Bubbly Water Energy",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "132",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/132",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-133",
+      "name": "Growing Grass Energy",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "133",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/133",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-134",
+      "name": "Nitro Fire Energy",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "134",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/134",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-135",
+      "name": "Mega Golisopod ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "135",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/135",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-136",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "136",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/136",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me06-137",
+      "name": "Mega Golurk ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "137",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/137",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Takeshi Nakamura"
+    },
+    {
+      "id": "me06-138",
+      "name": "Mega Rayquaza ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "138",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/138",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
+    {
+      "id": "me06-139",
+      "name": "Aarune",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "139",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/139",
+      "types": null,
+      "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "me06-140",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "140",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/140",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-141",
+      "name": "Mega Rayquaza ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "141",
+      "rarity": "Mega Hyper Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/141",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "takuyoa"
     },
     {
       "id": "mee-001",

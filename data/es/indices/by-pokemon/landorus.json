@@ -1,6 +1,6 @@
 {
   "name": "Landorus",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "bw3-74",
@@ -27,6 +27,19 @@
         "Lucha"
       ],
       "illustrator": "aoki"
+    },
+    {
+      "id": "me06-054",
+      "name": "Landorus",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/054",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Oku"
     },
     {
       "id": "sm10-103",

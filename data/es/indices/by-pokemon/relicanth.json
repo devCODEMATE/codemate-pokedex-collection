@@ -1,7 +1,20 @@
 {
   "name": "Relicanth",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "bw10-24",
+      "name": "Relicanth",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "24",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/24",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "me05-017",
       "name": "Relicanth",

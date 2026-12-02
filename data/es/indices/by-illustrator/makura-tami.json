@@ -1,7 +1,20 @@
 {
   "name": "Makura Tami",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "me06-012",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "012",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/012",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Makura Tami"
+    },
     {
       "id": "mep-069",
       "name": "Chikorita",

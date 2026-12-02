@@ -1,6 +1,6 @@
 {
   "name": "akagi",
-  "totalCards": 38,
+  "totalCards": 40,
   "cards": [
     {
       "id": "30th-044",
@@ -243,6 +243,28 @@
       "number": "108",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me05/108",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me06-094",
+      "name": "Piroducto Legendario",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "094",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/094",
+      "types": null,
+      "illustrator": "akagi"
+    },
+    {
+      "id": "me06-095",
+      "name": "Piroducto Legendario",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "095",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/095",
       "types": null,
       "illustrator": "akagi"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Scav",
-  "totalCards": 45,
+  "totalCards": 46,
   "cards": [
     {
       "id": "A1-186",
@@ -194,6 +194,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/176",
       "types": [
         "Colorless"
+      ],
+      "illustrator": "Scav"
+    },
+    {
+      "id": "me06-074",
+      "name": "Hakamo-o",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "074",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/074",
+      "types": [
+        "Dragon"
       ],
       "illustrator": "Scav"
     },

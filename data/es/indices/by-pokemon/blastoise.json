@@ -1,6 +1,6 @@
 {
   "name": "Blastoise",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A1-055",
@@ -27,6 +27,19 @@
         "Agua"
       ],
       "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "bw10-16",
+      "name": "Blastoise",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "16",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/16",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Satoshi Shirai"
     },
     {
       "id": "bw7-31",

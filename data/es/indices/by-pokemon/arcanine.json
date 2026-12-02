@@ -1,6 +1,6 @@
 {
   "name": "Arcanine",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-040",
@@ -66,6 +66,19 @@
         "Fuego"
       ],
       "illustrator": "MPC Film"
+    },
+    {
+      "id": "me06-019",
+      "name": "Arcanine",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "019",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/019",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Felicia Chen"
     },
     {
       "id": "sm10-22",

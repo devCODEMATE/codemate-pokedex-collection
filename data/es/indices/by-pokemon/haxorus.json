@@ -1,7 +1,20 @@
 {
   "name": "Haxorus",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "bw10-69",
+      "name": "Haxorus",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "69",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/69",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
     {
       "id": "bw3-88",
       "name": "Haxorus",

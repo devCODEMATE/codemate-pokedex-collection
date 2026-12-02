@@ -1,6 +1,6 @@
 {
   "name": "aoki",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A1-093",
@@ -36,6 +36,19 @@
       "number": "041",
       "rarity": "Rara",
       "image": "https://assets.tcgdex.net/es/me/me03/041",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "aoki"
+    },
+    {
+      "id": "me06-050",
+      "name": "Sandslash",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "050",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/050",
       "types": [
         "Lucha"
       ],

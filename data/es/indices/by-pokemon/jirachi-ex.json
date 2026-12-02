@@ -1,6 +1,6 @@
 {
   "name": "Jirachi ex",
-  "totalCards": 2,
+  "totalCards": 4,
   "cards": [
     {
       "id": "30th-102",
@@ -27,6 +27,32 @@
         "Metálica"
       ],
       "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "bw10-60",
+      "name": "Jirachi-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "60",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/60",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-98",
+      "name": "Jirachi-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "98",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/98",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
     }
   ]
 }

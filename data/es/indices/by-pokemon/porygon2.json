@@ -1,6 +1,6 @@
 {
   "name": "Porygon2",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2-128",
@@ -14,6 +14,19 @@
         "Incolora"
       ],
       "illustrator": "sowsow"
+    },
+    {
+      "id": "bw10-73",
+      "name": "Porygon2",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "73",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/73",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "HiRON"
     },
     {
       "id": "sm10-156",

@@ -1,6 +1,6 @@
 {
   "name": "Golurk",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-136",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "match"
+    },
+    {
+      "id": "bw10-46",
+      "name": "Golurk",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "46",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/46",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "bw3-72",

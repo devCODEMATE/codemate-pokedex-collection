@@ -1,6 +1,6 @@
 {
   "name": "Kazuki Minami",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
     {
       "id": "30th-052",
@@ -23,6 +23,19 @@
       "number": "121",
       "rarity": "Rare",
       "image": "https://assets.tcgdex.net/en/me/30th/121",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Kazuki Minami"
+    },
+    {
+      "id": "me06-138",
+      "name": "Mega Rayquaza ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "138",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/138",
       "types": [
         "Colorless"
       ],

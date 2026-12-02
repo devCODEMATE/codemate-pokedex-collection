@@ -1,6 +1,6 @@
 {
   "name": "Uta",
-  "totalCards": 51,
+  "totalCards": 53,
   "cards": [
     {
       "id": "30th-014",
@@ -90,6 +90,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/064",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me06-077",
+      "name": "Tauros",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "077",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/077",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me06-085",
+      "name": "Tornadus",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "085",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/085",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "Uta"
     },

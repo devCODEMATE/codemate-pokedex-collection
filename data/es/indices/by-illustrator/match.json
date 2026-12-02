@@ -1,6 +1,6 @@
 {
   "name": "match",
-  "totalCards": 118,
+  "totalCards": 121,
   "cards": [
     {
       "id": "A1-136",
@@ -155,6 +155,45 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/114",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "match"
+    },
+    {
+      "id": "bw10-43",
+      "name": "Duosion",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "43",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/43",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "match"
+    },
+    {
+      "id": "bw10-48",
+      "name": "Machoke",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "48",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/48",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "match"
+    },
+    {
+      "id": "bw10-6",
+      "name": "Karrablast",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "6",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/6",
+      "types": [
+        "Planta"
       ],
       "illustrator": "match"
     },

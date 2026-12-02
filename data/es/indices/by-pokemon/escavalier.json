@@ -1,6 +1,6 @@
 {
   "name": "Escavalier",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A3-120",
@@ -14,6 +14,19 @@
         "Metálica"
       ],
       "illustrator": "Satoshi Shirai"
+    },
+    {
+      "id": "bw10-61",
+      "name": "Escavalier",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "61",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/61",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw3-80",

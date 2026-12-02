@@ -1,6 +1,6 @@
 {
   "name": "Energía Grass Creciente",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "me03-086",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/086",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "me06-133",
+      "name": "Energía Grass Creciente",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "133",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/133",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
     }
   ]
 }

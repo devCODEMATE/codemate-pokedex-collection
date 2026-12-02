@@ -1,6 +1,6 @@
 {
   "name": "Rotom",
-  "totalCards": 25,
+  "totalCards": 26,
   "cards": [
     {
       "id": "A2-062",
@@ -105,6 +105,19 @@
         "Psychic"
       ],
       "illustrator": "mingo"
+    },
+    {
+      "id": "me06-034",
+      "name": "Rotom",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "034",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/034",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Yukiko Baba"
     },
     {
       "id": "pl3-82",

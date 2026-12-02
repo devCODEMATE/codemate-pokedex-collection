@@ -1,6 +1,6 @@
 {
   "name": "Ariados",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "me03-002",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "svlt"
+    },
+    {
+      "id": "me06-059",
+      "name": "Ariados",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "059",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/059",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "UKUMO uiti"
     },
     {
       "id": "sm7-6",

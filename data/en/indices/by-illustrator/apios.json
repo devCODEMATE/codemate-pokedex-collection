@@ -1,6 +1,6 @@
 {
   "name": "Apios",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A2a-066",
@@ -77,6 +77,19 @@
       "image": "https://assets.tcgdex.net/en/me/me03/056",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Apios"
+    },
+    {
+      "id": "me06-058",
+      "name": "Spinarak",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "058",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/058",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Apios"
     },

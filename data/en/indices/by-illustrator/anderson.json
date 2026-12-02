@@ -1,7 +1,20 @@
 {
   "name": "Anderson",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
+    {
+      "id": "me06-026",
+      "name": "Kyogre",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "026",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/026",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Anderson"
+    },
     {
       "id": "svp-215",
       "name": "Toxtricity ex",

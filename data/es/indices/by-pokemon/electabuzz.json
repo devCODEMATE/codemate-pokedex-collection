@@ -1,6 +1,6 @@
 {
   "name": "Electabuzz",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "A1-101",
@@ -53,6 +53,19 @@
         "Rayo"
       ],
       "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "me06-030",
+      "name": "Electabuzz",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "030",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/030",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kurumitsu"
     },
     {
       "id": "sm3-42",

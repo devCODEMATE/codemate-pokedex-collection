@@ -1,6 +1,6 @@
 {
   "name": "Shiburingaru",
-  "totalCards": 40,
+  "totalCards": 41,
   "cards": [
     {
       "id": "30th-096",
@@ -142,6 +142,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/049",
       "types": [
         "Darkness"
+      ],
+      "illustrator": "Shiburingaru"
+    },
+    {
+      "id": "me06-081",
+      "name": "Swablu",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "081",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/081",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Shiburingaru"
     },

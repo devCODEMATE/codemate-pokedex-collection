@@ -1,7 +1,1332 @@
 {
   "name": "Negro y Blanco",
-  "totalCards": 1070,
+  "totalCards": 1175,
   "cards": [
+    {
+      "id": "bw10-1",
+      "name": "Surskit",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "1",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/1",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "bw10-10",
+      "name": "Genesect",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "10",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/10",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "bw10-100",
+      "name": "Palkia-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "100",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/100",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-101",
+      "name": "Iris",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "101",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/101",
+      "types": null,
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "bw10-102",
+      "name": "Exeggcute",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "102",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/102",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-103",
+      "name": "Virizion",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "103",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/103",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ayaka Yoshida"
+    },
+    {
+      "id": "bw10-104",
+      "name": "Dusknoir",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "104",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/104",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Ayaka Yoshida"
+    },
+    {
+      "id": "bw10-105",
+      "name": "Carameloraro",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "105",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/105",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-11",
+      "name": "Genesect-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "11",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/11",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-12",
+      "name": "Larvesta",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "12",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/12",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "bw10-13",
+      "name": "Volcarona",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "13",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/13",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-14",
+      "name": "Squirtle",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "14",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/14",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "bw10-15",
+      "name": "Wartortle",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "15",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/15",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "bw10-16",
+      "name": "Blastoise",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "16",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/16",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Satoshi Shirai"
+    },
+    {
+      "id": "bw10-17",
+      "name": "Lapras",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "17",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/17",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-18",
+      "name": "Remoraid",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "18",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/18",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "bw10-19",
+      "name": "Octillery",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "19",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/19",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-2",
+      "name": "Masquerain",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "2",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/2",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-20",
+      "name": "Suicune",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "20",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/20",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-21",
+      "name": "Snorunt",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "21",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/21",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "bw10-22",
+      "name": "Glalie",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "22",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/22",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-23",
+      "name": "Froslass",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "23",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/23",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-24",
+      "name": "Relicanth",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "24",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/24",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-25",
+      "name": "Snover",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "25",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/25",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "bw10-26",
+      "name": "Abomasnow",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "26",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/26",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-27",
+      "name": "Tirtouga",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "27",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/27",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Midori Harada"
+    },
+    {
+      "id": "bw10-28",
+      "name": "Carracosta",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "28",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/28",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "bw10-29",
+      "name": "Ducklett",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "29",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/29",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "bw10-3",
+      "name": "Lileep",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "3",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/3",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "bw10-30",
+      "name": "Kyurem-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "30",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/30",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-31",
+      "name": "Tynamo",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "31",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/31",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "bw10-32",
+      "name": "Eelektrik",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "32",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/32",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "bw10-33",
+      "name": "Eelektross",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "33",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/33",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-34",
+      "name": "Drifloon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "34",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/34",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kyoko Umemoto"
+    },
+    {
+      "id": "bw10-35",
+      "name": "Drifblim",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "35",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/35",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "bw10-36",
+      "name": "Uxie",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "36",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/36",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw10-37",
+      "name": "Mesprit",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "37",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/37",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-38",
+      "name": "Azelf",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "38",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/38",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "bw10-39",
+      "name": "Munna",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "39",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/39",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "bw10-4",
+      "name": "Cradily",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "4",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/4",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-40",
+      "name": "Musharna",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "40",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/40",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "bw10-41",
+      "name": "Sigilyph",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "41",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/41",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "bw10-42",
+      "name": "Solosis",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "42",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/42",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Midori Harada"
+    },
+    {
+      "id": "bw10-43",
+      "name": "Duosion",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "43",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/43",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "match"
+    },
+    {
+      "id": "bw10-44",
+      "name": "Reuniclus",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "44",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/44",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "bw10-45",
+      "name": "Golett",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "45",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/45",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Midori Harada"
+    },
+    {
+      "id": "bw10-46",
+      "name": "Golurk",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "46",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/46",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "bw10-47",
+      "name": "Machop",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "47",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/47",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "bw10-48",
+      "name": "Machoke",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "48",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/48",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "match"
+    },
+    {
+      "id": "bw10-49",
+      "name": "Machamp",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "49",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/49",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "bw10-5",
+      "name": "Tropius",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "5",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/5",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "bw10-50",
+      "name": "Machamp",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "50",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/50",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-51",
+      "name": "Throh",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "51",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/51",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "bw10-52",
+      "name": "Sawk",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "52",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/52",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "bw10-53",
+      "name": "Archen",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "53",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/53",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "bw10-54",
+      "name": "Archeops",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "54",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/54",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-55",
+      "name": "Houndour",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "55",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/55",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw10-56",
+      "name": "Houndoom",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "56",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/56",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "bw10-57",
+      "name": "Aron",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "57",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/57",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "bw10-58",
+      "name": "Lairon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "58",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/58",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "bw10-59",
+      "name": "Aggron",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "59",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/59",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-6",
+      "name": "Karrablast",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "6",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/6",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "match"
+    },
+    {
+      "id": "bw10-60",
+      "name": "Jirachi-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "60",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/60",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-61",
+      "name": "Escavalier",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "61",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/61",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-62",
+      "name": "Bagon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "62",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/62",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-63",
+      "name": "Shelgon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "63",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/63",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "bw10-64",
+      "name": "Salamence",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "64",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/64",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "bw10-65",
+      "name": "Dialga-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "65",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/65",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-66",
+      "name": "Palkia-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "66",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/66",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-67",
+      "name": "Axew",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "67",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/67",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "bw10-68",
+      "name": "Fraxure",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "68",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/68",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "bw10-69",
+      "name": "Haxorus",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "69",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/69",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-7",
+      "name": "Shelmet",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "7",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/7",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "bw10-70",
+      "name": "Druddigon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "70",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/70",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-71",
+      "name": "Kangaskhan",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "71",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/71",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-72",
+      "name": "Porygon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "72",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/72",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "bw10-73",
+      "name": "Porygon2",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "73",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/73",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "HiRON"
+    },
+    {
+      "id": "bw10-74",
+      "name": "Porygon-Z",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "74",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/74",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-75",
+      "name": "Teddiursa",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "75",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/75",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "bw10-76",
+      "name": "Ursaring",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "76",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/76",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-77",
+      "name": "Chatot",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "77",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/77",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-78",
+      "name": "Catleya",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "78",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/78",
+      "types": null,
+      "illustrator": "Yusuke Ohmura"
+    },
+    {
+      "id": "bw10-79",
+      "name": "Fósil Tapa",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "79",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/79",
+      "types": null,
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-8",
+      "name": "Accelgor",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "8",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/8",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-80",
+      "name": "Recuperación de Energía",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "80",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/80",
+      "types": null,
+      "illustrator": "Kent Kanetsuna"
+    },
+    {
+      "id": "bw10-81",
+      "name": "Iris",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "81",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/81",
+      "types": null,
+      "illustrator": "Yusuke Ohmura"
+    },
+    {
+      "id": "bw10-82",
+      "name": "Fósil Pluma",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "82",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/82",
+      "types": null,
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-83",
+      "name": "Capturapokémon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "83",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/83",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-84",
+      "name": "Prof.ª Encina",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "84",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/84",
+      "types": null,
+      "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "bw10-85",
+      "name": "Carameloraro",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "85",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/85",
+      "types": null,
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-86",
+      "name": "Inversionador",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "86",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/86",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-87",
+      "name": "Fósil Raíz de Lileep",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "87",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/87",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-88",
+      "name": "Pulsera Plateada",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "88",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/88",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-89",
+      "name": "Espejo Plateado",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "89",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/89",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-9",
+      "name": "Virizion-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "9",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/9",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "bw10-90",
+      "name": "Ultraball",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "90",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/90",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-91",
+      "name": "Energía Plasma",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "91",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/91",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-92",
+      "name": "Intensificador G",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "92",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/92",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-93",
+      "name": "Alcance G",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "93",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/93",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-94",
+      "name": "Master Ball",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "94",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/94",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-95",
+      "name": "Ciclón de Levante",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "95",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/95",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-96",
+      "name": "Virizion-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "96",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/96",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-97",
+      "name": "Genesect-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "97",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/97",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-98",
+      "name": "Jirachi-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "98",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/98",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-99",
+      "name": "Dialga-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "99",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/99",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "bw1-1",
       "name": "Snivy",

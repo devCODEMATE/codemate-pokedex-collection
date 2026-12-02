@@ -1,6 +1,6 @@
 {
   "name": "Oku",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "me05-039",
@@ -12,6 +12,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/039",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me06-054",
+      "name": "Landorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/054",
+      "types": [
+        "Fighting"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me06-136",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "136",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/136",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "Oku"
     },

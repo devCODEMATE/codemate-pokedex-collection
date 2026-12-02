@@ -1,6 +1,6 @@
 {
   "name": "Hypno",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1-125",
@@ -144,6 +144,19 @@
         "Psychic"
       ],
       "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "me06-044",
+      "name": "Hypno",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "044",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/044",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Yuta Kawazu"
     },
     {
       "id": "sm10-72",

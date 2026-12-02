@@ -1,6 +1,6 @@
 {
   "name": "Souichirou Gunjima",
-  "totalCards": 149,
+  "totalCards": 152,
   "cards": [
     {
       "id": "2024sv-9",
@@ -847,6 +847,43 @@
       "number": "110",
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me04/110",
+      "types": null,
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-065",
+      "name": "Liepard",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "065",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/065",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-087",
+      "name": "Fletchinder",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "087",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/087",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-093",
+      "name": "Grisham",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "093",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/093",
       "types": null,
       "illustrator": "Souichirou Gunjima"
     },

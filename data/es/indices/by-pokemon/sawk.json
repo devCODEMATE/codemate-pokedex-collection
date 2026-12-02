@@ -1,7 +1,20 @@
 {
   "name": "Sawk",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-52",
+      "name": "Sawk",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "52",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/52",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Naoki Saito"
+    },
     {
       "id": "bw1-62",
       "name": "Sawk",

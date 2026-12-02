@@ -1,6 +1,6 @@
 {
   "name": "Cyclizar",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "2023sv-14",
@@ -40,6 +40,19 @@
         "Colorless"
       ],
       "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me06-076",
+      "name": "Cyclizar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "076",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/076",
+      "types": [
+        "Dragon"
+      ],
+      "illustrator": "Saboteri"
     },
     {
       "id": "P-A-051",

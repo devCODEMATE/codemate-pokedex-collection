@@ -1,6 +1,6 @@
 {
   "name": "Kommo-o",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "30th-112",
@@ -40,6 +40,19 @@
         "Dragón"
       ],
       "illustrator": "hatachu"
+    },
+    {
+      "id": "me06-075",
+      "name": "Kommo-o",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "075",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/075",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "sm12-163",

@@ -1,6 +1,6 @@
 {
   "name": "Masquerain",
-  "totalCards": 14,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A3-004",
@@ -79,6 +79,32 @@
         "Grass"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-003",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "003",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/003",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-104",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "104",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/104",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "REND"
     },
     {
       "id": "pl3-68",

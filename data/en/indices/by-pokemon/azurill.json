@@ -1,6 +1,6 @@
 {
   "name": "Azurill",
-  "totalCards": 6,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A4a-063",
@@ -66,6 +66,32 @@
         "Colorless"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me06-080",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "080",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/080",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "TOMATO MARKET"
+    },
+    {
+      "id": "me06-115",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "115",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/115",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Narumi Sato"
     },
     {
       "id": "sm12-146",

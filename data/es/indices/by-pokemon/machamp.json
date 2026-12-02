@@ -1,6 +1,6 @@
 {
   "name": "Machamp",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A1-145",
@@ -40,6 +40,32 @@
         "Lucha"
       ],
       "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "bw10-49",
+      "name": "Machamp",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "49",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/49",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "bw10-50",
+      "name": "Machamp",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "50",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/50",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "det1-13",

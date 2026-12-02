@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 193,
+  "totalCards": 196,
   "cards": [
     {
       "id": "2023sv-11",
@@ -573,6 +573,41 @@
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me05/109",
       "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-096",
+      "name": "Legendary Summit",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "096",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/096",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-097",
+      "name": "Legendary Summit",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "097",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/097",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-135",
+      "name": "Mega Golisopod ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "135",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/135",
+      "types": [
+        "Grass"
+      ],
       "illustrator": "nagimiso"
     },
     {

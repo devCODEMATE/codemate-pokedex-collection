@@ -1,6 +1,6 @@
 {
   "name": "Druddigon",
-  "totalCards": 14,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1a-056",
@@ -14,6 +14,19 @@
         "Dragón"
       ],
       "illustrator": "Ryota Murayama"
+    },
+    {
+      "id": "bw10-70",
+      "name": "Druddigon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "70",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/70",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "bw3-89",
@@ -40,6 +53,19 @@
         "Dragón"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-072",
+      "name": "Druddigon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "072",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/072",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "sm11-157",

@@ -1,6 +1,6 @@
 {
   "name": "Golett",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A1-135",
@@ -66,6 +66,19 @@
         "Psychic"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-046",
+      "name": "Golett",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "046",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/046",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Hideki Ishikawa"
     },
     {
       "id": "sm12-89",

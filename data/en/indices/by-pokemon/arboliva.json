@@ -1,6 +1,6 @@
 {
   "name": "Arboliva",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "B2a-009",
@@ -14,6 +14,19 @@
         "Grass"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "me06-017",
+      "name": "Arboliva",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "017",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/017",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Aliya Chen"
     },
     {
       "id": "sv01-023",

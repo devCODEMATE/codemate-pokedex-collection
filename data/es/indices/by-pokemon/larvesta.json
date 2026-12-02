@@ -1,6 +1,6 @@
 {
   "name": "Larvesta",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "A1a-013",
@@ -14,6 +14,19 @@
         "Fuego"
       ],
       "illustrator": "kawayoo"
+    },
+    {
+      "id": "bw10-12",
+      "name": "Larvesta",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "12",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/12",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Masakazu Fukuda"
     },
     {
       "id": "bw3-19",

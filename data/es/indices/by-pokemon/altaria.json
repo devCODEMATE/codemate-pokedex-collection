@@ -1,6 +1,6 @@
 {
   "name": "Altaria",
-  "totalCards": 16,
+  "totalCards": 18,
   "cards": [
     {
       "id": "bw6-84",
@@ -27,6 +27,32 @@
         "Dragón"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-082",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "082",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/082",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-116",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "116",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/116",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "kodama"
     },
     {
       "id": "sm4-80",

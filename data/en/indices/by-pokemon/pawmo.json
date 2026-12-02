@@ -1,6 +1,6 @@
 {
   "name": "Pawmo",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A2b-027",
@@ -53,6 +53,19 @@
         "Lightning"
       ],
       "illustrator": "Taiga Kayama"
+    },
+    {
+      "id": "me06-038",
+      "name": "Pawmo",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "038",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/038",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Susumu Maeya"
     },
     {
       "id": "sv01-075",

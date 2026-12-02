@@ -1,6 +1,6 @@
 {
   "name": "Tornadus",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "B2-138",
@@ -66,6 +66,19 @@
         "Colorless"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-085",
+      "name": "Tornadus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "085",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/085",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Uta"
     },
     {
       "id": "sm11-178",

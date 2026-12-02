@@ -1,6 +1,6 @@
 {
   "name": "Zarude",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "me05-056",
@@ -14,6 +14,19 @@
         "Oscura"
       ],
       "illustrator": "matazo"
+    },
+    {
+      "id": "me06-071",
+      "name": "Zarude",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "071",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/071",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Nisota Niso"
     },
     {
       "id": "sv08-011",

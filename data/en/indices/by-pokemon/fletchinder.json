@@ -1,6 +1,6 @@
 {
   "name": "Fletchinder",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A3-028",
@@ -40,6 +40,19 @@
         "Fire"
       ],
       "illustrator": "Sumiyoshi Kizuki"
+    },
+    {
+      "id": "me06-087",
+      "name": "Fletchinder",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "087",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/087",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "sm11-31",

@@ -1,6 +1,6 @@
 {
   "name": "Magmortar",
-  "totalCards": 20,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A2-024",
@@ -131,6 +131,32 @@
         "Fire"
       ],
       "illustrator": "Masakazu Fukuda"
+    },
+    {
+      "id": "me06-021",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "021",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/021",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me06-107",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "107",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/107",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Taiga Kasai"
     },
     {
       "id": "pl3-6",

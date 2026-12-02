@@ -1,6 +1,6 @@
 {
   "name": "Jolteon",
-  "totalCards": 32,
+  "totalCards": 33,
   "cards": [
     {
       "id": "A1-102",
@@ -236,6 +236,19 @@
         "Lightning"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me06-032",
+      "name": "Jolteon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "032",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/032",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "hncl"
     },
     {
       "id": "P-A-086",

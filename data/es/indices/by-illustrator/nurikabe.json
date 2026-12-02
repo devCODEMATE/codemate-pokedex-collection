@@ -1,6 +1,6 @@
 {
   "name": "Nurikabe",
-  "totalCards": 26,
+  "totalCards": 27,
   "cards": [
     {
       "id": "30th-049",
@@ -142,6 +142,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/038",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "me06-028",
+      "name": "Jellicent",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "028",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/028",
+      "types": [
+        "Agua"
       ],
       "illustrator": "Nurikabe"
     },

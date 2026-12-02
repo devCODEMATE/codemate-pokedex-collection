@@ -1,6 +1,6 @@
 {
   "name": "Abomasnow",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A2-045",
@@ -27,6 +27,19 @@
         "Agua"
       ],
       "illustrator": "nagimiso"
+    },
+    {
+      "id": "bw10-26",
+      "name": "Abomasnow",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "26",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/26",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
     },
     {
       "id": "sm11-42",

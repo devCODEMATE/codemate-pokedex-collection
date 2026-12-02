@@ -1,0 +1,32 @@
+{
+  "name": "TOMATO MARKET",
+  "totalCards": 2,
+  "cards": [
+    {
+      "id": "me06-037",
+      "name": "Pawmi",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "037",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/037",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "TOMATO MARKET"
+    },
+    {
+      "id": "me06-080",
+      "name": "Azurill",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "080",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/080",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "TOMATO MARKET"
+    }
+  ]
+}

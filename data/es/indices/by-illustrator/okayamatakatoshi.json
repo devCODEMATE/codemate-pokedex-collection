@@ -1,7 +1,20 @@
 {
   "name": "okayamatakatoshi",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "me06-005",
+      "name": "Cacturne",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "005",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/005",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "okayamatakatoshi"
+    },
     {
       "id": "P-A-049",
       "name": "Snorlax",

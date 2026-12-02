@@ -1,6 +1,6 @@
 {
   "name": "Tynamo",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "2022swsh-10",
@@ -27,6 +27,19 @@
         "Rayo"
       ],
       "illustrator": "Asako Ito"
+    },
+    {
+      "id": "bw10-31",
+      "name": "Tynamo",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "31",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/31",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Shigenori Negishi"
     },
     {
       "id": "bw3-38",

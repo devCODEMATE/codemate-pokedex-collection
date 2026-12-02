@@ -1,7 +1,18 @@
 {
   "name": "Master Ball",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
+    {
+      "id": "bw10-94",
+      "name": "Master Ball",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "94",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/94",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "sv05-153",
       "name": "Master Ball",

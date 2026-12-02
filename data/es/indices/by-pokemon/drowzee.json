@@ -1,6 +1,6 @@
 {
   "name": "Drowzee",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A1-124",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "Yukiko Baba"
+    },
+    {
+      "id": "me06-043",
+      "name": "Drowzee",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "043",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/043",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Hachinana"
     },
     {
       "id": "sm10-71",

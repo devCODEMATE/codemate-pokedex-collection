@@ -1,6 +1,6 @@
 {
   "name": "Vespiquen",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2-018",
@@ -40,6 +40,19 @@
         "Planta"
       ],
       "illustrator": "Hajime Kusajima"
+    },
+    {
+      "id": "me06-007",
+      "name": "Vespiquen",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "007",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/007",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Masako Tomii"
     },
     {
       "id": "sm8-32",

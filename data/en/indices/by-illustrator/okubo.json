@@ -1,6 +1,6 @@
 {
   "name": "OKUBO",
-  "totalCards": 34,
+  "totalCards": 35,
   "cards": [
     {
       "id": "30th-139",
@@ -179,6 +179,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/014",
       "types": [
         "Water"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me06-036",
+      "name": "Pincurchin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "036",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/036",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "OKUBO"
     },

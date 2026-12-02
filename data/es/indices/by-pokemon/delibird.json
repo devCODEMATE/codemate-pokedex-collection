@@ -1,6 +1,6 @@
 {
   "name": "Delibird",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "bw7-38",
@@ -53,6 +53,19 @@
         "Agua"
       ],
       "illustrator": "Saboteri"
+    },
+    {
+      "id": "me06-079",
+      "name": "Delibird",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/079",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "satoma"
     },
     {
       "id": "sm2-26",

@@ -1,6 +1,6 @@
 {
   "name": "Frillish",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A4a-038",
@@ -79,6 +79,19 @@
         "Water"
       ],
       "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-027",
+      "name": "Frillish",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "027",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/027",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Mousho"
     },
     {
       "id": "sv10.5w-044",

@@ -1,6 +1,6 @@
 {
   "name": "Mantine",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "me01-032",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "me06-025",
+      "name": "Mantine",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "025",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/025",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kodama"
     },
     {
       "id": "sm8-58",

@@ -1,6 +1,6 @@
 {
   "name": "Pawmi",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "2023sv-7",
@@ -66,6 +66,19 @@
         "Lightning"
       ],
       "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "me06-037",
+      "name": "Pawmi",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "037",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/037",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "TOMATO MARKET"
     },
     {
       "id": "sv01-073",

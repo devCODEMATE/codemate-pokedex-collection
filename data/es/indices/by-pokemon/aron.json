@@ -1,7 +1,20 @@
 {
   "name": "Aron",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-57",
+      "name": "Aron",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "57",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/57",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Shigenori Negishi"
+    },
     {
       "id": "bw6-78",
       "name": "Aron",

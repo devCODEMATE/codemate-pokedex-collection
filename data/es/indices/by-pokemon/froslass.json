@@ -1,6 +1,6 @@
 {
   "name": "Froslass",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2a-019",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Mizue"
+    },
+    {
+      "id": "bw10-23",
+      "name": "Froslass",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "23",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/23",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "sm11-38",

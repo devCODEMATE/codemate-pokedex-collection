@@ -1,6 +1,6 @@
 {
   "name": "OKUBO",
-  "totalCards": 31,
+  "totalCards": 32,
   "cards": [
     {
       "id": "30th-139",
@@ -140,6 +140,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/014",
       "types": [
         "Agua"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me06-036",
+      "name": "Pincurchin",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "036",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/036",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "OKUBO"
     },

@@ -1,7 +1,20 @@
 {
   "name": "Remoraid",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-18",
+      "name": "Remoraid",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "18",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/18",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
     {
       "id": "me04-016",
       "name": "Remoraid",

@@ -1,6 +1,6 @@
 {
   "name": "Lapras",
-  "totalCards": 26,
+  "totalCards": 27,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -79,6 +79,19 @@
         "Agua"
       ],
       "illustrator": "Hitoshi Ariga"
+    },
+    {
+      "id": "bw10-17",
+      "name": "Lapras",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "17",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/17",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "bw4-25",

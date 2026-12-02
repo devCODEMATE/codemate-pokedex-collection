@@ -1,6 +1,6 @@
 {
   "name": "Akira Komayama",
-  "totalCards": 295,
+  "totalCards": 296,
   "cards": [
     {
       "id": "2014xy-1",
@@ -1546,6 +1546,19 @@
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me04/107",
       "types": null,
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-083",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "083",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/083",
+      "types": [
+        "Colorless"
+      ],
       "illustrator": "Akira Komayama"
     },
     {

@@ -1,7 +1,20 @@
 {
   "name": "Bagon",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-62",
+      "name": "Bagon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "62",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/62",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Kouki Saitou"
+    },
     {
       "id": "sm7.5-42",
       "name": "Bagon",

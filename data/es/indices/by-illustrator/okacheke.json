@@ -1,6 +1,6 @@
 {
   "name": "OKACHEKE",
-  "totalCards": 69,
+  "totalCards": 70,
   "cards": [
     {
       "id": "2023sv-6",
@@ -245,6 +245,19 @@
       "rarity": "Rara Ilustración Especial",
       "image": "https://assets.tcgdex.net/es/me/me04/120",
       "types": null,
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "id": "me06-041",
+      "name": "Kilowattrel",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/041",
+      "types": [
+        "Rayo"
+      ],
       "illustrator": "OKACHEKE"
     },
     {

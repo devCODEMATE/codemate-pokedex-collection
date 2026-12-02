@@ -1,6 +1,6 @@
 {
   "name": "kodama",
-  "totalCards": 110,
+  "totalCards": 112,
   "cards": [
     {
       "id": "30th-010",
@@ -272,6 +272,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/047",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me06-025",
+      "name": "Mantine",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "025",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/025",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me06-116",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "116",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/116",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "kodama"
     },

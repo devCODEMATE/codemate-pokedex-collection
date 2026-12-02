@@ -1,6 +1,6 @@
 {
   "name": "AKIRA EGAWA",
-  "totalCards": 101,
+  "totalCards": 103,
   "cards": [
     {
       "id": "30th-106",
@@ -350,6 +350,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/116",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me06-009",
+      "name": "Virizion",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "009",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/009",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "me06-072",
+      "name": "Druddigon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "072",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/072",
+      "types": [
+        "Dragón"
       ],
       "illustrator": "AKIRA EGAWA"
     },

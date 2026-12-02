@@ -1,6 +1,6 @@
 {
   "name": "Nidoqueen",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A1-168",
@@ -40,6 +40,19 @@
         "Psíquico"
       ],
       "illustrator": "Mizue"
+    },
+    {
+      "id": "me06-057",
+      "name": "Nidoqueen",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "057",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/057",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Aliya Chen"
     },
     {
       "id": "sm9-56",

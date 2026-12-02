@@ -1,6 +1,6 @@
 {
   "name": "Sigilyph",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A1a-033",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "bw10-41",
+      "name": "Sigilyph",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "41",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/41",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
     },
     {
       "id": "bw2-41",

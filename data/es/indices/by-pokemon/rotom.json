@@ -1,6 +1,6 @@
 {
   "name": "Rotom",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A2-062",
@@ -66,6 +66,19 @@
         "Psíquico"
       ],
       "illustrator": "mingo"
+    },
+    {
+      "id": "me06-034",
+      "name": "Rotom",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "034",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/034",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Yukiko Baba"
     },
     {
       "id": "sm12-86",

@@ -1,6 +1,6 @@
 {
   "name": "Surskit",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "A3-003",
@@ -79,6 +79,19 @@
         "Grass"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-002",
+      "name": "Surskit",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "002",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/002",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Gemi"
     },
     {
       "id": "pl3-130",

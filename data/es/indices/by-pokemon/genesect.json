@@ -1,7 +1,20 @@
 {
   "name": "Genesect",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "bw10-10",
+      "name": "Genesect",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "10",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/10",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
     {
       "id": "me02-008",
       "name": "Genesect",

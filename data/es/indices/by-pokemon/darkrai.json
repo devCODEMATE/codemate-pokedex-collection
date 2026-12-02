@@ -1,6 +1,6 @@
 {
   "name": "Darkrai",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A2-109",
@@ -14,6 +14,19 @@
         "Oscura"
       ],
       "illustrator": "Masako Tomii"
+    },
+    {
+      "id": "me06-063",
+      "name": "Darkrai",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "063",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/063",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Anesaki Dynamic"
     },
     {
       "id": "sm3-87",

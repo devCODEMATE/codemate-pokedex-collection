@@ -1,5 +1,5 @@
 {
-  "totalCards": 1914,
+  "totalCards": 1927,
   "cards": [
     {
       "id": "sm11-211",
@@ -5781,6 +5781,19 @@
       "illustrator": "Naoyo Kimura"
     },
     {
+      "id": "me06-007",
+      "name": "Vespiquen",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "007",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/007",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Masako Tomii"
+    },
+    {
       "id": "sm8-32",
       "name": "Vespiquen",
       "set": "sm8",
@@ -7792,6 +7805,19 @@
         "Grass"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-009",
+      "name": "Virizion",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "009",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/009",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "sm3.5-8",
@@ -12190,6 +12216,19 @@
       "illustrator": "sowsow"
     },
     {
+      "id": "me06-040",
+      "name": "Wattrel",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "040",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/040",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Yukihiro Tada"
+    },
+    {
       "id": "sv01-077",
       "name": "Wattrel",
       "set": "sv01",
@@ -15500,6 +15539,19 @@
       "illustrator": "0313"
     },
     {
+      "id": "me06-010",
+      "name": "Wimpod",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "010",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/010",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jerky"
+    },
+    {
       "id": "sm11-50",
       "name": "Wimpod",
       "set": "sm11",
@@ -16019,6 +16071,32 @@
         "Water"
       ],
       "illustrator": "Nurikabe"
+    },
+    {
+      "id": "me06-029",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "029",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/029",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-120",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "120",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/120",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "sm12-63",
@@ -21592,6 +21670,19 @@
       "illustrator": "matazo"
     },
     {
+      "id": "me06-071",
+      "name": "Zarude",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "071",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/071",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
       "id": "sv08-011",
       "name": "Zarude",
       "set": "sv08",
@@ -22947,6 +23038,39 @@
       "illustrator": "Taira Akitsu"
     },
     {
+      "id": "me06-103",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "103",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/103",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me06-131",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "131",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/131",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me06-140",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "140",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/140",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
       "id": "swsh10-159",
       "name": "Zisu",
       "set": "swsh10",
@@ -23253,6 +23377,19 @@
       "illustrator": "5ban Graphics"
     },
     {
+      "id": "me06-067",
+      "name": "Zoroark ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "067",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/067",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Keisuke Azuma"
+    },
+    {
       "id": "sm3.5-53",
       "name": "Zoroark GX",
       "set": "sm3.5",
@@ -23407,6 +23544,32 @@
         "Darkness"
       ],
       "illustrator": "Tomokazu Komiya"
+    },
+    {
+      "id": "me06-066",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "066",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/066",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-112",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "112",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/112",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "sm3.5-52",

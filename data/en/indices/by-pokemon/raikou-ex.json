@@ -1,6 +1,6 @@
 {
   "name": "Raikou ex",
-  "totalCards": 6,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A4a-025",
@@ -79,6 +79,45 @@
         "Lightning"
       ],
       "illustrator": "Ryo Ueda"
+    },
+    {
+      "id": "me06-033",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "033",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/033",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me06-121",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "121",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/121",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "aky CG Works"
+    },
+    {
+      "id": "me06-136",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "136",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/136",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Oku"
     }
   ]
 }

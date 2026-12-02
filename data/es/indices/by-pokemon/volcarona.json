@@ -1,6 +1,6 @@
 {
   "name": "Volcarona",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1a-014",
@@ -14,6 +14,19 @@
         "Fuego"
       ],
       "illustrator": "DOM"
+    },
+    {
+      "id": "bw10-13",
+      "name": "Volcarona",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "13",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/13",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw3-21",

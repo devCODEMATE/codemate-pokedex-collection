@@ -1,6 +1,6 @@
 {
   "name": "HYOGONOSUKE",
-  "totalCards": 93,
+  "totalCards": 95,
   "cards": [
     {
       "id": "2022swsh-13",
@@ -298,6 +298,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/036",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-008",
+      "name": "Shaymin",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "008",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/008",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-066",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "066",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/066",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "HYOGONOSUKE"
     },

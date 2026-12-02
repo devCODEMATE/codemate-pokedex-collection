@@ -1,6 +1,6 @@
 {
   "name": "GOSSAN",
-  "totalCards": 80,
+  "totalCards": 82,
   "cards": [
     {
       "id": "30th-140",
@@ -230,6 +230,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/043",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me06-020",
+      "name": "Magmar",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "020",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/020",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "GOSSAN"
+    },
+    {
+      "id": "me06-112",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "112",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/112",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "GOSSAN"
     },

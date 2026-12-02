@@ -1,6 +1,6 @@
 {
   "name": "Wartortle",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A1-054",
@@ -27,6 +27,19 @@
         "Agua"
       ],
       "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "bw10-15",
+      "name": "Wartortle",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "15",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/15",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Akira Komayama"
     },
     {
       "id": "bw7-30",

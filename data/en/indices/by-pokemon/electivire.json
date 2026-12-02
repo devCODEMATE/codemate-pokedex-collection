@@ -1,6 +1,6 @@
 {
   "name": "Electivire",
-  "totalCards": 21,
+  "totalCards": 23,
   "cards": [
     {
       "id": "A2-057",
@@ -79,6 +79,32 @@
         "Lightning"
       ],
       "illustrator": "TOKIYA"
+    },
+    {
+      "id": "me06-031",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "031",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/031",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-108",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "108",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/108",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Rianti Hidayat"
     },
     {
       "id": "P-A-036",

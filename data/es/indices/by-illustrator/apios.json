@@ -1,6 +1,6 @@
 {
   "name": "Apios",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A2a-066",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/056",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Apios"
+    },
+    {
+      "id": "me06-058",
+      "name": "Spinarak",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "058",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/058",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "Apios"
     },

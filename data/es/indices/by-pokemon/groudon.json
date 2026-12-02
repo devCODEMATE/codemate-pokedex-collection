@@ -1,6 +1,6 @@
 {
   "name": "Groudon",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "30th-082",
@@ -40,6 +40,32 @@
         "Lucha"
       ],
       "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-053",
+      "name": "Groudon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "053",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/053",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-111",
+      "name": "Groudon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "111",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/111",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Ryota Murayama"
     },
     {
       "id": "sm12-113",

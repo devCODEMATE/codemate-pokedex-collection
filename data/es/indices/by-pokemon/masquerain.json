@@ -1,6 +1,6 @@
 {
   "name": "Masquerain",
-  "totalCards": 7,
+  "totalCards": 10,
   "cards": [
     {
       "id": "A3-004",
@@ -14,6 +14,45 @@
         "Planta"
       ],
       "illustrator": "Kanako Eo"
+    },
+    {
+      "id": "bw10-2",
+      "name": "Masquerain",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "2",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/2",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-003",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "003",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/003",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-104",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "104",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/104",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "REND"
     },
     {
       "id": "sm1-8",

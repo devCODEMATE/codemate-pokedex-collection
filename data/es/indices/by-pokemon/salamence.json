@@ -1,7 +1,20 @@
 {
   "name": "Salamence",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "bw10-64",
+      "name": "Salamence",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "64",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/64",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Naoki Saito"
+    },
     {
       "id": "sm7-106",
       "name": "Salamence",

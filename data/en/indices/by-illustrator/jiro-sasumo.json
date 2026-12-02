@@ -1,6 +1,6 @@
 {
   "name": "Jiro Sasumo",
-  "totalCards": 32,
+  "totalCards": 34,
   "cards": [
     {
       "id": "30th-013",
@@ -138,6 +138,32 @@
       "number": "085",
       "rarity": "Illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me05/085",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me06-056",
+      "name": "Nidorina",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "056",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/056",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Jiro Sasumo"
+    },
+    {
+      "id": "me06-105",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "105",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/105",
       "types": [
         "Grass"
       ],

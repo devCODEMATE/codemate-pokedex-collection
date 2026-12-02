@@ -1,6 +1,6 @@
 {
   "name": "Cacnea",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "bw9-9",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "Midori Harada"
+    },
+    {
+      "id": "me06-004",
+      "name": "Cacnea",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "004",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/004",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Minato"
     },
     {
       "id": "sm4-5",

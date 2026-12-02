@@ -1,6 +1,6 @@
 {
   "name": "Morpeko",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "30th-061",
@@ -27,6 +27,19 @@
         "Rayo"
       ],
       "illustrator": "Yoshimi Miyoshi"
+    },
+    {
+      "id": "me06-070",
+      "name": "Morpeko",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "070",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/070",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kurumitsu"
     },
     {
       "id": "sv04-121",

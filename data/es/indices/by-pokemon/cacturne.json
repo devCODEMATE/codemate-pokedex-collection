@@ -1,6 +1,6 @@
 {
   "name": "Cacturne",
-  "totalCards": 6,
+  "totalCards": 7,
   "cards": [
     {
       "id": "bw9-10",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "me06-005",
+      "name": "Cacturne",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "005",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/005",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "okayamatakatoshi"
     },
     {
       "id": "sm4-6",

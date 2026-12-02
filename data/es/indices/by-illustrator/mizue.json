@@ -1,6 +1,6 @@
 {
   "name": "Mizue",
-  "totalCards": 168,
+  "totalCards": 170,
   "cards": [
     {
       "id": "2022swsh-3",
@@ -246,6 +246,32 @@
       "image": null,
       "types": [
         "Incolora"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "bw10-39",
+      "name": "Munna",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "39",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/39",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Mizue"
+    },
+    {
+      "id": "bw10-53",
+      "name": "Archen",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "53",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/53",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Mizue"
     },

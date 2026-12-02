@@ -1,6 +1,6 @@
 {
   "name": "Machoke",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-144",
@@ -40,6 +40,19 @@
         "Lucha"
       ],
       "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "bw10-48",
+      "name": "Machoke",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "48",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/48",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "match"
     },
     {
       "id": "sm2-64",

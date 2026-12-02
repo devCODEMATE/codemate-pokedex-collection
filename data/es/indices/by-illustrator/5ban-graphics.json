@@ -1,6 +1,6 @@
 {
   "name": "5ban Graphics",
-  "totalCards": 1454,
+  "totalCards": 1500,
   "cards": [
     {
       "id": "30th-c-009",
@@ -333,6 +333,372 @@
       "image": null,
       "types": [
         "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-100",
+      "name": "Palkia-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "100",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/100",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-102",
+      "name": "Exeggcute",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "102",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/102",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-105",
+      "name": "Carameloraro",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "105",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/105",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-13",
+      "name": "Volcarona",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "13",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/13",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-19",
+      "name": "Octillery",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "19",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/19",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-2",
+      "name": "Masquerain",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "2",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/2",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-22",
+      "name": "Glalie",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "22",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/22",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-23",
+      "name": "Froslass",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "23",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/23",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-24",
+      "name": "Relicanth",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "24",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/24",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-33",
+      "name": "Eelektross",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "33",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/33",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-61",
+      "name": "Escavalier",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "61",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/61",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-74",
+      "name": "Porygon-Z",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "74",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/74",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-76",
+      "name": "Ursaring",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "76",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/76",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-77",
+      "name": "Chatot",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "77",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/77",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-8",
+      "name": "Accelgor",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "8",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/8",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-83",
+      "name": "Capturapokémon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "83",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/83",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-86",
+      "name": "Inversionador",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "86",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/86",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-87",
+      "name": "Fósil Raíz de Lileep",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "87",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/87",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-88",
+      "name": "Pulsera Plateada",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "88",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/88",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-89",
+      "name": "Espejo Plateado",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "89",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/89",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-90",
+      "name": "Ultraball",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "90",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/90",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-91",
+      "name": "Energía Plasma",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "91",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/91",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-92",
+      "name": "Intensificador G",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "92",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/92",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-93",
+      "name": "Alcance G",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "93",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/93",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-94",
+      "name": "Master Ball",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "94",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/94",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-95",
+      "name": "Ciclón de Levante",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "95",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/95",
+      "types": null,
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-96",
+      "name": "Virizion-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "96",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/96",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-97",
+      "name": "Genesect-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "97",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/97",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-98",
+      "name": "Jirachi-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "98",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/98",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "bw10-99",
+      "name": "Dialga-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "99",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/99",
+      "types": [
+        "Dragón"
       ],
       "illustrator": "5ban Graphics"
     },
@@ -3850,6 +4216,214 @@
       "image": "https://assets.tcgdex.net/es/me/me05/120",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-011",
+      "name": "Mega-Golisopod ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "011",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/011",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-014",
+      "name": "Meowscarada ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "014",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/014",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-023",
+      "name": "Rotom Calor ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "023",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/023",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-029",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "029",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/029",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-047",
+      "name": "Mega-Golurk ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "047",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/047",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-069",
+      "name": "Mega-Malamar ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "069",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/069",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-088",
+      "name": "Talonflame ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "088",
+      "rarity": "Rara Doble",
+      "image": "https://assets.tcgdex.net/es/me/me06/088",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-118",
+      "name": "Mega-Golisopod ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "118",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/118",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-119",
+      "name": "Rotom Calor ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "119",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/119",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-120",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "120",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/120",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-122",
+      "name": "Mega-Golurk ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "122",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/122",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-123",
+      "name": "Mega-Malamar ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "123",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/123",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-124",
+      "name": "Talonflame ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "124",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/124",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-132",
+      "name": "Energía Water Burbujeante",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "132",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/132",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-133",
+      "name": "Energía Grass Creciente",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "133",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/133",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-134",
+      "name": "Energía Fire Nitro",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "134",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/134",
+      "types": [
+        "Fuego"
       ],
       "illustrator": "5ban Graphics"
     },

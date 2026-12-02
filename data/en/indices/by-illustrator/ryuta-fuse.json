@@ -1,6 +1,6 @@
 {
   "name": "Ryuta Fuse",
-  "totalCards": 112,
+  "totalCards": 113,
   "cards": [
     {
       "id": "2024sv-1",
@@ -325,6 +325,19 @@
       "number": "011",
       "rarity": "Common",
       "image": "https://assets.tcgdex.net/en/me/me05/011",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me06-021",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "021",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/021",
       "types": [
         "Fire"
       ],

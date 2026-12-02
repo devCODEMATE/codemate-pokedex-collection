@@ -1,6 +1,6 @@
 {
   "name": "Teeziro",
-  "totalCards": 110,
+  "totalCards": 112,
   "cards": [
     {
       "id": "2022swsh-5",
@@ -487,6 +487,30 @@
       "number": "112",
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/me/me05/112",
+      "types": null,
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-018",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "018",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/018",
+      "types": [
+        "Fire"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-140",
+      "name": "Zinnia's Trust",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "140",
+      "rarity": "Special illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/140",
       "types": null,
       "illustrator": "Teeziro"
     },

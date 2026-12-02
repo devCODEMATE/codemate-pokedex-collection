@@ -1,6 +1,6 @@
 {
   "name": "Porygon",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-209",
@@ -40,6 +40,19 @@
         "Incolora"
       ],
       "illustrator": "Shin Nagasawa"
+    },
+    {
+      "id": "bw10-72",
+      "name": "Porygon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "72",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/72",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Mitsuhiro Arita"
     },
     {
       "id": "sm10-154",

@@ -1,6 +1,6 @@
 {
   "name": "Kazumasa Yasukuni",
-  "totalCards": 34,
+  "totalCards": 36,
   "cards": [
     {
       "id": "30th-062",
@@ -233,6 +233,32 @@
       "image": "https://assets.tcgdex.net/en/me/me04/118",
       "types": [
         "Dragon"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-003",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "003",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/003",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
+    },
+    {
+      "id": "me06-062",
+      "name": "Sharpedo",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "062",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/062",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Kazumasa Yasukuni"
     },

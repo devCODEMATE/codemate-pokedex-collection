@@ -1,7 +1,18 @@
 {
   "name": "Recuperación de Energía",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
+    {
+      "id": "bw10-80",
+      "name": "Recuperación de Energía",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "80",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/80",
+      "types": null,
+      "illustrator": "Kent Kanetsuna"
+    },
     {
       "id": "bw1-92",
       "name": "Recuperación de Energía",

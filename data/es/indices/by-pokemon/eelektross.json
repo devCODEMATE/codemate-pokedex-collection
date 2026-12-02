@@ -1,6 +1,6 @@
 {
   "name": "Eelektross",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A1-109",
@@ -14,6 +14,19 @@
         "Rayo"
       ],
       "illustrator": "hatachu"
+    },
+    {
+      "id": "bw10-33",
+      "name": "Eelektross",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "33",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/33",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw3-41",

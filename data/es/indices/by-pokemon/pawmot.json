@@ -1,6 +1,6 @@
 {
   "name": "Pawmot",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A2b-028",
@@ -53,6 +53,19 @@
         "Rayo"
       ],
       "illustrator": "satoma"
+    },
+    {
+      "id": "me06-039",
+      "name": "Pawmot",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/039",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kirisAki"
     },
     {
       "id": "P-A-054",

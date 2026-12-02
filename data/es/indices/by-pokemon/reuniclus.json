@@ -1,7 +1,20 @@
 {
   "name": "Reuniclus",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
+    {
+      "id": "bw10-44",
+      "name": "Reuniclus",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "44",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/44",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kagemaru Himeno"
+    },
     {
       "id": "bw1-57",
       "name": "Reuniclus",

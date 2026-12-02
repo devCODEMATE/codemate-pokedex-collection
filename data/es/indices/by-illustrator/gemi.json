@@ -1,6 +1,6 @@
 {
   "name": "Gemi",
-  "totalCards": 25,
+  "totalCards": 26,
   "cards": [
     {
       "id": "30th-143",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/087",
       "types": [
         "Agua"
+      ],
+      "illustrator": "Gemi"
+    },
+    {
+      "id": "me06-002",
+      "name": "Surskit",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "002",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/002",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Gemi"
     },

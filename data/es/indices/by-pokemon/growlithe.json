@@ -1,6 +1,6 @@
 {
   "name": "Growlithe",
-  "totalCards": 17,
+  "totalCards": 19,
   "cards": [
     {
       "id": "2022swsh-4",
@@ -66,6 +66,32 @@
         "Fuego"
       ],
       "illustrator": "Mizue"
+    },
+    {
+      "id": "me06-018",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "018",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/018",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Teeziro"
+    },
+    {
+      "id": "me06-106",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "106",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/106",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
     },
     {
       "id": "sm10-21",

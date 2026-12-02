@@ -1,6 +1,6 @@
 {
   "name": "Heracross",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A2a-001",
@@ -27,6 +27,19 @@
         "Planta"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me06-001",
+      "name": "Heracross",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "001",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/001",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Satoshi Ito"
     },
     {
       "id": "sm11-107",

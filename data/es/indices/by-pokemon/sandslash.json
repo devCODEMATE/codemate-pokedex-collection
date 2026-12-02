@@ -1,6 +1,6 @@
 {
   "name": "Sandslash",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A1-138",
@@ -40,6 +40,19 @@
         "Lucha"
       ],
       "illustrator": "imoniii"
+    },
+    {
+      "id": "me06-050",
+      "name": "Sandslash",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "050",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/050",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "aoki"
     },
     {
       "id": "sm10-84",

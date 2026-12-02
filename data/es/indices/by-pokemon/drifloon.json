@@ -1,6 +1,6 @@
 {
   "name": "Drifloon",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "30th-073",
@@ -66,6 +66,19 @@
         "Psíquico"
       ],
       "illustrator": "kodama"
+    },
+    {
+      "id": "bw10-34",
+      "name": "Drifloon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "34",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/34",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Kyoko Umemoto"
     },
     {
       "id": "bw6-49",

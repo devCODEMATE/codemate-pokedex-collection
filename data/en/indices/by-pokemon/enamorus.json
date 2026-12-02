@@ -1,7 +1,33 @@
 {
   "name": "Enamorus",
-  "totalCards": 3,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "me06-048",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "048",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/048",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me06-110",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "110",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/110",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Taira Akitsu"
+    },
     {
       "id": "sv06-093",
       "name": "Enamorus",

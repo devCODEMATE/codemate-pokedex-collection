@@ -1,7 +1,20 @@
 {
   "name": "Kyurem-EX",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-30",
+      "name": "Kyurem-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "30",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/30",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
     {
       "id": "bw4-38",
       "name": "Kyurem-EX",

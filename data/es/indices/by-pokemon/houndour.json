@@ -1,6 +1,6 @@
 {
   "name": "Houndour",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A2a-011",
@@ -14,6 +14,19 @@
         "Fuego"
       ],
       "illustrator": "Kouki Saitou"
+    },
+    {
+      "id": "bw10-55",
+      "name": "Houndour",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "55",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/55",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Sumiyoshi Kizuki"
     },
     {
       "id": "bw6-74",

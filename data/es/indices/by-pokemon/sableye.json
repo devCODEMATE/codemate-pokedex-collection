@@ -1,6 +1,6 @@
 {
   "name": "Sableye",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A3-070",
@@ -53,6 +53,19 @@
         "Oscura"
       ],
       "illustrator": "osare"
+    },
+    {
+      "id": "me06-060",
+      "name": "Sableye",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "060",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/060",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shinji Kanda"
     },
     {
       "id": "sm11-133",

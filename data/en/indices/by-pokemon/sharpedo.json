@@ -1,6 +1,6 @@
 {
   "name": "Sharpedo",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A3a-012",
@@ -92,6 +92,19 @@
         "Darkness"
       ],
       "illustrator": "MAHOU"
+    },
+    {
+      "id": "me06-062",
+      "name": "Sharpedo",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "062",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/062",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Kazumasa Yasukuni"
     },
     {
       "id": "pl2-49",

@@ -1,6 +1,6 @@
 {
   "name": "Nidoqueen",
-  "totalCards": 20,
+  "totalCards": 21,
   "cards": [
     {
       "id": "A1-168",
@@ -183,6 +183,19 @@
         "Grass"
       ],
       "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "me06-057",
+      "name": "Nidoqueen",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "057",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/057",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Aliya Chen"
     },
     {
       "id": "pl2-30",

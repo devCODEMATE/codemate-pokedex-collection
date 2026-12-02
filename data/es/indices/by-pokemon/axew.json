@@ -1,7 +1,20 @@
 {
   "name": "Axew",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "bw10-67",
+      "name": "Axew",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "67",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/67",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "sui"
+    },
     {
       "id": "bw3-86",
       "name": "Axew",

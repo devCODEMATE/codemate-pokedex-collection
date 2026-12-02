@@ -1,6 +1,6 @@
 {
   "name": "Ariados",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A4-111",
@@ -118,6 +118,19 @@
         "Grass"
       ],
       "illustrator": "svlt"
+    },
+    {
+      "id": "me06-059",
+      "name": "Ariados",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "059",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/059",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "UKUMO uiti"
     },
     {
       "id": "neo1-27",

@@ -1,6 +1,6 @@
 {
   "name": "REND",
-  "totalCards": 31,
+  "totalCards": 32,
   "cards": [
     {
       "id": "A2-133",
@@ -205,6 +205,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/115",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "REND"
+    },
+    {
+      "id": "me06-104",
+      "name": "Masquerain",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "104",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/104",
+      "types": [
+        "Grass"
       ],
       "illustrator": "REND"
     },

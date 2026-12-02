@@ -1,6 +1,6 @@
 {
   "name": "Anesaki Dynamic",
-  "totalCards": 167,
+  "totalCards": 169,
   "cards": [
     {
       "id": "2023sv-5",
@@ -480,6 +480,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/060",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me06-048",
+      "name": "Enamorus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "048",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/048",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "Anesaki Dynamic"
+    },
+    {
+      "id": "me06-063",
+      "name": "Darkrai",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "063",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/063",
+      "types": [
+        "Darkness"
       ],
       "illustrator": "Anesaki Dynamic"
     },

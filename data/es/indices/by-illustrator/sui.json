@@ -1,6 +1,6 @@
 {
   "name": "sui",
-  "totalCards": 161,
+  "totalCards": 163,
   "cards": [
     {
       "id": "2022swsh-9",
@@ -181,6 +181,32 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/108",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "bw10-47",
+      "name": "Machop",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "47",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/47",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "sui"
+    },
+    {
+      "id": "bw10-67",
+      "name": "Axew",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "67",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/67",
+      "types": [
+        "Dragón"
       ],
       "illustrator": "sui"
     },

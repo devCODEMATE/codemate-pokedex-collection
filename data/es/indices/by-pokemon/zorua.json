@@ -1,6 +1,6 @@
 {
   "name": "Zorua",
-  "totalCards": 19,
+  "totalCards": 21,
   "cards": [
     {
       "id": "30th-095",
@@ -66,6 +66,32 @@
         "Oscura"
       ],
       "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-066",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "066",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/066",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "me06-112",
+      "name": "Zorua",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "112",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/112",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "GOSSAN"
     },
     {
       "id": "sm3.5-52",

@@ -1,6 +1,6 @@
 {
   "name": "Spinarak",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "me03-001",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "Katsunori Sato"
+    },
+    {
+      "id": "me06-058",
+      "name": "Spinarak",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "058",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/058",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Apios"
     },
     {
       "id": "sm7-5",

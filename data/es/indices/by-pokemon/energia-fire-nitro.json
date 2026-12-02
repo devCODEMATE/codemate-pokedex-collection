@@ -1,6 +1,6 @@
 {
   "name": "Energía Fire Nitro",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "me04-086",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/086",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "me06-134",
+      "name": "Energía Fire Nitro",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "134",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/134",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "5ban Graphics"
     }
   ]
 }

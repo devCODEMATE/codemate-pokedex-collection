@@ -1,6 +1,6 @@
 {
   "name": "hncl",
-  "totalCards": 55,
+  "totalCards": 57,
   "cards": [
     {
       "id": "2024sv-11",
@@ -284,6 +284,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/045",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-031",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "031",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/031",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-032",
+      "name": "Jolteon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "032",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/032",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "hncl"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Yoshimoto Yoshimon",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "me02.5-083",
@@ -51,6 +51,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/032",
       "types": [
         "Psychic"
+      ],
+      "illustrator": "Yoshimoto Yoshimon"
+    },
+    {
+      "id": "me06-106",
+      "name": "Growlithe",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "106",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/106",
+      "types": [
+        "Fire"
       ],
       "illustrator": "Yoshimoto Yoshimon"
     }

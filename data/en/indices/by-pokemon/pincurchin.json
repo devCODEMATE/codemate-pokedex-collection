@@ -1,6 +1,6 @@
 {
   "name": "Pincurchin",
-  "totalCards": 9,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1-112",
@@ -14,6 +14,32 @@
         "Lightning"
       ],
       "illustrator": "Tika Matsuno"
+    },
+    {
+      "id": "me06-036",
+      "name": "Pincurchin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "036",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/036",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "OKUBO"
+    },
+    {
+      "id": "me06-109",
+      "name": "Pincurchin",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "109",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/109",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Tetsu Kayama"
     },
     {
       "id": "sv02-072",

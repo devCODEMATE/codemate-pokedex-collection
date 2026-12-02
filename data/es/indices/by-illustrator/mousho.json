@@ -1,6 +1,6 @@
 {
   "name": "Mousho",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A1a-050",
@@ -103,6 +103,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/005",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Mousho"
+    },
+    {
+      "id": "me06-027",
+      "name": "Frillish",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "027",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/027",
+      "types": [
+        "Agua"
       ],
       "illustrator": "Mousho"
     },

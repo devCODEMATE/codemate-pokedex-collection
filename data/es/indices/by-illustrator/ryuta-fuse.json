@@ -1,6 +1,6 @@
 {
   "name": "Ryuta Fuse",
-  "totalCards": 106,
+  "totalCards": 107,
   "cards": [
     {
       "id": "2024sv-1",
@@ -260,6 +260,19 @@
       "number": "011",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me05/011",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me06-021",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "021",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/021",
       "types": [
         "Fuego"
       ],

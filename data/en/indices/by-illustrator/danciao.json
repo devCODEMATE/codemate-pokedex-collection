@@ -1,6 +1,6 @@
 {
   "name": "danciao",
-  "totalCards": 20,
+  "totalCards": 22,
   "cards": [
     {
       "id": "30th-024",
@@ -128,6 +128,28 @@
       "types": [
         "Psychic"
       ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me06-098",
+      "name": "Legendary Trench",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "098",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/098",
+      "types": null,
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me06-099",
+      "name": "Legendary Trench",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "099",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/099",
+      "types": null,
       "illustrator": "danciao"
     },
     {

@@ -1,6 +1,6 @@
 {
   "name": "Pawmot",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A2b-028",
@@ -53,6 +53,19 @@
         "Lightning"
       ],
       "illustrator": "satoma"
+    },
+    {
+      "id": "me06-039",
+      "name": "Pawmot",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/039",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kirisAki"
     },
     {
       "id": "P-A-054",

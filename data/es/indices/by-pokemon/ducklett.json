@@ -1,6 +1,6 @@
 {
   "name": "Ducklett",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1-085",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "Yumi"
+    },
+    {
+      "id": "bw10-29",
+      "name": "Ducklett",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "29",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/29",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Naoki Saito"
     },
     {
       "id": "bw1-36",

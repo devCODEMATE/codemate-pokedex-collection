@@ -1,6 +1,6 @@
 {
   "name": "Sanosuke Sakuma",
-  "totalCards": 171,
+  "totalCards": 174,
   "cards": [
     {
       "id": "2024sv-12",
@@ -282,6 +282,41 @@
       "number": "254",
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me02.5/254",
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-013",
+      "name": "Floragato",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "013",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/013",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-089",
+      "name": "Perico",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "089",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/089",
+      "types": null,
+      "illustrator": "Sanosuke Sakuma"
+    },
+    {
+      "id": "me06-125",
+      "name": "Perico",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "125",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/125",
       "types": null,
       "illustrator": "Sanosuke Sakuma"
     },

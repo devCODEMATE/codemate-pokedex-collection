@@ -1,6 +1,6 @@
 {
   "name": "Nisota Niso",
-  "totalCards": 46,
+  "totalCards": 48,
   "cards": [
     {
       "id": "A1-121",
@@ -127,6 +127,32 @@
       "number": "050",
       "rarity": "Común",
       "image": "https://assets.tcgdex.net/es/me/me05/050",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-053",
+      "name": "Groudon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "053",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/053",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-071",
+      "name": "Zarude",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "071",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/071",
       "types": [
         "Oscura"
       ],

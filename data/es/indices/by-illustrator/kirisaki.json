@@ -1,6 +1,6 @@
 {
   "name": "kirisAki",
-  "totalCards": 172,
+  "totalCards": 173,
   "cards": [
     {
       "id": "A1-082",
@@ -231,6 +231,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/050",
       "types": [
         "Agua"
+      ],
+      "illustrator": "kirisAki"
+    },
+    {
+      "id": "me06-039",
+      "name": "Pawmot",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "039",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/039",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "kirisAki"
     },

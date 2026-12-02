@@ -1,7 +1,18 @@
 {
   "name": "Catleya",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "bw10-78",
+      "name": "Catleya",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "78",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/78",
+      "types": null,
+      "illustrator": "Yusuke Ohmura"
+    },
     {
       "id": "swsh6-132",
       "name": "Catleya",

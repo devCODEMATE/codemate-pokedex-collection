@@ -1,7 +1,20 @@
 {
   "name": "Lileep",
-  "totalCards": 3,
+  "totalCards": 4,
   "cards": [
+    {
+      "id": "bw10-3",
+      "name": "Lileep",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "3",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/3",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Suwama Chiaki"
+    },
     {
       "id": "sm12-10",
       "name": "Lileep",

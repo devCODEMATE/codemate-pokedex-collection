@@ -1,6 +1,6 @@
 {
   "name": "Growing Grass Energy",
-  "totalCards": 1,
+  "totalCards": 2,
   "cards": [
     {
       "id": "me03-086",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/en/me/me03/086",
       "types": null,
       "illustrator": null
+    },
+    {
+      "id": "me06-133",
+      "name": "Growing Grass Energy",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "133",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/133",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "5ban Graphics"
     }
   ]
 }

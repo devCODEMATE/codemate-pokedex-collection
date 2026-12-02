@@ -1,6 +1,6 @@
 {
   "name": "Wishiwashi ex",
-  "totalCards": 3,
+  "totalCards": 5,
   "cards": [
     {
       "id": "A3-051",
@@ -40,6 +40,32 @@
         "Water"
       ],
       "illustrator": "Nurikabe"
+    },
+    {
+      "id": "me06-029",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "029",
+      "rarity": "Double rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/029",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-120",
+      "name": "Wishiwashi ex",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "120",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/120",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "5ban Graphics"
     }
   ]
 }

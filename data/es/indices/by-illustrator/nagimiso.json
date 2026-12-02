@@ -1,6 +1,6 @@
 {
   "name": "nagimiso",
-  "totalCards": 178,
+  "totalCards": 181,
   "cards": [
     {
       "id": "2023sv-11",
@@ -417,6 +417,41 @@
       "rarity": "Ultra Rara",
       "image": "https://assets.tcgdex.net/es/me/me05/109",
       "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-096",
+      "name": "Pico Legendario",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "096",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/096",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-097",
+      "name": "Pico Legendario",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "097",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/097",
+      "types": null,
+      "illustrator": "nagimiso"
+    },
+    {
+      "id": "me06-135",
+      "name": "Mega-Golisopod ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "135",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me06/135",
+      "types": [
+        "Planta"
+      ],
       "illustrator": "nagimiso"
     },
     {

@@ -1,6 +1,6 @@
 {
   "name": "Sableye",
-  "totalCards": 28,
+  "totalCards": 29,
   "cards": [
     {
       "id": "A3-070",
@@ -196,6 +196,19 @@
         "Darkness"
       ],
       "illustrator": "osare"
+    },
+    {
+      "id": "me06-060",
+      "name": "Sableye",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "060",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/060",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Shinji Kanda"
     },
     {
       "id": "sm11-133",

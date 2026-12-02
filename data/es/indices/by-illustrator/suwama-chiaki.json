@@ -1,6 +1,6 @@
 {
   "name": "Suwama Chiaki",
-  "totalCards": 71,
+  "totalCards": 73,
   "cards": [
     {
       "id": "A1-048",
@@ -77,6 +77,32 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/017",
       "types": [
         "Planta"
+      ],
+      "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "bw10-3",
+      "name": "Lileep",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "3",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/3",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "bw10-32",
+      "name": "Eelektrik",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "32",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/32",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Suwama Chiaki"
     },

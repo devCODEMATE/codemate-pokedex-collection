@@ -1,6 +1,6 @@
 {
   "name": "Kyogre",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "30th-019",
@@ -40,6 +40,19 @@
         "Agua"
       ],
       "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-026",
+      "name": "Kyogre",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "026",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/026",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Anderson"
     },
     {
       "id": "sm12-53",

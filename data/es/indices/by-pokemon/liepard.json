@@ -1,6 +1,6 @@
 {
   "name": "Liepard",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A1a-052",
@@ -66,6 +66,19 @@
         "Oscura"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-065",
+      "name": "Liepard",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "065",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/065",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Souichirou Gunjima"
     },
     {
       "id": "sm11-136",

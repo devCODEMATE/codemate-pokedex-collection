@@ -1,6 +1,6 @@
 {
   "name": "Virizion",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "B1-020",
@@ -92,6 +92,19 @@
         "Grass"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-009",
+      "name": "Virizion",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "009",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/009",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "sm3.5-8",

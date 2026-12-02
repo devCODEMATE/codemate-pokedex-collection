@@ -1,6 +1,6 @@
 {
   "name": "Onix",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A1-150",
@@ -40,6 +40,19 @@
         "Lucha"
       ],
       "illustrator": "Uta"
+    },
+    {
+      "id": "me06-051",
+      "name": "Onix",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "051",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/051",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Kedamahadaitai Yawarakai"
     },
     {
       "id": "P-A-021",

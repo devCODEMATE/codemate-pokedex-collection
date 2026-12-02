@@ -1,6 +1,6 @@
 {
   "name": "Suicune",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "B2a-127",
@@ -14,6 +14,19 @@
         "Agua"
       ],
       "illustrator": "PLANETA CG Works"
+    },
+    {
+      "id": "bw10-20",
+      "name": "Suicune",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "20",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/20",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "kawayoo"
     },
     {
       "id": "me02-026",

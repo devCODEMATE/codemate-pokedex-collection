@@ -1,6 +1,6 @@
 {
   "name": "GIDORA",
-  "totalCards": 82,
+  "totalCards": 84,
   "cards": [
     {
       "id": "30th-148",
@@ -251,6 +251,28 @@
       "types": [
         "Rayo"
       ],
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me06-103",
+      "name": "Confianza de Tristana",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "103",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/103",
+      "types": null,
+      "illustrator": "GIDORA"
+    },
+    {
+      "id": "me06-131",
+      "name": "Confianza de Tristana",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "131",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/131",
+      "types": null,
       "illustrator": "GIDORA"
     },
     {

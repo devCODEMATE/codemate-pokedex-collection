@@ -1,6 +1,6 @@
 {
   "name": "Mousho",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A1a-050",
@@ -129,6 +129,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/005",
       "types": [
         "Grass"
+      ],
+      "illustrator": "Mousho"
+    },
+    {
+      "id": "me06-027",
+      "name": "Frillish",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "027",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/027",
+      "types": [
+        "Water"
       ],
       "illustrator": "Mousho"
     },

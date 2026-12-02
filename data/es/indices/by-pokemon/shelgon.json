@@ -1,7 +1,20 @@
 {
   "name": "Shelgon",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "bw10-63",
+      "name": "Shelgon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "63",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/63",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Akira Komayama"
+    },
     {
       "id": "sm7.5-43",
       "name": "Shelgon",

@@ -1,6 +1,6 @@
 {
   "name": "Atsushi Furusawa",
-  "totalCards": 54,
+  "totalCards": 56,
   "cards": [
     {
       "id": "2022swsh-6",
@@ -217,6 +217,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/046",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-042",
+      "name": "Miraidon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "042",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/042",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Atsushi Furusawa"
+    },
+    {
+      "id": "me06-082",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "082",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/082",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Atsushi Furusawa"
     },

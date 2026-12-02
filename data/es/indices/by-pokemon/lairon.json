@@ -1,7 +1,20 @@
 {
   "name": "Lairon",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
+    {
+      "id": "bw10-58",
+      "name": "Lairon",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "58",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/58",
+      "types": [
+        "Metálica"
+      ],
+      "illustrator": "Masakazu Fukuda"
+    },
     {
       "id": "bw6-79",
       "name": "Lairon",

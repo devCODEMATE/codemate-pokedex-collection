@@ -1,7 +1,20 @@
 {
   "name": "Ursaring",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "bw10-76",
+      "name": "Ursaring",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "76",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/76",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "sm12-172",
       "name": "Ursaring",

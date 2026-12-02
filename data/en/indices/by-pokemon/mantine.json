@@ -1,6 +1,6 @@
 {
   "name": "Mantine",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A3a-010",
@@ -105,6 +105,19 @@
         "Water"
       ],
       "illustrator": "Shimaris Yukichi"
+    },
+    {
+      "id": "me06-025",
+      "name": "Mantine",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "025",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/025",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "kodama"
     },
     {
       "id": "neo1-64",

@@ -1,6 +1,6 @@
 {
   "name": "Heracross",
-  "totalCards": 23,
+  "totalCards": 24,
   "cards": [
     {
       "id": "A2a-001",
@@ -131,6 +131,19 @@
         "Grass"
       ],
       "illustrator": "Sachiko Adachi"
+    },
+    {
+      "id": "me06-001",
+      "name": "Heracross",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "001",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/001",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Satoshi Ito"
     },
     {
       "id": "neo1-6",

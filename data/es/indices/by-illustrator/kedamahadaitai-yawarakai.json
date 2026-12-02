@@ -1,6 +1,6 @@
 {
   "name": "Kedamahadaitai Yawarakai",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "A2-030",
@@ -25,6 +25,19 @@
       "image": "https://assets.tcgdex.net/es/me/me03/049",
       "types": [
         "Oscura"
+      ],
+      "illustrator": "Kedamahadaitai Yawarakai"
+    },
+    {
+      "id": "me06-051",
+      "name": "Onix",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "051",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/051",
+      "types": [
+        "Lucha"
       ],
       "illustrator": "Kedamahadaitai Yawarakai"
     },

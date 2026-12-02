@@ -1,6 +1,6 @@
 {
   "name": "kurumitsu",
-  "totalCards": 32,
+  "totalCards": 34,
   "cards": [
     {
       "id": "A1-163",
@@ -116,6 +116,32 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/069",
       "types": [
         "Rayo"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "me06-030",
+      "name": "Electabuzz",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "030",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/030",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "kurumitsu"
+    },
+    {
+      "id": "me06-070",
+      "name": "Morpeko",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "070",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/070",
+      "types": [
+        "Oscura"
       ],
       "illustrator": "kurumitsu"
     },

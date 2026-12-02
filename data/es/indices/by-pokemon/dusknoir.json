@@ -1,6 +1,6 @@
 {
   "name": "Dusknoir",
-  "totalCards": 13,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A2-072",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "Suwama Chiaki"
+    },
+    {
+      "id": "bw10-104",
+      "name": "Dusknoir",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "104",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/104",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Ayaka Yoshida"
     },
     {
       "id": "bw7-63",

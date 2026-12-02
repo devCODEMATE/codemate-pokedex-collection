@@ -1,6 +1,6 @@
 {
   "name": "Hypno",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A1-125",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "me06-044",
+      "name": "Hypno",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "044",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/044",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Yuta Kawazu"
     },
     {
       "id": "sm10-72",

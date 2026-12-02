@@ -1,6 +1,6 @@
 {
   "name": "hncl",
-  "totalCards": 45,
+  "totalCards": 47,
   "cards": [
     {
       "id": "2024sv-11",
@@ -179,6 +179,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/045",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-031",
+      "name": "Electivire",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "031",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/031",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "hncl"
+    },
+    {
+      "id": "me06-032",
+      "name": "Jolteon",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "032",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/032",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "hncl"
     },

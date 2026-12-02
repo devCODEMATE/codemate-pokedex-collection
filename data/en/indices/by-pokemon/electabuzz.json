@@ -1,6 +1,6 @@
 {
   "name": "Electabuzz",
-  "totalCards": 34,
+  "totalCards": 35,
   "cards": [
     {
       "id": "A1-101",
@@ -207,6 +207,19 @@
         "Lightning"
       ],
       "illustrator": "TOKIYA"
+    },
+    {
+      "id": "me06-030",
+      "name": "Electabuzz",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "030",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/030",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "kurumitsu"
     },
     {
       "id": "mfb-23",

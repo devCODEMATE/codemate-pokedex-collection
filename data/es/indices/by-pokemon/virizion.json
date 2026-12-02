@@ -1,7 +1,20 @@
 {
   "name": "Virizion",
-  "totalCards": 10,
+  "totalCards": 12,
   "cards": [
+    {
+      "id": "bw10-103",
+      "name": "Virizion",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "103",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/103",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Ayaka Yoshida"
+    },
     {
       "id": "bw2-17",
       "name": "Virizion",
@@ -40,6 +53,19 @@
         "Planta"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-009",
+      "name": "Virizion",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "009",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/009",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "AKIRA EGAWA"
     },
     {
       "id": "sm3.5-8",

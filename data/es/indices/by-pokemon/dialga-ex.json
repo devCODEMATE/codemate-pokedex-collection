@@ -1,6 +1,6 @@
 {
   "name": "Dialga ex",
-  "totalCards": 7,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2-119",
@@ -53,6 +53,32 @@
         "Metálica"
       ],
       "illustrator": "PLANETA CG Works"
+    },
+    {
+      "id": "bw10-65",
+      "name": "Dialga-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "65",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/65",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "Eske Yoshinob"
+    },
+    {
+      "id": "bw10-99",
+      "name": "Dialga-EX",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "99",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/99",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "svp-180",

@@ -133,25 +133,6 @@
     }
   },
   {
-    "id": "tk-ex-latia",
-    "name": "Kit de Entrenador EX (Latias)",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latia/symbol",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "releaseDate": "2004-07-01",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 10,
-      "reverse": 0,
-      "total": 10
-    }
-  },
-  {
     "id": "tk-ex-latio",
     "name": "Kit de Entrenador EX (Latios)",
     "logo": null,
@@ -171,22 +152,22 @@
     }
   },
   {
-    "id": "ex10",
-    "name": "EX Fuerzas Ocultas",
+    "id": "tk-ex-latia",
+    "name": "Kit de Entrenador EX (Latias)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/ex/ex10/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latia/symbol",
     "serie": {
-      "id": "ex",
-      "name": "ex"
+      "id": "tk",
+      "name": "Kits de Entrenador"
     },
-    "releaseDate": "2005-08-22",
+    "releaseDate": "2004-07-01",
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
       "normal": 0,
-      "official": 115,
+      "official": 10,
       "reverse": 0,
-      "total": 115
+      "total": 10
     }
   },
   {
@@ -209,22 +190,22 @@
     }
   },
   {
-    "id": "tk-ex-m",
-    "name": "Kit de Entrenador EX (Ninun)",
+    "id": "ex10",
+    "name": "EX Fuerzas Ocultas",
     "logo": null,
-    "symbol": null,
+    "symbol": "https://assets.tcgdex.net/univ/ex/ex10/symbol",
     "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
+      "id": "ex",
+      "name": "ex"
     },
-    "releaseDate": "2006-03-01",
+    "releaseDate": "2005-08-22",
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
       "normal": 0,
-      "official": 12,
+      "official": 115,
       "reverse": 0,
-      "total": 12
+      "total": 115
     }
   },
   {
@@ -247,22 +228,22 @@
     }
   },
   {
-    "id": "dpp",
-    "name": "DP Black Star Promos",
+    "id": "tk-ex-m",
+    "name": "Kit de Entrenador EX (Ninun)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol",
+    "symbol": null,
     "serie": {
-      "id": "dp",
-      "name": "Diamante & Perla"
+      "id": "tk",
+      "name": "Kits de Entrenador"
     },
-    "releaseDate": "2007-05-01",
+    "releaseDate": "2006-03-01",
     "cardCount": {
       "firstEd": 0,
       "holo": 0,
       "normal": 0,
-      "official": 56,
+      "official": 12,
       "reverse": 0,
-      "total": 56
+      "total": 12
     }
   },
   {
@@ -282,6 +263,25 @@
       "official": 130,
       "reverse": 0,
       "total": 130
+    }
+  },
+  {
+    "id": "dpp",
+    "name": "DP Black Star Promos",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol",
+    "serie": {
+      "id": "dp",
+      "name": "Diamante & Perla"
+    },
+    "releaseDate": "2007-05-01",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 56,
+      "reverse": 0,
+      "total": 56
     }
   },
   {
@@ -486,10 +486,10 @@
     "releaseDate": "2010-02-10",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 32,
+      "normal": 100,
       "official": 123,
-      "reverse": 0,
+      "reverse": 91,
       "total": 123
     }
   },
@@ -562,10 +562,10 @@
     "releaseDate": "2010-05-12",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 27,
+      "normal": 72,
       "official": 95,
-      "reverse": 0,
+      "reverse": 80,
       "total": 95
     }
   },
@@ -581,10 +581,10 @@
     "releaseDate": "2011-04-25",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 37,
+      "normal": 100,
       "official": 114,
-      "reverse": 0,
+      "reverse": 115,
       "total": 115
     }
   },
@@ -638,16 +638,16 @@
     "releaseDate": "2011-08-31",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 15,
+      "normal": 86,
       "official": 98,
-      "reverse": 0,
+      "reverse": 96,
       "total": 98
     }
   },
   {
-    "id": "tk-bw-e",
-    "name": "Kit de Entrenador BW (Excadrill)",
+    "id": "tk-bw-z",
+    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
     "logo": null,
     "symbol": null,
     "serie": {
@@ -665,8 +665,8 @@
     }
   },
   {
-    "id": "tk-bw-z",
-    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "id": "tk-bw-e",
+    "name": "Kit de Entrenador BW (Excadrill)",
     "logo": null,
     "symbol": null,
     "serie": {
@@ -695,10 +695,10 @@
     "releaseDate": "2011-11-16",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 2,
+      "holo": 27,
+      "normal": 83,
       "official": 101,
-      "reverse": 2,
+      "reverse": 96,
       "total": 102
     }
   },
@@ -714,10 +714,10 @@
     "releaseDate": "2012-02-08",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 27,
+      "normal": 77,
       "official": 99,
-      "reverse": 0,
+      "reverse": 87,
       "total": 103
     }
   },
@@ -733,10 +733,10 @@
     "releaseDate": "2012-05-09",
     "cardCount": {
       "firstEd": 0,
-      "holo": 15,
-      "normal": 0,
+      "holo": 36,
+      "normal": 88,
       "official": 108,
-      "reverse": 0,
+      "reverse": 96,
       "total": 111
     }
   },
@@ -771,10 +771,10 @@
     "releaseDate": "2012-08-15",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 31,
+      "normal": 99,
       "official": 124,
-      "reverse": 0,
+      "reverse": 112,
       "total": 128
     }
   },
@@ -809,10 +809,10 @@
     "releaseDate": "2012-11-07",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 49,
+      "normal": 110,
       "official": 149,
-      "reverse": 0,
+      "reverse": 130,
       "total": 153
     }
   },
@@ -855,6 +855,25 @@
     }
   },
   {
+    "id": "bw10",
+    "name": "Explosión Plasma",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/bw/bw10/symbol",
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "releaseDate": "2013-08-14",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 1,
+      "normal": 2,
+      "official": 101,
+      "reverse": 3,
+      "total": 105
+    }
+  },
+  {
     "id": "xyp",
     "name": "XY Cartas de promoción",
     "logo": null,
@@ -871,6 +890,44 @@
       "official": 211,
       "reverse": 0,
       "total": 211
+    }
+  },
+  {
+    "id": "rc",
+    "name": "Colección Radiante",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "releaseDate": "2013-11-06",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 25,
+      "reverse": 0,
+      "total": 25
+    }
+  },
+  {
+    "id": "bw11",
+    "name": "Tesoros Legendarios",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/bw/bw11/symbol",
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "releaseDate": "2013-11-06",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 113,
+      "reverse": 0,
+      "total": 113
     }
   },
   {
@@ -912,10 +969,10 @@
     }
   },
   {
-    "id": "tk-xy-n",
-    "name": "Kit de Entrenador XY (Noivern)",
+    "id": "tk-xy-sy",
+    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-n/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
@@ -931,10 +988,10 @@
     }
   },
   {
-    "id": "tk-xy-sy",
-    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "id": "tk-xy-n",
+    "name": "Kit de Entrenador XY (Noivern)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-n/symbol",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
@@ -1197,10 +1254,10 @@
     }
   },
   {
-    "id": "tk-xy-p",
-    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "id": "tk-xy-su",
+    "name": "Kit de Entrenador XY (Suicune)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
@@ -1216,10 +1273,10 @@
     }
   },
   {
-    "id": "tk-xy-su",
-    "name": "Kit de Entrenador XY (Suicune)",
+    "id": "tk-xy-p",
+    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
@@ -1330,25 +1387,6 @@
     }
   },
   {
-    "id": "tk-sm-r",
-    "name": "Kit de Entrenador Sol y Luna (Raichu de Alola)",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-r/symbol",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "releaseDate": "2017-04-21",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 1,
-      "normal": 18,
-      "official": 30,
-      "reverse": 0,
-      "total": 30
-    }
-  },
-  {
     "id": "tk-sm-l",
     "name": "Kit de Entrenador Sol y Luna (Lycanroc)",
     "logo": null,
@@ -1362,6 +1400,25 @@
       "firstEd": 0,
       "holo": 1,
       "normal": 17,
+      "official": 30,
+      "reverse": 0,
+      "total": 30
+    }
+  },
+  {
+    "id": "tk-sm-r",
+    "name": "Kit de Entrenador Sol y Luna (Raichu de Alola)",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-r/symbol",
+    "serie": {
+      "id": "tk",
+      "name": "Kits de Entrenador"
+    },
+    "releaseDate": "2017-04-21",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 1,
+      "normal": 18,
       "official": 30,
       "reverse": 0,
       "total": 30
@@ -1398,8 +1455,8 @@
     "releaseDate": "2017-08-04",
     "cardCount": {
       "firstEd": 0,
-      "holo": 71,
-      "normal": 103,
+      "holo": 78,
+      "normal": 107,
       "official": 147,
       "reverse": 117,
       "total": 169
@@ -1615,25 +1672,6 @@
     }
   },
   {
-    "id": "sma",
-    "name": "Destinos Ocultos Tesoro Brillante",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/sm/sma/symbol",
-    "serie": {
-      "id": "sm",
-      "name": "Sol y Luna"
-    },
-    "releaseDate": "2019-08-23",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 94,
-      "reverse": 0,
-      "total": 94
-    }
-  },
-  {
     "id": "sm115",
     "name": "Destinos Ocultos",
     "logo": null,
@@ -1650,6 +1688,25 @@
       "official": 68,
       "reverse": 0,
       "total": 68
+    }
+  },
+  {
+    "id": "sma",
+    "name": "Destinos Ocultos Tesoro Brillante",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/sm/sma/symbol",
+    "serie": {
+      "id": "sm",
+      "name": "Sol y Luna"
+    },
+    "releaseDate": "2019-08-23",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 94,
+      "reverse": 0,
+      "total": 94
     }
   },
   {
@@ -1805,25 +1862,6 @@
     }
   },
   {
-    "id": "swsh4.5",
-    "name": "Destinos Brillantes",
-    "logo": "https://assets.tcgdex.net/es/swsh/swsh4.5/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh4.5/symbol",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "releaseDate": "2021-02-19",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 35,
-      "normal": 39,
-      "official": 72,
-      "reverse": 46,
-      "total": 73
-    }
-  },
-  {
     "id": "swsh4.5sv",
     "name": "Destinos Brillantes Tesoro Brillante",
     "logo": null,
@@ -1840,6 +1878,25 @@
       "official": 122,
       "reverse": 0,
       "total": 122
+    }
+  },
+  {
+    "id": "swsh4.5",
+    "name": "Destinos Brillantes",
+    "logo": "https://assets.tcgdex.net/es/swsh/swsh4.5/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh4.5/symbol",
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "releaseDate": "2021-02-19",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 35,
+      "normal": 39,
+      "official": 72,
+      "reverse": 46,
+      "total": 73
     }
   },
   {
@@ -1957,25 +2014,6 @@
     }
   },
   {
-    "id": "swsh9tg",
-    "name": "Astros Brillantes Galería de Entrenador",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "releaseDate": "2022-02-25",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 30,
-      "normal": 0,
-      "official": 30,
-      "reverse": 2,
-      "total": 30
-    }
-  },
-  {
     "id": "swsh9",
     "name": "Astros Brillantes",
     "logo": "https://assets.tcgdex.net/es/swsh/swsh9/logo",
@@ -1992,6 +2030,25 @@
       "official": 172,
       "reverse": 125,
       "total": 186
+    }
+  },
+  {
+    "id": "swsh9tg",
+    "name": "Astros Brillantes Galería de Entrenador",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "releaseDate": "2022-02-25",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 30,
+      "normal": 0,
+      "official": 30,
+      "reverse": 2,
+      "total": 30
     }
   },
   {
@@ -2147,25 +2204,6 @@
     }
   },
   {
-    "id": "swsh12.5",
-    "name": "Cenit Supremo",
-    "logo": "https://assets.tcgdex.net/es/swsh/swsh12.5/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh12.5/symbol",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "releaseDate": "2023-01-20",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 69,
-      "normal": 93,
-      "official": 159,
-      "reverse": 112,
-      "total": 160
-    }
-  },
-  {
     "id": "swsh12.5gg",
     "name": "Cenit Supremo Galería de Galar",
     "logo": null,
@@ -2185,22 +2223,22 @@
     }
   },
   {
-    "id": "sv01",
-    "name": "Escarlata y Púrpura",
-    "logo": "https://assets.tcgdex.net/es/sv/sv01/logo",
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv01/symbol",
+    "id": "swsh12.5",
+    "name": "Cenit Supremo",
+    "logo": "https://assets.tcgdex.net/es/swsh/swsh12.5/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh12.5/symbol",
     "serie": {
-      "id": "sv",
-      "name": "Escarlata y Púrpura"
+      "id": "swsh",
+      "name": "Espada y Escudo"
     },
-    "releaseDate": "2023-03-31",
+    "releaseDate": "2023-01-20",
     "cardCount": {
       "firstEd": 0,
-      "holo": 93,
-      "normal": 165,
-      "official": 198,
-      "reverse": 186,
-      "total": 258
+      "holo": 69,
+      "normal": 93,
+      "official": 159,
+      "reverse": 112,
+      "total": 160
     }
   },
   {
@@ -2223,6 +2261,25 @@
     }
   },
   {
+    "id": "sv01",
+    "name": "Escarlata y Púrpura",
+    "logo": "https://assets.tcgdex.net/es/sv/sv01/logo",
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv01/symbol",
+    "serie": {
+      "id": "sv",
+      "name": "Escarlata y Púrpura"
+    },
+    "releaseDate": "2023-03-31",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 93,
+      "normal": 165,
+      "official": 198,
+      "reverse": 186,
+      "total": 258
+    }
+  },
+  {
     "id": "svp",
     "name": "SVP Black Star Promos",
     "logo": null,
@@ -2234,7 +2291,7 @@
     "releaseDate": "2023-03-31",
     "cardCount": {
       "firstEd": 0,
-      "holo": 277,
+      "holo": 262,
       "normal": 40,
       "official": 225,
       "reverse": 0,
@@ -2432,25 +2489,6 @@
     }
   },
   {
-    "id": "P-A",
-    "name": "Promo-A",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "tcgp",
-      "name": "Juego de Cartas Coleccionables Pokémon Pocket"
-    },
-    "releaseDate": "2024-10-30",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 0,
-      "reverse": 0,
-      "total": 92
-    }
-  },
-  {
     "id": "A1",
     "name": "Genes Formidables",
     "logo": null,
@@ -2467,6 +2505,25 @@
       "official": 226,
       "reverse": 0,
       "total": 286
+    }
+  },
+  {
+    "id": "P-A",
+    "name": "Promo-A",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "tcgp",
+      "name": "Juego de Cartas Coleccionables Pokémon Pocket"
+    },
+    "releaseDate": "2024-10-30",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 0,
+      "reverse": 0,
+      "total": 92
     }
   },
   {
@@ -2660,25 +2717,6 @@
     }
   },
   {
-    "id": "sv10.5b",
-    "name": "Fulgor Negro",
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol",
-    "serie": {
-      "id": "sv",
-      "name": "Escarlata y Púrpura"
-    },
-    "releaseDate": "2025-07-17",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 116,
-      "normal": 77,
-      "official": 86,
-      "reverse": 233,
-      "total": 172
-    }
-  },
-  {
     "id": "sv10.5w",
     "name": "Llama Blanca",
     "logo": null,
@@ -2695,6 +2733,25 @@
       "official": 86,
       "reverse": 232,
       "total": 173
+    }
+  },
+  {
+    "id": "sv10.5b",
+    "name": "Fulgor Negro",
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol",
+    "serie": {
+      "id": "sv",
+      "name": "Escarlata y Púrpura"
+    },
+    "releaseDate": "2025-07-17",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 116,
+      "normal": 77,
+      "official": 86,
+      "reverse": 233,
+      "total": 172
     }
   },
   {
@@ -2728,11 +2785,30 @@
     "releaseDate": "2025-09-25",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
+      "holo": 8,
       "normal": 8,
-      "official": 8,
+      "official": 16,
       "reverse": 8,
-      "total": 8
+      "total": 16
+    }
+  },
+  {
+    "id": "mep",
+    "name": "MEP Black Star Promos",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "me",
+      "name": "Megaevolución"
+    },
+    "releaseDate": "2025-09-26",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 130,
+      "normal": 0,
+      "official": 0,
+      "reverse": 0,
+      "total": 96
     }
   },
   {
@@ -2752,25 +2828,6 @@
       "official": 132,
       "reverse": 123,
       "total": 188
-    }
-  },
-  {
-    "id": "mep",
-    "name": "MEP Black Star Promos",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "me",
-      "name": "Megaevolución"
-    },
-    "releaseDate": "2025-09-26",
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 113,
-      "normal": 0,
-      "official": 0,
-      "reverse": 0,
-      "total": 88
     }
   },
   {
@@ -2937,11 +2994,11 @@
     "releaseDate": "2026-09-16",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 75,
+      "normal": 86,
       "official": 128,
       "reverse": 0,
-      "total": 158
+      "total": 161
     }
   },
   {
@@ -2956,11 +3013,30 @@
     "releaseDate": "2026-09-16",
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
+      "holo": 30,
       "normal": 0,
-      "official": 0,
+      "official": 30,
       "reverse": 0,
       "total": 30
+    }
+  },
+  {
+    "id": "me06",
+    "name": "Dominio Delta",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "me",
+      "name": "Megaevolución"
+    },
+    "releaseDate": "2026-11-06",
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 103,
+      "reverse": 0,
+      "total": 141
     }
   }
 ]

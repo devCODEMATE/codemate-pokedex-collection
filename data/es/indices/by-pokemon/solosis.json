@@ -1,7 +1,20 @@
 {
   "name": "Solosis",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-42",
+      "name": "Solosis",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "42",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/42",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Midori Harada"
+    },
     {
       "id": "bw1-55",
       "name": "Solosis",

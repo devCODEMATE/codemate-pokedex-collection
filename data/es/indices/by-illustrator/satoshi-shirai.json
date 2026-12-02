@@ -1,6 +1,6 @@
 {
   "name": "Satoshi Shirai",
-  "totalCards": 51,
+  "totalCards": 52,
   "cards": [
     {
       "id": "A1-192",
@@ -90,6 +90,19 @@
       "image": "https://assets.tcgdex.net/es/tcgp/A3/120",
       "types": [
         "Metálica"
+      ],
+      "illustrator": "Satoshi Shirai"
+    },
+    {
+      "id": "bw10-16",
+      "name": "Blastoise",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "16",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/16",
+      "types": [
+        "Agua"
       ],
       "illustrator": "Satoshi Shirai"
     },

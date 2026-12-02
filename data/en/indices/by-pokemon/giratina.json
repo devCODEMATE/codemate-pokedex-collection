@@ -1,6 +1,6 @@
 {
   "name": "Giratina",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A2-078",
@@ -92,6 +92,19 @@
         "Psychic"
       ],
       "illustrator": "Shizurow"
+    },
+    {
+      "id": "me06-045",
+      "name": "Giratina",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "045",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/045",
+      "types": [
+        "Psychic"
+      ],
+      "illustrator": "toriyufu"
     },
     {
       "id": "pl1-10",

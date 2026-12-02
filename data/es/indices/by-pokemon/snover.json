@@ -1,6 +1,6 @@
 {
   "name": "Snover",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "A2-044",
@@ -27,6 +27,19 @@
         "Agua"
       ],
       "illustrator": "otumami"
+    },
+    {
+      "id": "bw10-25",
+      "name": "Snover",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "25",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/25",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "Shigenori Negishi"
     },
     {
       "id": "me01-035",

@@ -1,6 +1,6 @@
 {
   "name": "Kyogre",
-  "totalCards": 15,
+  "totalCards": 16,
   "cards": [
     {
       "id": "30th-019",
@@ -105,6 +105,19 @@
         "Water"
       ],
       "illustrator": "Nisota Niso"
+    },
+    {
+      "id": "me06-026",
+      "name": "Kyogre",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "026",
+      "rarity": "Rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/026",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "Anderson"
     },
     {
       "id": "sm12-53",

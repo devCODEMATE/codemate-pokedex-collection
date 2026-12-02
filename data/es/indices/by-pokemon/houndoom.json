@@ -1,6 +1,6 @@
 {
   "name": "Houndoom",
-  "totalCards": 16,
+  "totalCards": 17,
   "cards": [
     {
       "id": "A2a-012",
@@ -27,6 +27,19 @@
         "Fuego"
       ],
       "illustrator": "matazo"
+    },
+    {
+      "id": "bw10-56",
+      "name": "Houndoom",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "56",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/56",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Shin Nagasawa"
     },
     {
       "id": "bw6-75",

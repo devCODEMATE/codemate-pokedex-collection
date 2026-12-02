@@ -1,6 +1,6 @@
 {
   "name": "Spinarak",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A4-110",
@@ -131,6 +131,19 @@
         "Grass"
       ],
       "illustrator": "Katsunori Sato"
+    },
+    {
+      "id": "me06-058",
+      "name": "Spinarak",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "058",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/058",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Apios"
     },
     {
       "id": "neo1-75",

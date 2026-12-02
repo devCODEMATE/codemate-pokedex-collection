@@ -1,6 +1,6 @@
 {
   "name": "kodama",
-  "totalCards": 125,
+  "totalCards": 127,
   "cards": [
     {
       "id": "30th-010",
@@ -454,6 +454,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/047",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me06-025",
+      "name": "Mantine",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "025",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/025",
+      "types": [
+        "Water"
+      ],
+      "illustrator": "kodama"
+    },
+    {
+      "id": "me06-116",
+      "name": "Altaria",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "116",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/116",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "kodama"
     },

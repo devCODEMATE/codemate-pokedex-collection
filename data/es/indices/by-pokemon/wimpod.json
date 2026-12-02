@@ -1,6 +1,6 @@
 {
   "name": "Wimpod",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A3-021",
@@ -27,6 +27,19 @@
         "Agua"
       ],
       "illustrator": "0313"
+    },
+    {
+      "id": "me06-010",
+      "name": "Wimpod",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "010",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/010",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Jerky"
     },
     {
       "id": "sm11-50",

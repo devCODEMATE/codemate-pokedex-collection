@@ -1,6 +1,6 @@
 {
   "name": "Yukihiro Tada",
-  "totalCards": 21,
+  "totalCards": 22,
   "cards": [
     {
       "id": "A2a-080",
@@ -90,6 +90,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/250",
       "types": [
         "Colorless"
+      ],
+      "illustrator": "Yukihiro Tada"
+    },
+    {
+      "id": "me06-040",
+      "name": "Wattrel",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "040",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/040",
+      "types": [
+        "Lightning"
       ],
       "illustrator": "Yukihiro Tada"
     },

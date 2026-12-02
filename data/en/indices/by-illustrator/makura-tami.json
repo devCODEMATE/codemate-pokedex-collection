@@ -1,6 +1,6 @@
 {
   "name": "Makura Tami",
-  "totalCards": 10,
+  "totalCards": 11,
   "cards": [
     {
       "id": "A4-166",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/en/tcgp/A4/166",
       "types": [
         "Fire"
+      ],
+      "illustrator": "Makura Tami"
+    },
+    {
+      "id": "me06-012",
+      "name": "Sprigatito",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "012",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/012",
+      "types": [
+        "Grass"
       ],
       "illustrator": "Makura Tami"
     },

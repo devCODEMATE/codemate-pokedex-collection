@@ -1,6 +1,6 @@
 {
   "name": "danciao",
-  "totalCards": 18,
+  "totalCards": 20,
   "cards": [
     {
       "id": "30th-024",
@@ -102,6 +102,28 @@
       "types": [
         "Psíquico"
       ],
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me06-098",
+      "name": "Abismo Legendario",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "098",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/098",
+      "types": null,
+      "illustrator": "danciao"
+    },
+    {
+      "id": "me06-099",
+      "name": "Abismo Legendario",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "099",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/099",
+      "types": null,
       "illustrator": "danciao"
     },
     {

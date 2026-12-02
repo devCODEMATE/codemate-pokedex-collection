@@ -1,6 +1,6 @@
 {
   "name": "Cacnea",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "B2-006",
@@ -118,6 +118,19 @@
         "Grass"
       ],
       "illustrator": "Mitsuhiro Arita"
+    },
+    {
+      "id": "me06-004",
+      "name": "Cacnea",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "004",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/004",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Minato"
     },
     {
       "id": "pl1-67",

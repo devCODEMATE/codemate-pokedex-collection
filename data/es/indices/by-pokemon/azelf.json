@@ -1,6 +1,6 @@
 {
   "name": "Azelf",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
     {
       "id": "A2-077",
@@ -14,6 +14,19 @@
         "Psíquico"
       ],
       "illustrator": "AKIRA EGAWA"
+    },
+    {
+      "id": "bw10-38",
+      "name": "Azelf",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "38",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/38",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "Naoyo Kimura"
     },
     {
       "id": "sm11-85",

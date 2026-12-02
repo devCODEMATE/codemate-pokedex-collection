@@ -1,6 +1,6 @@
 {
   "name": "Tropius",
-  "totalCards": 12,
+  "totalCards": 13,
   "cards": [
     {
       "id": "30th-005",
@@ -14,6 +14,19 @@
         "Planta"
       ],
       "illustrator": "Minahamu"
+    },
+    {
+      "id": "bw10-5",
+      "name": "Tropius",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "5",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/5",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Shigenori Negishi"
     },
     {
       "id": "me05-001",

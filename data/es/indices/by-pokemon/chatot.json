@@ -1,6 +1,6 @@
 {
   "name": "Chatot",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A1a-062",
@@ -27,6 +27,19 @@
         "Incolora"
       ],
       "illustrator": "HYOGONOSUKE"
+    },
+    {
+      "id": "bw10-77",
+      "name": "Chatot",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "77",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/77",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw5-85",

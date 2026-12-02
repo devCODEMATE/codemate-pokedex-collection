@@ -1,6 +1,6 @@
 {
   "name": "satoma",
-  "totalCards": 27,
+  "totalCards": 28,
   "cards": [
     {
       "id": "30th-025",
@@ -153,6 +153,19 @@
       "image": "https://assets.tcgdex.net/es/me/me05/088",
       "types": [
         "Agua"
+      ],
+      "illustrator": "satoma"
+    },
+    {
+      "id": "me06-079",
+      "name": "Delibird",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/079",
+      "types": [
+        "Incolora"
       ],
       "illustrator": "satoma"
     },

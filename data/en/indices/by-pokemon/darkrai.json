@@ -1,6 +1,6 @@
 {
   "name": "Darkrai",
-  "totalCards": 19,
+  "totalCards": 20,
   "cards": [
     {
       "id": "A2-109",
@@ -131,6 +131,19 @@
         "Darkness"
       ],
       "illustrator": "Wataru Kawahara"
+    },
+    {
+      "id": "me06-063",
+      "name": "Darkrai",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "063",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/063",
+      "types": [
+        "Darkness"
+      ],
+      "illustrator": "Anesaki Dynamic"
     },
     {
       "id": "sm3-87",

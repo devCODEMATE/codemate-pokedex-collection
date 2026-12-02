@@ -1,6 +1,6 @@
 {
   "name": "Delibird",
-  "totalCards": 17,
+  "totalCards": 18,
   "cards": [
     {
       "id": "A4-057",
@@ -144,6 +144,19 @@
         "Water"
       ],
       "illustrator": "Saboteri"
+    },
+    {
+      "id": "me06-079",
+      "name": "Delibird",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "079",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/079",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "satoma"
     },
     {
       "id": "neo3-5",

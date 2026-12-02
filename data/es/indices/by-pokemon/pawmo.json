@@ -1,6 +1,6 @@
 {
   "name": "Pawmo",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
     {
       "id": "A2b-027",
@@ -53,6 +53,19 @@
         "Rayo"
       ],
       "illustrator": "Taiga Kayama"
+    },
+    {
+      "id": "me06-038",
+      "name": "Pawmo",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "038",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/038",
+      "types": [
+        "Rayo"
+      ],
+      "illustrator": "Susumu Maeya"
     },
     {
       "id": "sv01-075",

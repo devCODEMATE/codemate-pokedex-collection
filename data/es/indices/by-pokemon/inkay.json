@@ -1,6 +1,6 @@
 {
   "name": "Inkay",
-  "totalCards": 15,
+  "totalCards": 17,
   "cards": [
     {
       "id": "me05-051",
@@ -14,6 +14,32 @@
         "Oscura"
       ],
       "illustrator": "Yuriko Akase"
+    },
+    {
+      "id": "me06-068",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "068",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/068",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "kawayoo"
+    },
+    {
+      "id": "me06-113",
+      "name": "Inkay",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "113",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/113",
+      "types": [
+        "Oscura"
+      ],
+      "illustrator": "Rond"
     },
     {
       "id": "sm10-118",

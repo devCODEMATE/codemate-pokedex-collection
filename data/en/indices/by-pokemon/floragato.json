@@ -1,6 +1,6 @@
 {
   "name": "Floragato",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2b-006",
@@ -40,6 +40,19 @@
         "Grass"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-013",
+      "name": "Floragato",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "013",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/013",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "sv01-014",

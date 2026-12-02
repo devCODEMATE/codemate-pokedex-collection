@@ -1,6 +1,6 @@
 {
   "name": "Vespiquen",
-  "totalCards": 11,
+  "totalCards": 12,
   "cards": [
     {
       "id": "A2-018",
@@ -79,6 +79,19 @@
         "Grass"
       ],
       "illustrator": "Naoyo Kimura"
+    },
+    {
+      "id": "me06-007",
+      "name": "Vespiquen",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "007",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/007",
+      "types": [
+        "Grass"
+      ],
+      "illustrator": "Masako Tomii"
     },
     {
       "id": "sm8-32",

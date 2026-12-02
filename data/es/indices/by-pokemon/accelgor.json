@@ -1,7 +1,20 @@
 {
   "name": "Accelgor",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
+    {
+      "id": "bw10-8",
+      "name": "Accelgor",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "8",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/8",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "bw3-12",
       "name": "Accelgor",

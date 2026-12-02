@@ -1,6 +1,6 @@
 {
   "name": "Exeggcute",
-  "totalCards": 24,
+  "totalCards": 25,
   "cards": [
     {
       "id": "30th-001",
@@ -66,6 +66,19 @@
         "Planta"
       ],
       "illustrator": "Shigenori Negishi"
+    },
+    {
+      "id": "bw10-102",
+      "name": "Exeggcute",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "102",
+      "rarity": "Rara Secreta",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/102",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "5ban Graphics"
     },
     {
       "id": "bw9-4",

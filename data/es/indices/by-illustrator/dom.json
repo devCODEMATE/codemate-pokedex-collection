@@ -1,6 +1,6 @@
 {
   "name": "DOM",
-  "totalCards": 46,
+  "totalCards": 48,
   "cards": [
     {
       "id": "30th-030",
@@ -199,6 +199,28 @@
       "number": "118",
       "rarity": "Rara Ilustración Especial",
       "image": "https://assets.tcgdex.net/es/me/me05/118",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me06-092",
+      "name": "Entusiasmo de Emcee",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "092",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/092",
+      "types": null,
+      "illustrator": "DOM"
+    },
+    {
+      "id": "me06-128",
+      "name": "Entusiasmo de Emcee",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "128",
+      "rarity": "Ultra Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/128",
       "types": null,
       "illustrator": "DOM"
     },

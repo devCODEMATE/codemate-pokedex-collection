@@ -1,6 +1,6 @@
 {
   "name": "Kecleon",
-  "totalCards": 12,
+  "totalCards": 14,
   "cards": [
     {
       "id": "bw9-94",
@@ -53,6 +53,32 @@
         "Colorless"
       ],
       "illustrator": "Kagemaru Himeno"
+    },
+    {
+      "id": "me06-083",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "083",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/083",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-117",
+      "name": "Kecleon",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "117",
+      "rarity": "Illustration rare",
+      "image": "https://assets.tcgdex.net/en/me/me06/117",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Tomokazu Komiya"
     },
     {
       "id": "pl2-67",

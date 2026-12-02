@@ -1,6 +1,6 @@
 {
   "name": "Oku",
-  "totalCards": 13,
+  "totalCards": 15,
   "cards": [
     {
       "id": "me05-039",
@@ -12,6 +12,32 @@
       "image": "https://assets.tcgdex.net/es/me/me05/039",
       "types": [
         "Psíquico"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me06-054",
+      "name": "Landorus",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "054",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/054",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Oku"
+    },
+    {
+      "id": "me06-136",
+      "name": "Raikou ex",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "136",
+      "rarity": "Rara Ilustración Especial",
+      "image": "https://assets.tcgdex.net/es/me/me06/136",
+      "types": [
+        "Rayo"
       ],
       "illustrator": "Oku"
     },

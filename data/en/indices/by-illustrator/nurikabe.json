@@ -1,6 +1,6 @@
 {
   "name": "Nurikabe",
-  "totalCards": 32,
+  "totalCards": 33,
   "cards": [
     {
       "id": "30th-049",
@@ -220,6 +220,19 @@
       "image": "https://assets.tcgdex.net/en/me/me03/038",
       "types": [
         "Fighting"
+      ],
+      "illustrator": "Nurikabe"
+    },
+    {
+      "id": "me06-028",
+      "name": "Jellicent",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "028",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/028",
+      "types": [
+        "Water"
       ],
       "illustrator": "Nurikabe"
     },

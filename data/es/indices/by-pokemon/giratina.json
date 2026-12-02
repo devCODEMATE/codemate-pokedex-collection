@@ -1,6 +1,6 @@
 {
   "name": "Giratina",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2-078",
@@ -53,6 +53,19 @@
         "Psíquico"
       ],
       "illustrator": "5ban Graphics"
+    },
+    {
+      "id": "me06-045",
+      "name": "Giratina",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "045",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/045",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "toriyufu"
     },
     {
       "id": "sm11-86",

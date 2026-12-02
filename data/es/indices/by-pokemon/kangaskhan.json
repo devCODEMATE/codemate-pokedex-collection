@@ -1,6 +1,6 @@
 {
   "name": "Kangaskhan",
-  "totalCards": 14,
+  "totalCards": 15,
   "cards": [
     {
       "id": "30th-114",
@@ -27,6 +27,19 @@
         "Incolora"
       ],
       "illustrator": "Ken Sugimori"
+    },
+    {
+      "id": "bw10-71",
+      "name": "Kangaskhan",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "71",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/71",
+      "types": [
+        "Incolora"
+      ],
+      "illustrator": "Kouki Saitou"
     },
     {
       "id": "sm11-163",

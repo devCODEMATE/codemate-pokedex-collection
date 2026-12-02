@@ -1,6 +1,6 @@
 {
   "name": "OKACHEKE",
-  "totalCards": 74,
+  "totalCards": 75,
   "cards": [
     {
       "id": "2023sv-6",
@@ -297,6 +297,19 @@
       "rarity": "Special illustration rare",
       "image": "https://assets.tcgdex.net/en/me/me04/120",
       "types": null,
+      "illustrator": "OKACHEKE"
+    },
+    {
+      "id": "me06-041",
+      "name": "Kilowattrel",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "041",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/041",
+      "types": [
+        "Lightning"
+      ],
       "illustrator": "OKACHEKE"
     },
     {

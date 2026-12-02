@@ -1,7 +1,20 @@
 {
   "name": "Duosion",
-  "totalCards": 7,
+  "totalCards": 8,
   "cards": [
+    {
+      "id": "bw10-43",
+      "name": "Duosion",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "43",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/43",
+      "types": [
+        "Psíquico"
+      ],
+      "illustrator": "match"
+    },
     {
       "id": "bw1-56",
       "name": "Duosion",

@@ -1,6 +1,6 @@
 {
   "name": "Minato",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
     {
       "id": "me02.5-115",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/es/me/me02.5/115",
       "types": [
         "Lucha"
+      ],
+      "illustrator": "Minato"
+    },
+    {
+      "id": "me06-004",
+      "name": "Cacnea",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "004",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/004",
+      "types": [
+        "Planta"
       ],
       "illustrator": "Minato"
     },

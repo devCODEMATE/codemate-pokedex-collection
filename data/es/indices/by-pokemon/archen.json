@@ -1,7 +1,20 @@
 {
   "name": "Archen",
-  "totalCards": 5,
+  "totalCards": 6,
   "cards": [
+    {
+      "id": "bw10-53",
+      "name": "Archen",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "53",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/53",
+      "types": [
+        "Lucha"
+      ],
+      "illustrator": "Mizue"
+    },
     {
       "id": "bw3-66",
       "name": "Archen",

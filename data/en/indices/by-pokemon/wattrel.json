@@ -1,6 +1,6 @@
 {
   "name": "Wattrel",
-  "totalCards": 9,
+  "totalCards": 10,
   "cards": [
     {
       "id": "B2a-043",
@@ -14,6 +14,19 @@
         "Lightning"
       ],
       "illustrator": "sowsow"
+    },
+    {
+      "id": "me06-040",
+      "name": "Wattrel",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "040",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/040",
+      "types": [
+        "Lightning"
+      ],
+      "illustrator": "Yukihiro Tada"
     },
     {
       "id": "sv01-077",

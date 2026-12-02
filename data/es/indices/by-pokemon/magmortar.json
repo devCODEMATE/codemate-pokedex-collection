@@ -1,6 +1,6 @@
 {
   "name": "Magmortar",
-  "totalCards": 12,
+  "totalCards": 14,
   "cards": [
     {
       "id": "A2-024",
@@ -40,6 +40,32 @@
         "Fuego"
       ],
       "illustrator": "Akira Komayama"
+    },
+    {
+      "id": "me06-021",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "021",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/021",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Ryuta Fuse"
+    },
+    {
+      "id": "me06-107",
+      "name": "Magmortar",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "107",
+      "rarity": "Rara Ilustración",
+      "image": "https://assets.tcgdex.net/es/me/me06/107",
+      "types": [
+        "Fuego"
+      ],
+      "illustrator": "Taiga Kasai"
     },
     {
       "id": "sm11-22",

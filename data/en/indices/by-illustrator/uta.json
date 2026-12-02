@@ -1,6 +1,6 @@
 {
   "name": "Uta",
-  "totalCards": 59,
+  "totalCards": 61,
   "cards": [
     {
       "id": "30th-014",
@@ -194,6 +194,32 @@
       "image": "https://assets.tcgdex.net/en/me/me05/064",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me06-077",
+      "name": "Tauros",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "077",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/077",
+      "types": [
+        "Colorless"
+      ],
+      "illustrator": "Uta"
+    },
+    {
+      "id": "me06-085",
+      "name": "Tornadus",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "085",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/me/me06/085",
+      "types": [
+        "Colorless"
       ],
       "illustrator": "Uta"
     },

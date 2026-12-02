@@ -1,6 +1,6 @@
 {
   "name": "Jangmo-o",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "30th-110",
@@ -27,6 +27,19 @@
         "Dragón"
       ],
       "illustrator": "Naoki Saito"
+    },
+    {
+      "id": "me06-073",
+      "name": "Jangmo-o",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "073",
+      "rarity": "Común",
+      "image": "https://assets.tcgdex.net/es/me/me06/073",
+      "types": [
+        "Dragón"
+      ],
+      "illustrator": "June"
     },
     {
       "id": "sm12-160",

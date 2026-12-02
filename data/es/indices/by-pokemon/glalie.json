@@ -1,7 +1,20 @@
 {
   "name": "Glalie",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
+    {
+      "id": "bw10-22",
+      "name": "Glalie",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "22",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/22",
+      "types": [
+        "Agua"
+      ],
+      "illustrator": "5ban Graphics"
+    },
     {
       "id": "sm12-48",
       "name": "Glalie",

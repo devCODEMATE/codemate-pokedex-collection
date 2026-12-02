@@ -1,6 +1,6 @@
 {
   "name": "Izucch",
-  "totalCards": 4,
+  "totalCards": 5,
   "cards": [
     {
       "id": "me02.5-052",
@@ -12,6 +12,19 @@
       "image": "https://assets.tcgdex.net/en/me/me02.5/052",
       "types": [
         "Water"
+      ],
+      "illustrator": "Izucch"
+    },
+    {
+      "id": "me06-049",
+      "name": "Sandshrew",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "049",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/049",
+      "types": [
+        "Fighting"
       ],
       "illustrator": "Izucch"
     },

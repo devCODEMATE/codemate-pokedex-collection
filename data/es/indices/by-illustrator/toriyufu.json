@@ -1,6 +1,6 @@
 {
   "name": "toriyufu",
-  "totalCards": 18,
+  "totalCards": 19,
   "cards": [
     {
       "id": "30th-103",
@@ -116,6 +116,19 @@
       "image": "https://assets.tcgdex.net/es/me/me04/003",
       "types": [
         "Planta"
+      ],
+      "illustrator": "toriyufu"
+    },
+    {
+      "id": "me06-045",
+      "name": "Giratina",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "045",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/me/me06/045",
+      "types": [
+        "Psíquico"
       ],
       "illustrator": "toriyufu"
     },

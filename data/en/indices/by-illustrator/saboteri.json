@@ -1,6 +1,6 @@
 {
   "name": "Saboteri",
-  "totalCards": 56,
+  "totalCards": 57,
   "cards": [
     {
       "id": "A2-047",
@@ -298,6 +298,19 @@
       "image": "https://assets.tcgdex.net/en/me/me05/063",
       "types": [
         "Metal"
+      ],
+      "illustrator": "Saboteri"
+    },
+    {
+      "id": "me06-076",
+      "name": "Cyclizar",
+      "set": "me06",
+      "setName": "Delta Reign",
+      "number": "076",
+      "rarity": "Common",
+      "image": "https://assets.tcgdex.net/en/me/me06/076",
+      "types": [
+        "Dragon"
       ],
       "illustrator": "Saboteri"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Floragato",
-  "totalCards": 8,
+  "totalCards": 9,
   "cards": [
     {
       "id": "A2b-006",
@@ -40,6 +40,19 @@
         "Planta"
       ],
       "illustrator": "Souichirou Gunjima"
+    },
+    {
+      "id": "me06-013",
+      "name": "Floragato",
+      "set": "me06",
+      "setName": "Dominio Delta",
+      "number": "013",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/es/me/me06/013",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "Sanosuke Sakuma"
     },
     {
       "id": "sv01-014",

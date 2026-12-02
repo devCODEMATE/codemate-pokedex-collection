@@ -1,7 +1,20 @@
 {
   "name": "Cradily",
-  "totalCards": 2,
+  "totalCards": 3,
   "cards": [
+    {
+      "id": "bw10-4",
+      "name": "Cradily",
+      "set": "bw10",
+      "setName": "Explosión Plasma",
+      "number": "4",
+      "rarity": "Rara",
+      "image": "https://assets.tcgdex.net/es/bw/bw10/4",
+      "types": [
+        "Planta"
+      ],
+      "illustrator": "kawayoo"
+    },
     {
       "id": "sm12-11",
       "name": "Cradily",
